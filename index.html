@@ -470,8 +470,8 @@ async function ensureSpecialStoryPackage(){
   ]);
   if(!storyResponse.ok)throw new Error('讀取 Special/script_frostflower3_serapis.txt 失敗（HTTP '+storyResponse.status+'）');
   if(!guideResponse.ok)throw new Error('讀取 Special/storyguide_frostflower3_serapis.txt 失敗（HTTP '+guideResponse.status+'）');
-  const parsedStory=JSON.parse((await storyResponse.text()).replace(/^\\uFEFF/,'').trim());
-  const parsedGuide=JSON.parse((await guideResponse.text()).replace(/^\\uFEFF/,'').trim());
+  const parsedStory=JSON.parse((await storyResponse.text()).replace(/^\uFEFF/,'').trim());
+  const parsedGuide=JSON.parse((await guideResponse.text()).replace(/^\uFEFF/,'').trim());
   const titles=String(parsedStory.chapter_title||'').split('@').filter(Boolean);
   if(parsedStory.episode!=='Special.1'||!Array.isArray(parsedStory.script)||parsedStory.script.length!==2||titles.length!==2)throw new Error('Special 劇情 TXT 格式或章節數量不符合預期');
   if(!Array.isArray(parsedGuide.guide)||parsedGuide.guide.length<titles.length)throw new Error('Special Chapter 導覽資料不完整');
