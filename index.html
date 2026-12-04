@@ -155,7 +155,7 @@ function chapterKeys(index){
 }
 const FALLBACK='';
 /* chapterTitles are assigned only after script_frostflower1.txt has loaded. */
-let chapter=0,route=[],position=0,auto=false,autoTimer=null,historyEntries=[],files=[],customImagePaths=Object.create(null),customImageSourceRects=Object.create(null),soundOn=true,masterVolume=1,currentSFXGain=1,selectedEpisode=null,storyStarted=false;
+let chapter=0,route=[],position=0,auto=false,autoTimer=null,historyEntries=[],files=[],customImagePaths=Object.create(null),customImageSourceRects=Object.create(null),soundOn=true,masterVolume=1,selectedEpisode=null,storyStarted=false;
 let loadedEpisodeNumber=0,episodeLoading=false,loadingEpisodeNumber=null;
 let pendingLockedChapter=null;
 let dialogueHidden=false,screenshotLibraryPromise=null,screenshotBlob=null,screenshotObjectURL="";
@@ -166,32 +166,8 @@ const UNLOCKED_CHAPTERS=new Set();
 let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
 function markAssetIndexReady(){if(assetIndexSettled)return;assetIndexSettled=true;resolveAssetIndexReady()}
-const SFX_GAIN_BY_FILE=Object.freeze({
-  // 以 Episode 1–2 常見音效約 -18.5 dBFS RMS 為參考，僅調整 Episode 3 / Special 的差異音檔。
-  // 增益限制在 0.55–1.60，並保留主音量滑桿的控制。
-  'wishstone_crowded.wav':0.80,
-  'wishstone_despair.wav':1.60,
-  'wishstone_effect5.wav':0.55,
-  'wishstone_fishing1.wav':1.60,
-  'wishstone_ice.wav':1.60,
-  'wishstone_seal.wav':0.74,
-  'wishstone_sluggish.wav':1.02,
-  'wishstone_sword2.wav':1.00,
-  'wishstone_walk1.wav':1.60,
-  'wishstone_whistle.wav':0.77,
-  'wishstone_heartbeat.wav':0.55,
-  'wishstone_collapse.wav':1.23,
-  'wishstone_glitch.wav':1.48,
-  'wishstone_gymwalk.wav':0.91,
-  'wishstone_icemagic.wav':0.87,
-  'wishstone_ppit.wav':1.60,
-  'wishstone_timpani.wav':0.70,
-  'wishstone_strange.wav':1.50,
-  'wishstone_typing.wav':1.45
-});
 const $=id=>document.getElementById(id);const bgm=new Audio();bgm.loop=true;bgm.volume=.4;const sfx=new Audio();sfx.volume=.6;
-function updateAudioVolumes(){bgm.volume=.4*masterVolume;sfx.volume=Math.min(1,.6*masterVolume*currentSFXGain)}
-function applyMasterVolume(value,save=true){const n=Math.max(0,Math.min(100,Number(value)||0));masterVolume=n/100;updateAudioVolumes();if($('volumeSlider'))$('volumeSlider').value=String(n);if($('volumeValue'))$('volumeValue').textContent=`${n}%`;if(save){try{localStorage.setItem('frostflower1-volume',String(n))}catch(e){}}}
+function applyMasterVolume(value,save=true){const n=Math.max(0,Math.min(100,Number(value)||0));masterVolume=n/100;bgm.volume=.4*masterVolume;sfx.volume=.6*masterVolume;if($('volumeSlider'))$('volumeSlider').value=String(n);if($('volumeValue'))$('volumeValue').textContent=`${n}%`;if(save){try{localStorage.setItem('frostflower1-volume',String(n))}catch(e){}}}
 function initVolume(){let saved=100;try{const v=localStorage.getItem('frostflower1-volume');if(v!==null&&Number.isFinite(Number(v)))saved=Math.max(0,Math.min(100,Number(v)))}catch(e){}applyMasterVolume(saved,false)}
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function htmlText(s){return escapeHTML(s||'').replace(/&lt;br\s*\/?&gt;/gi,'<br>')}
@@ -352,8 +328,6 @@ function playCurrentNodeVoice(){
     toast('目前音效已關閉');
     return;
   }
-  currentSFXGain=1;
-  updateAudioVolumes();
   currentSFXRef=ref;
   sfx.pause();
   sfx.src=url;
@@ -721,7 +695,7 @@ function visualStateAtCurrentNode(){
   return {ImgList:hasImgList?inheritedImgList:{},background:temporaryImage||persistentBG||'',activeImage:temporaryImage};
 }
 function setBGM(ref){if(ref==='off'){currentBGMRef='';bgm.pause();return}if(!ref||ref==='keep')return;currentBGMRef=ref;let u=fileURL(ref);if(u&&soundOn&&bgm.src!==u){bgm.src=u;bgm.play().catch(()=>{})}}
-function playSound(ref){if(!ref||!soundOn)return;let u=fileURL(ref);if(u){const filename=String(ref).replace(/\\/g,'/').split(/[?#]/,1)[0].split('/').pop().toLowerCase();currentSFXGain=SFX_GAIN_BY_FILE[filename]??1;updateAudioVolumes();currentSFXRef=ref;sfx.pause();sfx.src=u;sfx.currentTime=0;sfx.play().catch(()=>{})}}
+function playSound(ref){if(!ref||!soundOn)return;currentSFXRef=ref;let u=fileURL(ref);if(u){sfx.pause();sfx.src=u;sfx.currentTime=0;sfx.play().catch(()=>{})}}
 function switchMediaToPreloaded(media,ref){
   if(!media||!ref)return;
   const cachedURL=fileURL(ref);
