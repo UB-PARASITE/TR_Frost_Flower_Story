@@ -100,8 +100,8 @@
     </div>
     <div class="setting-item">
       <div class="setting-title"><span>♫ 音量</span><b id="volumeValue">100%</b></div>
-      <input id="volumeSlider" type="range" min="0" max="100" step="1" value="100" aria-label="音量">
-      <div class="volume-range"><span>靜音</span><span>最大</span></div>
+      <input id="volumeSlider" type="range" min="0" max="200" step="1" value="100" aria-label="音量">
+      <div class="volume-range"><span>0%</span><span>200%</span></div>
       <p class="setting-hint">調整整體音量。</p>
       <button class="primary" id="playVoiceBtn" type="button" style="width:100%;margin-top:10px" disabled>播放音效</button>
       <p class="setting-hint">重播目前配音。</p>
@@ -167,8 +167,10 @@ let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
 function markAssetIndexReady(){if(assetIndexSettled)return;assetIndexSettled=true;resolveAssetIndexReady()}
 const $=id=>document.getElementById(id);const bgm=new Audio();bgm.loop=true;bgm.volume=.4;const sfx=new Audio();sfx.volume=.6;
-function applyMasterVolume(value,save=true){const n=Math.max(0,Math.min(100,Number(value)||0));masterVolume=n/100;bgm.volume=.4*masterVolume;sfx.volume=.6*masterVolume;if($('volumeSlider'))$('volumeSlider').value=String(n);if($('volumeValue'))$('volumeValue').textContent=`${n}%`;if(save){try{localStorage.setItem('frostflower1-volume',String(n))}catch(e){}}}
-function initVolume(){let saved=100;try{const v=localStorage.getItem('frostflower1-volume');if(v!==null&&Number.isFinite(Number(v)))saved=Math.max(0,Math.min(100,Number(v)))}catch(e){}applyMasterVolume(saved,false)}
+let audioGainContext=null,bgmGainNode=null,sfxGainNode=null;
+function setupAudioGain(){if(bgmGainNode&&sfxGainNode)return true;const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return false;try{audioGainContext=new AudioContextClass();const bgmSource=audioGainContext.createMediaElementSource(bgm);const sfxSource=audioGainContext.createMediaElementSource(sfx);bgmGainNode=audioGainContext.createGain();sfxGainNode=audioGainContext.createGain();bgmSource.connect(bgmGainNode).connect(audioGainContext.destination);sfxSource.connect(sfxGainNode).connect(audioGainContext.destination);bgm.volume=1;sfx.volume=1;return true}catch(e){audioGainContext=null;bgmGainNode=null;sfxGainNode=null;return false}}
+function applyMasterVolume(value,save=true){const n=Math.max(0,Math.min(200,Number(value)||0));masterVolume=n/100;if(setupAudioGain()){bgmGainNode.gain.value=.4*masterVolume;sfxGainNode.gain.value=.6*masterVolume;if(audioGainContext.state==='suspended')audioGainContext.resume().catch(()=>{})}else{bgm.volume=Math.min(1,.4*masterVolume);sfx.volume=Math.min(1,.6*masterVolume)}if($('volumeSlider'))$('volumeSlider').value=String(n);if($('volumeValue'))$('volumeValue').textContent=`${n}%`;if(save){try{localStorage.setItem('frostflower1-volume',String(n))}catch(e){}}}
+function initVolume(){let saved=100;try{const v=localStorage.getItem('frostflower1-volume');if(v!==null&&Number.isFinite(Number(v)))saved=Math.max(0,Math.min(200,Number(v)))}catch(e){}applyMasterVolume(saved,false)}
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function htmlText(s){return escapeHTML(s||'').replace(/&lt;br\s*\/?&gt;/gi,'<br>')}
 const RAW_ASSET_BASE='https://raw.githubusercontent.com/UB-PARASITE/TR_Frost_Flower_Story/main/';
