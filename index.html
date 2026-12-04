@@ -699,7 +699,38 @@ function visualStateAtCurrentNode(){
   }
   return {ImgList:hasImgList?inheritedImgList:{},background:temporaryImage||persistentBG||'',activeImage:temporaryImage};
 }
-function setBGM(ref){if(ref==='off'){currentBGMRef='';bgm.pause();return}if(!ref||ref==='keep')return;currentBGMRef=ref;let u=fileURL(ref);if(u&&soundOn&&bgm.src!==u){bgm.src=u;bgm.play().catch(()=>{})}}
+function resolveBGMAtCurrentNode(){
+  let target='';
+  const chapterNodes=STORY?.script?.[chapter]||{};
+  // BGM persists until the next explicit BGM instruction on the active route.
+  for(let i=0;i<=position;i++){
+    const data=chapterNodes[route[i]]||{};
+    if(!Object.prototype.hasOwnProperty.call(data,'bgm'))continue;
+    const ref=data.bgm;
+    if(ref===undefined||ref===null||ref===''||ref==='keep')continue;
+    target=ref==='off'?'':String(ref);
+  }
+  return target;
+}
+function setBGM(ref){
+  if(ref==='off'){currentBGMRef='';bgm.pause();return}
+  if(!ref||ref==='keep')return;
+  currentBGMRef=ref;
+  const url=fileURL(ref);
+  if(!url||!soundOn)return;
+  if(bgm.src!==url){bgm.src=url;bgm.currentTime=0}
+  if(bgm.paused||bgm.ended)bgm.play().catch(()=>{});
+}
+function syncBGMToCurrentNode(){
+  const target=resolveBGMAtCurrentNode();
+  if(!target){
+    if(currentBGMRef||!bgm.paused)setBGM('off');
+    return;
+  }
+  const targetURL=fileURL(target);
+  const sameSource=Boolean(targetURL&&(bgm.src===targetURL||bgm.currentSrc===targetURL));
+  if(currentBGMRef!==target||!sameSource||(soundOn&&(bgm.paused||bgm.ended)))setBGM(target);
+}
 function playSound(ref){if(!ref||!soundOn)return;currentSFXRef=ref;let u=fileURL(ref);if(u){sfx.pause();sfx.src=u;sfx.currentTime=0;sfx.play().catch(()=>{})}}
 function switchMediaToPreloaded(media,ref){
   if(!media||!ref)return;
@@ -808,7 +839,7 @@ function renderSprites(imgList){
 }
 function renderArt(ref){let box=$('art');box.innerHTML='';if(!ref){box.classList.remove('show');return}box.classList.add('show');let u=fileURL(ref);if(u){let im=document.createElement('img');im.src=u;im.alt=ref;box.appendChild(im)}else{let m=document.createElement('div');m.className='missing';m.innerHTML=`<b>劇情圖片素材尚未載入</b>${escapeHTML(ref)}`;box.appendChild(m)}}
 function renderChoices(d){let box=$('choices');box.innerHTML='';let selection=d.selection;if(!selection){box.hidden=true;return}box.hidden=false;Object.entries(selection).forEach(([id,label])=>{let b=document.createElement('button');b.className='choice';b.textContent=label;b.onclick=e=>{e.stopPropagation();chooseBranch(id)};box.appendChild(b)})}
-function render(){if(dialogueHidden)setDialogueVisibility(false);let {key,data:d}=node();const visual=visualStateAtCurrentNode();setSceneBG(visual.background||FALLBACK);if(d.bgm)setBGM(d.bgm);if(d.sound)playSound(d.sound);$('speaker').textContent=d.name||'';$('line').innerHTML=htmlText(d.text);$('count').textContent=`${position+1} / ${route.length}`;$('progressName').textContent=`CHAPTER. ${chapter+1} · ${chapterTitles[chapter]}`;let pct=Math.round((position+1)/route.length*100);$('percent').textContent=pct+'%';$('fill').style.width=pct+'%';$('prevBtn').disabled=position===0;$('nextBtn').textContent=position===route.length-1?'完成本話 ✓':'下一段 →';$('hint').textContent=d.selection?'請選擇一條劇情路線':'SPACE / 點擊對話框　下一段 ▾';renderChoices(d);renderSprites(visual.ImgList);updateCurrentVoiceButton(d);$('art').innerHTML='';$('art').classList.remove('show');if(!historyEntries.length||historyEntries.at(-1).key!==key){historyEntries.push({key,chapter,name:d.name||'',text:d.text||'',route:route.slice()})}scheduleAuto()}
+function render(){if(dialogueHidden)setDialogueVisibility(false);let {key,data:d}=node();const visual=visualStateAtCurrentNode();setSceneBG(visual.background||FALLBACK);syncBGMToCurrentNode();if(d.sound)playSound(d.sound);$('speaker').textContent=d.name||'';$('line').innerHTML=htmlText(d.text);$('count').textContent=`${position+1} / ${route.length}`;$('progressName').textContent=`CHAPTER. ${chapter+1} · ${chapterTitles[chapter]}`;let pct=Math.round((position+1)/route.length*100);$('percent').textContent=pct+'%';$('fill').style.width=pct+'%';$('prevBtn').disabled=position===0;$('nextBtn').textContent=position===route.length-1?'完成本話 ✓':'下一段 →';$('hint').textContent=d.selection?'請選擇一條劇情路線':'SPACE / 點擊對話框　下一段 ▾';renderChoices(d);renderSprites(visual.ImgList);updateCurrentVoiceButton(d);$('art').innerHTML='';$('art').classList.remove('show');if(!historyEntries.length||historyEntries.at(-1).key!==key){historyEntries.push({key,chapter,name:d.name||'',text:d.text||'',route:route.slice()})}scheduleAuto()}
 function scheduleAuto(){stopAuto();if(!auto)return;let d=node().data;if(d.selection)return;let delay=Math.min(7000,2200+String(d.text||'').length*35);autoTimer=setTimeout(next,delay)}
 function next(){stopAuto();let d=node().data;if(d.selection){toast('請先選擇一條劇情路線');return}if(position<route.length-1){position++;render()}else{auto=false;$('autoBtn').textContent='關閉';$('finishText').textContent=`「${chapterTitles[chapter]}」已閱讀完成。`;$('nextChapterBtn').style.display=chapter<STORY.script.length-1?'':'none';openModal('finishModal')}}
 function previous(){stopAuto();if(position>0){position--;render()}}
