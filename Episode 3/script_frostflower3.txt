@@ -213,7 +213,7 @@
       },
       "22": {
         "name": "席德",
-        "text": "嗯。沙漠的夜晚可是相關寒冷。<br>這倒算不上是甚麼呢。",
+        "text": "嗯。沙漠的夜晚可是相當寒冷。<br>這倒算不上是甚麼呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
