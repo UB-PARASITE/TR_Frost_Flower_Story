@@ -1694,7 +1694,7 @@
       },
       "180": {
         "name": "賽莉亞",
-        "text": "快退後。人都靠來了。",
+        "text": "快退後。人都靠過來了。",
         "sound": "sound\\off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
