@@ -845,7 +845,7 @@
       },
       "85": {
         "name": "斯奧萊爾",
-        "text": "我覺得我來到冰島之前不知道這裡冷嗎？<br>我可是有備而來的。",
+        "text": "你覺得我來到冰島之前不知道這裡冷嗎？<br>我可是有備而來的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
