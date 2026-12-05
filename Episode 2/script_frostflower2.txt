@@ -2365,7 +2365,7 @@
       },
       "28": {
         "name": "貴族 C",
-        "text": "...斯奧萊爾．克勞斯。微笑．伊林斯。<br>席格蒙德．奧西亞斯。賽莉亞．貝拉特利斯。納魯西斯。",
+        "text": "...斯奧萊爾．克勞斯。微笑．伊林斯。<br>席格蒙德．奧西亞斯。賽莉亞．貝拉特里克斯。納魯西斯。",
         "background": "gui3/2026_PreWinter/StoryContents/bg015.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
