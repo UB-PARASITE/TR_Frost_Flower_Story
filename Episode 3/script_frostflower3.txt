@@ -3,7 +3,7 @@
   "episode": "Episode.3",
   "episode_image": { "image":"gui3/2026_PreWinter/StoryContents/StoryContents_EpImg01.png", "rect":{"x":672, "y":0, "x1":335, "y1":401} },
   "episode_title": "沉睡在霜花下的名字",
-  "chapter_title": "白色天堂與死囚@摘下逃亡者的面具@首席與次席，刀鋒的距離@[SIDE] 王子們的會議@[SIDE] 天才工藝師，現在罷工中",
+  "chapter_title": "白色天堂與死囚@摘下逃亡者的面具@首席與次席，劍鋒的距離@[SIDE] 王子們的會議@[SIDE] 天才工藝師，現在罷工中",
   "chapter_tooltip": [
 	"2026년 12월 2일 점검 후부터 ~ 2026년 12월 16일 점검 전까지 기간 내 접속 시<br><color=ffcc00>서리꽃 메모리 스톤 III</color>을 획득할 수 있습니다.",
 	"2026년 12월 2일 점검 후부터 ~ 2026년 12월 16일 점검 전까지 기간 내 접속 시<br><color=ffcc00>서리꽃 메모리 스톤 III</color>을 획득할 수 있습니다.",
