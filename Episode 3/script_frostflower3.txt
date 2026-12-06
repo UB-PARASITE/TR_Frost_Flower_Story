@@ -3307,12 +3307,12 @@
     },
     {
       "1": {
-        "text": "펠리시온 사관학교",
+        "text": "費利西昂軍校",
         "background": "gui3/2026_PreWinter/StoryContents/bg031.png"
       },
       "2": {
         "name": "塞拉比斯",
-        "text": "(....역시 본섬은 사람이 많네.<br>서리꽃 빙도와는 공기가 아예 달라.)",
+        "text": "(...果然本島就是人多啊。<br>跟霜花冰島的氣氛完全不一樣。)",
         "sound": "sound\\wishstone_crowded.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3323,7 +3323,7 @@
       },
       "3": {
         "name": "塞拉比斯",
-        "text": "(......으음. 다들 강해 보인다...<br>제복을 입고 있어서 그런가..)",
+        "text": "(......嗯嗯。大家看起來都很強呢...<br>是因為穿著制服嗎...)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3333,7 +3333,7 @@
       },
       "4": {
         "name": "塞拉比斯",
-        "text": "(...그래도 열심히 해볼 거야.<br>여기서라면... 나도 좀 더 강해질 수 있겠지.<br>그러면....)",
+        "text": "(...即使是這樣，我也會努力的。<br>在這裡的話... 我應該也能變得更強吧。<br>這樣的話...)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3343,7 +3343,7 @@
       },
       "5": {
         "name": "同學 A",
-        "text": "여. 여기서 뭐 해?<br>다들 집합하라고 했잖아.",
+        "text": "唷。你在做甚麼？<br>要集合了。",
         "bgm": "sound\\bgm\\wishstone_happy.ogg",
         "sound": "sound\\off",
         "ImgList":{
@@ -3355,7 +3355,7 @@
       },
       "6": {
         "name": "塞拉比斯",
-        "text": "...아! 안녕. 너도 신입생이야?",
+        "text": "...啊！你好。你也是新生嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3365,7 +3365,7 @@
       },
       "7": {
         "name": "塞拉比斯",
-        "text": "하하, 여긴 처음이라... 좀 헤매고 있었어.",
+        "text": "哈哈，因為我第一次來... 所以有點迷路了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3375,7 +3375,7 @@
       },
       "8": {
         "name": "同學 A",
-        "text": "오호... 다른 섬에서 왔나 보네?<br>너, 세라피스 노엘이지?",
+        "text": "喔喔... 你應該是從其他島來的吧？<br>那，你就是塞拉比斯．諾爾吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3385,7 +3385,7 @@
       },
       "9": {
         "name": "塞拉比斯",
-        "text": "날 알아?",
+        "text": "你認識我嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3395,7 +3395,7 @@
       },
       "10": {
         "name": "同學 A",
-        "text": "알지. 네 소문, 벌써 학교에 쫙 퍼졌는데.",
+        "text": "當然。你的傳聞，早就傳遍整間軍校了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3405,7 +3405,7 @@
       },
       "11": {
         "name": "塞拉比斯",
-        "text": "으응? 그랬어? 나 유명해?",
+        "text": "嗯嗯？是這樣嗎？我很有名嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3415,7 +3415,7 @@
       },
       "12": {
         "name": "同學 B",
-        "text": "아하핫! 얘 좀 봐.<br>순진한 거야, 진짜 모르는 거야?",
+        "text": "啊哈哈！這 傢 伙。<br>到底是太天真，還是真的不知道啊？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3425,15 +3425,15 @@
       },
       "13": {
         "name": "同學 B",
-        "text": "우리 신입 동기 중에,<br>시오넬 클라우스랑 세라피스 노엘 모르는 사람이 누가 있어?"
+        "text": "在我們這屆裡，<br>有誰會不認識斯奧萊爾．克勞斯和塞拉比斯．諾爾啊？"
       },
       "14": {
         "name": "同學 A",
-        "text": "그러니까.<br>너, 되게 아깝게 수석 자리를 놓쳤다며."
+        "text": "就是啊。<br>好像說，你跟首席的位置失之交臂了。"
       },
       "15": {
         "name": "塞拉比斯",
-        "text": "아하하.. 등수 같은 건 중요하지 않다고 생각하지만...<br>뭐든 배울 수 있다면 차석도 상관없어.",
+        "text": "啊哈哈... 我覺得名次甚麼的都不是很重要...<br>只要能學到東西，就算是次席也沒關係。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3443,7 +3443,7 @@
       },
       "16": {
         "name": "同學 A",
-        "text": "뭐야. 우리 차석은 성격 되게 좋네.",
+        "text": "甚麼啊。我們的次席個性還真好。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3453,7 +3453,7 @@
       },
       "17": {
         "name": "塞拉比斯",
-        "text": "응?",
+        "text": "嗯？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3463,7 +3463,7 @@
       },
       "18": {
         "name": "同學 A",
-        "text": "시오넬 클라우스 왕자, 만나 봤어?",
+        "text": "斯奧萊爾．克勞斯王子，你見過嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3473,11 +3473,11 @@
       },
       "19": {
         "name": "同學 B",
-        "text": "와, 나는 무서워서 말도 못 붙이겠더라."
+        "text": "哇，我怕得連話都不敢跟他說。"
       },
       "20": {
         "name": "同學 B",
-        "text": "우왓!! 저기, 저 사람. 시오넬 왕자.",
+        "text": "嗚哇！！那邊，那個。是斯奧萊爾王子。",
         "bgm": "off"
       },
       "21": {
@@ -3493,7 +3493,7 @@
       },
       "22": {
         "name": "同學 A",
-        "text": "입학식 날. 기억해?<br>대표 선서하는데 눈빛이 사람 하나 죽이고 올라온 줄 알았다니까.",
+        "text": "入學典禮那天。還記得嗎？<br>他上台代表新生宣誓的時候，眼神好像殺了人一樣。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_crying_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3503,11 +3503,11 @@
       },
       "23": {
         "name": "同學 B",
-        "text": "나도... 말도 못 붙이겠어.<br>항상 훈련하거나 책만 읽고...."
+        "text": "是啊... 完全無法開口跟他說話。<br>要嘛一直在訓練，要嘛就一直在讀書..."
       },
       "24": {
         "name": "同學 A",
-        "text": "소문 몰라? 왕실의 망나니라더라.<br>눈에 거슬리면 다 때려 부순다는데...."
+        "text": "沒聽說過嗎？他是王室裡的暴君。<br>只要看不順眼就把一切都毀掉..."
       },
       "25": {
         "name": "斯奧萊爾",
@@ -3521,7 +3521,7 @@
       },
       "26": {
         "name": "同學 B",
-        "text": "히익!! 야! 목소리 낮춰!!<br>방금 이쪽 봤잖아!!",
+        "text": "咿！！喂！小聲點！！<br>他剛才往這邊看了！！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_normal_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3531,7 +3531,7 @@
       },
       "27": {
         "name": "塞拉比斯",
-        "text": "(.....그 정돈가? 그냥 멋진데....)",
+        "text": "(......有那麼誇張嗎？我倒覺得他挺帥的...)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3541,11 +3541,11 @@
       },
       "28": {
         "name": "塞拉比斯",
-        "text": "............수석.... 대단하네...<br>엄청 강하겠지?"
+        "text": "............首席... 很厲害啊...<br>想必一定很強了。"
       },
       "29": {
         "name": "同學 A",
-        "text": "당연히 강하겠지.<br>소문으로는..... '정령 각인자'라고 하던데....",
+        "text": "當然很強啊。<br>聽說...... 他是「精靈刻印者」...",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3556,7 +3556,7 @@
       },
       "30": {
         "name": "塞拉比斯",
-        "text": "(.............정령 각인.)",
+        "text": "(............精靈的刻印。)",
         "bgm": "sound\\bgm\\wishstone_DwellingPlace.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3567,7 +3567,7 @@
       },
       "31": {
         "name": "同學 B",
-        "text": "맞아. 나도 들은 적 있어.",
+        "text": "是啊。我也聽說過。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3577,7 +3577,7 @@
       },
       "32": {
         "name": "同學 B",
-        "text": "감정의 제도 깊은 심해에 사는 정령....<br>말이 정령이지, '네레이드' 정도면 거의 신급이잖아.",
+        "text": "住在情感群島深海中的精靈...<br>雖然是精靈，但如果是「涅瑞伊得斯」根本就是神明般的存在吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"cut_033", "rect":{"x":403, "y":235, "x1":474, "y1":354}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3587,19 +3587,19 @@
       },
       "33": {
         "name": "同學 B",
-        "text": "그 네레이드의 눈에 들어 몸속에 각인된 사람은 최초라고 하던데...."
+        "text": "聽說他是第一個受到涅瑞伊得斯青睞，刻印進身體內的人..."
       },
       "34": {
         "name": "同學 A",
-        "text": "저런 인간이랑 어떻게 싸워?<br>정령의 힘만 사용한다면 그냥 탈 인간 아냐?"
+        "text": "怎麼可能跟那種人對練啊？<br>使用精靈的力量，不就已經超越人類了嗎？"
       },
       "35": {
         "name": "塞拉比斯",
-        "text": "(....네레이드... 책에서 읽은 적 있어...)"
+        "text": "(...涅瑞伊得斯... 我曾經在書上讀過...)"
       },
       "36": {
         "name": "塞拉比斯",
-        "text": "(정령과 어떻게 싸우는 걸까..?<br>정령이 몸 안에 있는데 어떻게 제어하는 거지...?)",
+        "text": "(要怎樣才能和精靈戰鬥...？<br>是怎樣控制在體內的精靈的呢...？)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3609,15 +3609,15 @@
       },
       "37": {
         "name": "塞拉比斯",
-        "text": "(정령의 힘으로.... 저렇게 강해질 수 있었던 걸까...?)"
+        "text": "(因為有精靈的力量... 才會變得那麼強大的嗎...？)"
       },
       "38": {
         "name": "塞拉比斯",
-        "text": "(...............궁금해....)"
+        "text": "(...............有點好奇...)"
       },
       "39": {
         "name": "塞拉比斯",
-        "text": "..............친해지고 싶어.",
+        "text": "...............我想跟他做朋友。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3628,7 +3628,7 @@
       },
       "40": {
         "name": "同學 A",
-        "text": "....뭐? 너 뭐라고 했냐?",
+        "text": "...啊？你說甚麼？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3638,7 +3638,7 @@
       },
       "41": {
         "name": "塞拉比斯",
-        "text": "친해지고 싶어. 이야기해 보고 싶어.",
+        "text": "我想跟他做朋友。我想跟他聊天。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3648,7 +3648,7 @@
       },
       "42": {
         "name": "同學 B",
-        "text": "아니... 너, 괜찮은 거냐?<br>갑자기 어떤 맥락으로 친해지고 싶다는 건지 모르겠네.",
+        "text": "不是... 你的頭，壞掉了嗎？<br>真不知道為甚麼你突然想跟他做朋友。",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3659,7 +3659,7 @@
       },
       "43": {
         "name": "同學 A",
-        "text": "망나니 왕자님한테 걷어 차여도 난 모른다?"
+        "text": "要是被那暴君王子踢飛我也不管喔？"
       },
       "44": {
         "name": "斯奧萊爾",
@@ -3674,7 +3674,7 @@
       },
       "45": {
         "name": "同學 B",
-        "text": "휴. 다행이다. 그냥 가네.<br>우리 얘기 못 들었나 봐.",
+        "text": "呼。太好了。他走掉了。<br>看來沒聽見我們說話。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3695,7 +3695,7 @@
       },
       "47": {
         "name": "同學 A",
-        "text": "괜히 눈 마주치지 말고.....",
+        "text": "總之最好別跟他對上眼吧......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3705,10 +3705,10 @@
       },
       "48": {
         "name": "同學 A",
-        "text": ".......어라? 세라피스, 어디 간 거야?"
+        "text": "......咦？塞拉比斯，你想去哪裡？"
       },
       "49": {
-        "text": "───.",
+        "text": "───。",
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png",
         "sound": "sound\\wishstone_run1.wav"
       },
@@ -3736,7 +3736,7 @@
       },
       "52": {
         "name": "塞拉比斯",
-        "text": "안녕. 이야기하는 건 처음이네.",
+        "text": "你好。這是我們第一次說話呢。",
         "bgm": "sound\\bgm\\wishstone_rain.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3747,7 +3747,7 @@
       },
       "53": {
         "name": "斯奧萊爾",
-        "text": "....넌 뭐지?",
+        "text": "...你是誰？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3757,7 +3757,7 @@
       },
       "54": {
         "name": "塞拉比斯",
-        "text": "아. 난 세라피스 노엘.<br>너랑 동기로 입학한 신입생이야.",
+        "text": "啊。我是塞拉比斯．諾爾。<br>我們是同一屆入學的學生。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3767,7 +3767,7 @@
       },
       "55": {
         "name": "斯奧萊爾",
-        "text": "...그런가. 용건이 있나?",
+        "text": "...這樣啊。你有甚麼事？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3777,7 +3777,7 @@
       },
       "56": {
         "name": "塞拉比斯",
-        "text": "아, 응. 있어.",
+        "text": "啊，嗯。我有。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3787,7 +3787,7 @@
       },
       "57": {
         "name": "塞拉比斯",
-        "text": "나, 시오넬이랑 친해지고 싶어.",
+        "text": "我想跟斯奧萊爾做朋友。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3807,11 +3807,11 @@
       },
       "59": {
         "name": "斯奧萊爾",
-        "text": "난 딱히 친구를 사귀러 온 게 아닌데."
+        "text": "我可不是為了交朋友才來這裡的。"
       },
       "60": {
         "name": "斯奧萊爾",
-        "text": "다른 놈을 알아봐. 간다.",
+        "text": "去找別人吧。我要走了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_crying_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3821,7 +3821,7 @@
       },
       "61": {
         "name": "塞拉比斯",
-        "text": "....어라? 가버렸다.....",
+        "text": "...咦？就這樣走掉了......",
         "sound": "sound\\wishstone_walk1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3832,7 +3832,7 @@
       },
       "62": {
         "name": "塞拉比斯",
-        "text": "...괜찮아. 또 만날 텐데, 뭐.",
+        "text": "...沒關係。反正之後還會再見面，的吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3841,7 +3841,7 @@
         }
       },
       "63": {
-        "text": "잠시 후.",
+        "text": "不久之後。",
         "background": "gui3/2026_PreWinter/StoryContents/bg033.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3852,7 +3852,7 @@
       },
       "64": {
         "name": "塞拉比斯",
-        "text": "혼자 다니면 쓸쓸하잖아.<br>친구 있으면 학교생활도 덜 외롭지 않을까?",
+        "text": "一個人會很孤獨的吧。<br>有朋友的話，校園生活應該就沒那麼寂寞吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3862,7 +3862,7 @@
       },
       "65": {
         "name": "斯奧萊爾",
-        "text": "안 쓸쓸하다만.",
+        "text": "我不覺得寂寞。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_crying_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3872,7 +3872,7 @@
       },
       "66": {
         "name": "塞拉比斯",
-        "text": "그래...? 그럼 음....<br>같이 공부할래? 나, 차석 입학생이거든.",
+        "text": "好吧...？那麼....<br>要一起讀書嗎？我，是以次席的成績考進來的喔。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_crying_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3882,11 +3882,11 @@
       },
       "67": {
         "name": "塞拉比斯",
-        "text": "아깝게 차석으로 들어왔지만, 같이 공부하면..."
+        "text": "雖然很遺憾是次席，但如果一起讀書的話..."
       },
       "68": {
         "name": "斯奧萊爾",
-        "text": "....혼자의 힘으로도 수석 입학을 했다.<br>네 도움을 받을 생각은 없어.",
+        "text": "...我靠自己的實力以首席入學的。<br>我不需要你幫忙。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3896,7 +3896,7 @@
       },
       "69": {
         "name": "斯奧萊爾",
-        "text": "그리고 무엇보다.",
+        "text": "而且重點是。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3906,7 +3906,7 @@
       },
       "70": {
         "name": "斯奧萊爾",
-        "text": "귀찮군.",
+        "text": "很煩。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3916,7 +3916,7 @@
       },
       "71": {
         "name": "塞拉比斯",
-        "text": "...........또 갔다.",
+        "text": "............又走掉了。",
         "sound": "sound\\wishstone_walk1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3927,7 +3927,7 @@
       },
       "72": {
         "name": "塞拉比斯",
-        "text": ".....아하하. 내가 너무 들이댔나?",
+        "text": "......啊哈哈。我太進取了嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3937,7 +3937,7 @@
       },
       "73": {
         "name": "塞拉比斯",
-        "text": "...내일은 달라지려나.",
+        "text": "...萬一明天可能不一樣呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3946,7 +3946,7 @@
         }
       },
       "74": {
-        "text": "다음 날.",
+        "text": "第二天。",
         "background": "gui3/2026_PreWinter/StoryContents/bg031.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3957,7 +3957,7 @@
       },
       "75": {
         "name": "塞拉比斯",
-        "text": "시오넬~",
+        "text": "斯奧萊爾～",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3976,7 +3976,7 @@
         }
       },
       "77": {
-        "text": "다다음 날.",
+        "text": "後天。",
         "background": "gui3/2026_PreWinter/StoryContents/bg032.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3987,7 +3987,7 @@
       },
       "78": {
         "name": "塞拉比斯",
-        "text": "시오넬. 뭐해?",
+        "text": "斯奧萊爾。在做甚麼？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_crying_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3997,7 +3997,7 @@
       },
       "79": {
         "name": "斯奧萊爾",
-        "text": "책. 꺼져.",
+        "text": "讀書。滾。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_4_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_crying_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4006,7 +4006,7 @@
         }
       },
       "80": {
-        "text": "그리고 또 다음 날.",
+        "text": "再第二天。",
         "background": "gui3/2026_PreWinter/StoryContents/bg033.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4017,7 +4017,7 @@
       },
       "81": {
         "name": "塞拉比斯",
-        "text": "....시오네엘.....",
+        "text": "...斯奧萊爾爾......",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_shine_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4038,7 +4038,7 @@
       },
       "83": {
         "name": "斯奧萊爾",
-        "text": "눈알 그렇게 굴리지 마라. 안 통하니까.",
+        "text": "別那樣拋媚眼。對我沒用的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_shine_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4048,10 +4048,10 @@
       },
       "84": {
         "name": "斯奧萊爾",
-        "text": "책에 그림자가 지는군. 비켜."
+        "text": "你的影子擋住我看書。讓開。"
       },
       "85": {
-        "text": "다음 주까지도.",
+        "text": "然後下個星期。",
         "background": "gui3/2026_PreWinter/StoryContents/bg031.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4062,7 +4062,7 @@
       },
       "86": {
         "name": "塞拉比斯",
-        "text": "시오넬, 안녕? 오늘도 꺼질까?",
+        "text": "斯奧萊爾，你好嗎？我今天也要滾嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4072,7 +4072,7 @@
       },
       "87": {
         "name": "斯奧萊爾",
-        "text": ".........하아.",
+        "text": ".........哈啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_upset", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4082,7 +4082,7 @@
       },
       "88": {
         "name": "斯奧萊爾",
-        "text": ".........넌 지치지도 않나.",
+        "text": ".........你都不累的嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_upset_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4092,7 +4092,7 @@
       },
       "89": {
         "name": "塞拉比斯",
-        "text": "응? 아... 지친다고 생각해 본 적은 딱히...",
+        "text": "嗯？啊... 我倒沒想過會累...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4102,7 +4102,7 @@
       },
       "90": {
         "name": "斯奧萊爾",
-        "text": "...어떻게든 왕자의 환심이라도 사서 출세해 보려는 건가.<br>그런 거라면 번지수를 잘못 찾았다.",
+        "text": "...是打算討好王子，方便之後扶搖直上嗎？<br>那樣的話你可找錯人了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4112,7 +4112,7 @@
       },
       "91": {
         "name": "斯奧萊爾",
-        "text": "안타깝게도.... 내가 썩 녹록지가 않거든.",
+        "text": "很遺憾... 我不是那麼好說話的人。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_provoke", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4122,7 +4122,7 @@
       },
       "92": {
         "name": "斯奧萊爾",
-        "text": "난 네놈에게 쥐여줄 동아줄도 없고...<br>생글거리는 낯짝만 보면 손목부터 꺾고 싶어서."
+        "text": "我不是個能讓你依靠的靠山...<br>只是看到那幅嘻皮笑臉就忍不住想先折斷你的手腕。"
       },
       "93": {
         "name": "塞拉比斯",
@@ -4136,7 +4136,7 @@
       },
       "94": {
         "name": "斯奧萊爾",
-        "text": "목적이 뭐든 간에, 떨어져.<br>두 번 경고 안 한다.",
+        "text": "不管你有甚麼目的，給我滾。<br>這是最後的警告。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_angry", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4146,7 +4146,7 @@
       },
       "95": {
         "name": "塞拉比斯",
-        "text": "출세 줄....? 난 그런 거 필요 없는데...",
+        "text": "靠山...？我才不需要...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_angry_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4156,7 +4156,7 @@
       },
       "96": {
         "name": "塞拉比斯",
-        "text": "그냥... 친구가 되고 싶고, 널 알고 싶어.",
+        "text": "我只是... 想和你做朋友，想更了解你。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_angry_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4166,7 +4166,7 @@
       },
       "97": {
         "name": "斯奧萊爾",
-        "text": ".......길게 말 섞기 싫군.<br>가겠다.",
+        "text": "......懶得再跟你說。<br>我要走了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_uniform_crying_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4176,7 +4176,7 @@
       },
       "98": {
         "name": "塞拉比斯",
-        "text": "...아! 그래. 귀찮게 해서 미안.",
+        "text": "...啊！好吧。對不起一直纏著你。",
         "sound": "sound\\wishstone_walk1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4187,7 +4187,7 @@
       },
       "99": {
         "name": "塞拉比斯",
-        "text": "그래도....! 오늘은 이야기 길게 해서 좋았어, 시오넬!",
+        "text": "不過...! 好開心今天說話的時間變長了，斯奧萊爾！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4197,7 +4197,7 @@
       },
       "100": {
         "name": "塞拉比斯",
-        "text": "내일 보자-!",
+        "text": "明天見-！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4218,7 +4218,7 @@
       },
       "102": {
         "name": "斯奧萊爾",
-        "text": "...하아. 저렇게 끈질긴 놈은 처음이군.",
+        "text": "...哈啊。這麼死纏爛打的人，還是第一次見到。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4228,7 +4228,7 @@
       },
       "103": {
         "name": "???",
-        "text": "시오넬.",
+        "text": "斯奧萊爾。",
         "sound": "sound\\wishstone_Magic.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4249,7 +4249,7 @@
       },
       "105": {
         "name": "???",
-        "text": "시오넬 클라우스.",
+        "text": "斯奧萊爾．克勞斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4259,7 +4259,7 @@
       },
       "106": {
         "name": "斯奧萊爾",
-        "text": "...네레이드. 밖에선 말 걸지 말아 줬으면 하는데.<br>혼잣말하는 미친놈 취급받긴 싫으니.",
+        "text": "...涅瑞伊得斯。別在公眾場合跟我說話。<br>我可不想被當成自言自語的瘋子。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4268,7 +4268,7 @@
         }
       },
       "107": {
-        "name": "네레이드의 목소리",
+        "name": "涅瑞伊得斯的聲音",
         "text": ".................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4278,8 +4278,8 @@
         }
       },
       "108": {
-        "name": "네레이드의 목소리",
-        "text": "조심해.",
+        "name": "涅瑞伊得斯的聲音",
+        "text": "小心。",
         "bgm": "sound\\bgm\\wishstone_DwellingPlace.ogg"
       },
       "109": {
@@ -4293,8 +4293,8 @@
         }
       },
       "110": {
-        "name": "네레이드의 목소리",
-        "text": "세라피스 노엘.<br>보통의 힘을 가진 아이는 아니군.",
+        "name": "涅瑞伊得斯的聲音",
+        "text": "塞拉比斯．諾爾。<br>看來不是個光有力氣的孩子。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_crying_1_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4304,7 +4304,7 @@
       },
       "111": {
         "name": "斯奧萊爾",
-        "text": "...위험한가?",
+        "text": "...很危險嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_crying_1", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4313,8 +4313,8 @@
         }
       },
       "112": {
-        "name": "네레이드의 목소리",
-        "text": "단정할 순 없다.<br>에너지가 불안정해서 읽히지 않아.",
+        "name": "涅瑞伊得斯的聲音",
+        "text": "還不能下定論。<br>能量很不穩定，需要觀察一下。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_crying_1_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4323,8 +4323,8 @@
         }
       },
       "113": {
-        "name": "네레이드의 목소리",
-        "text": "그러니... 위험한 상황에선, 나의 힘을 빌려."
+        "name": "涅瑞伊得斯的聲音",
+        "text": "所以... 遇到危險的話，借用我的力量吧。"
       },
       "114": {
         "name": "斯奧萊爾",
@@ -4348,7 +4348,7 @@
       },
       "116": {
         "name": "斯奧萊爾",
-        "text": "(..............쟤가? ..........)",
+        "text": "(...............他嗎？.........)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_shine_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4358,7 +4358,7 @@
       },
       "117": {
         "name": "斯奧萊爾",
-        "text": "...기우가 지나치군, 네레이드.",
+        "text": "...看來擔心得太多了，涅瑞伊得斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4368,11 +4368,11 @@
       },
       "118": {
         "name": "斯奧萊爾",
-        "text": "고작 신입 생도 하나 상대하는데 네 힘을 끌어다 쓸 일은....."
+        "text": "不過是對付一個新生，還不需要你的力量......"
       },
       "119": {
         "name": "斯奧萊爾",
-        "text": "없다.",
+        "text": "不可能。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4382,7 +4382,7 @@
         }
       },
       "120": {
-        "text": "이후의 어느 날.",
+        "text": "在那之後的某一天。",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4392,11 +4392,11 @@
         }
       },
       "121": {
-        "text": "서리꽃 빙도, 기사 훈련소"
+        "text": "霜花冰島，騎士訓練所"
       },
       "122": {
         "name": "斯奧萊爾",
-        "text": "(........원정 훈련 장소는... 서리꽃 빙도인가.)",
+        "text": "(.........遠征訓練的地點是... 霜花冰島啊。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4406,11 +4406,11 @@
       },
       "123": {
         "name": "斯奧萊爾",
-        "text": "(혹한의 날씨에서의 전투 훈련이라.<br>...확실히 차가운 날씨다. 왕국의 날씨와는 전혀 달라.)"
+        "text": "(在嚴寒天氣下進行戰鬥訓練。<br>...確實很冷。跟本島的天氣截然不同。)"
       },
       "124": {
         "name": "斯奧萊爾",
-        "text": "(........젠장. 귀 끝이 얼어붙을 것 같아.)",
+        "text": "(.........可惡。耳尖都快凍僵了。)",
         "sound": "sound\\wishstone_windy.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4421,7 +4421,7 @@
       },
       "125": {
         "name": "斯奧萊爾",
-        "text": "(.....그렇지만, 숨 막히는 왕궁 속에서 썩어가는 것보단...<br>차라리 이 시린 설원 위에서 구르는 편이 낫다.)",
+        "text": "(......不過，比起在令人窒息的王宮裡逐漸腐朽...<br>我寧願在這冰冷的雪原上打滾。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4436,7 +4436,7 @@
       },
       "127": {
         "name": "斯奧萊爾",
-        "text": ".......하아. 곧 오겠군.",
+        "text": "......哈啊。應該很快就來了吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4446,11 +4446,11 @@
       },
       "128": {
         "name": "斯奧萊爾",
-        "text": "아마도 3초 안에.................<br>...............<br>......"
+        "text": "大概3秒內.................<br>...............<br>......"
       },
       "129": {
         "name": "塞拉比斯",
-        "text": "시오넬. 안녕.",
+        "text": "斯奧萊爾。你好。",
         "bgm": "sound\\bgm\\wishstone_pianoVersion.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4461,7 +4461,7 @@
       },
       "130": {
         "name": "斯奧萊爾",
-        "text": "역시 왔군.",
+        "text": "果然。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_3", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4471,7 +4471,7 @@
       },
       "131": {
         "name": "塞拉比斯",
-        "text": "응. 원정 훈련은? 할만했어?<br>여기, 내 고향이거든. 후후. 예쁜 곳이지?",
+        "text": "嗯。遠征訓練怎麼樣？習慣嗎？<br>這裡，是我的故鄉呢。呵呵。很漂亮吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_3_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4481,7 +4481,7 @@
       },
       "132": {
         "name": "斯奧萊爾",
-        "text": "....예쁘다? 그런 감상에 젖어본 적, 없는데.",
+        "text": "...漂亮？這種閒情逸致，我從來都沒有。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4491,7 +4491,7 @@
       },
       "133": {
         "name": "塞拉比斯",
-        "text": "그야... 주변도 안 둘러보고, 쉬는 시간에도 책만 읽으니 그렇지.",
+        "text": "那是... 因為你都不看看周圍，連休息時間也只顧著看書啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4501,11 +4501,11 @@
       },
       "134": {
         "name": "塞拉比斯",
-        "text": "아까 훈련 끝나고, 다들 관광지 둘러보러 갔어.<br>시오넬만 안 보이길래... 찾았거든."
+        "text": "剛才訓練結束後，大家都去觀光景點。<br>但只有斯奧萊爾不見了... 所以就來找你了。"
       },
       "135": {
         "name": "斯奧萊爾",
-        "text": ".................옆에 앉아도 된다고 허락하지 않았다.",
+        "text": "..................我沒批准你坐在我旁邊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4515,7 +4515,7 @@
       },
       "136": {
         "name": "塞拉比斯",
-        "text": "허락, 안 해 줄 거야?",
+        "text": "滾開，這句我倒是沒聽到呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4535,7 +4535,7 @@
       },
       "138": {
         "name": "斯奧萊爾",
-        "text": "세라피스 노엘.<br>너. 끈질기군.",
+        "text": "塞拉比斯．諾爾。<br>你。還真是死纏爛打。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4545,7 +4545,7 @@
       },
       "139": {
         "name": "塞拉比斯",
-        "text": "하하. 노력은 자신 있거든.<br>그래도... 덕분에 시오넬이랑 대화하는 시간도 길어진 것 같고.",
+        "text": "哈哈。我對自己的毅力可是很有自信的。<br>不過... 因為這樣，跟斯奧萊爾說話的時間慢慢增加了呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4555,7 +4555,7 @@
       },
       "140": {
         "name": "斯奧萊爾",
-        "text": "(.........대화?<br>이 녀석이 억지로 말 붙인 것뿐인데.)",
+        "text": "(.........說話？<br>明明只是單方面搭訕而已吧。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4565,7 +4565,7 @@
       },
       "141": {
         "name": "塞拉比斯",
-        "text": "...있지, 시오넬은 왜 사관학교에 들어왔어?",
+        "text": "...話說，為甚麼斯奧萊爾會入讀軍校呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4575,11 +4575,11 @@
       },
       "142": {
         "name": "塞拉比斯",
-        "text": "왕자들이 보통 사관학교에 가는 건 흔한 일이긴 하지만...<br>시오넬은 뭔가 다른 것 같아서."
+        "text": "王子會入讀軍校，倒不是罕有的事...<br>但總感覺斯奧萊爾還有甚麼內情。"
       },
       "143": {
         "name": "斯奧萊爾",
-        "text": "(..............왕자.)",
+        "text": "(...............王子。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4589,7 +4589,7 @@
       },
       "144": {
         "name": "斯奧萊爾",
-        "text": "네놈은 궁금한 것도 많군.<br>소원이라면 말해주겠다.",
+        "text": "你這傢伙的好奇心真強。<br>那麼想知道就告訴你吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4599,7 +4599,7 @@
       },
       "145": {
         "name": "斯奧萊爾",
-        "text": "왕족이 칼날을 벼르는 이유 따위 뻔하지 않겠나.<br>내 목숨줄을 지킬 내 칼날을 쥐려는 것뿐이다.",
+        "text": "王族會磨礪刀刃的原因，很明顯吧。<br>我只是想握住一把能保住自己性命的劍而已。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4609,7 +4609,7 @@
       },
       "146": {
         "name": "塞拉比斯",
-        "text": ".......아. 살아남기 위해서 강해지려는 건가...",
+        "text": "......啊。想變強只是為了活下去嗎...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4619,7 +4619,7 @@
       },
       "147": {
         "name": "塞拉比斯",
-        "text": "....그렇구나. 시오넬은... '정령 각인자'니까,<br>그 정령의 힘 덕분에 그렇게 흔들리지 않고 강해질 수 있었던 거네."
+        "text": "...原來如此。因為斯奧萊爾是... 「精靈刻印者」，<br>全靠精靈的力量，所以才能變得這麼堅定而強大吧。"
       },
       "148": {
         "name": "斯奧萊爾",
@@ -4634,7 +4634,7 @@
       },
       "149": {
         "name": "塞拉比斯",
-        "text": "...하핫, 멋지다. 역시, 더 친해지고 싶어.",
+        "text": "...哈哈，好厲害啊。果然，我還是想跟你變得更加親近。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_shine_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4644,7 +4644,7 @@
       },
       "150": {
         "name": "斯奧萊爾",
-        "text": ".........방금. 뭐라고 했지?",
+        "text": ".........剛才。你說了甚麼？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4654,7 +4654,7 @@
       },
       "151": {
         "name": "塞拉比斯",
-        "text": "응? 더 친해지고 싶다고....",
+        "text": "嗯？我說想跟你變得更加親近...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4664,7 +4664,7 @@
       },
       "152": {
         "name": "斯奧萊爾",
-        "text": "아니, 그전에.",
+        "text": "不對，再上一句。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4674,7 +4674,7 @@
       },
       "153": {
         "name": "斯奧萊爾",
-        "text": "정령의 힘, 덕분이라.... 세라피스 노엘. 착각이 지나쳐.",
+        "text": "全靠，精靈的力量嗎... 塞拉比斯．諾爾。你的妄想也很嚴重啊。",
         "bgm": "sound\\bgm\\wishstone_ADreamWorld.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4685,11 +4685,11 @@
       },
       "154": {
         "name": "斯奧萊爾",
-        "text": "너는 내가 지금까지 살아남은 게 정령의 힘 때문이라 생각하나?"
+        "text": "你覺得我能活到現在是因為精靈的力量嗎？"
       },
       "155": {
         "name": "斯奧萊爾",
-        "text": "아니. 나는 정령 없이도 모든 걸 해냈고,<br>이깟 능력 없이도 그 피비린내 나는 궁에서 어떻게든 살아남았어.",
+        "text": "不對。就算沒有精靈我也可以，<br>就算沒有這點力量，我也能在座滿佈鮮血的王宮裡活下來。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4699,11 +4699,11 @@
       },
       "156": {
         "name": "斯奧萊爾",
-        "text": "지금 당장 내 심장을 도려내고, 정령을 적출해낸다 한들."
+        "text": "就算現在立刻打開胸口，把精靈拿出來也一樣。"
       },
       "157": {
         "name": "斯奧萊爾",
-        "text": "달라지는 건, 없다.",
+        "text": "甚麼改變，都不會有。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4714,7 +4714,7 @@
       },
       "158": {
         "name": "斯奧萊爾",
-        "text": "....먼저 가지.",
+        "text": "...我先走了。",
         "sound": "sound\\wishstone_walk1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4725,7 +4725,7 @@
       },
       "159": {
         "name": "塞拉比斯",
-        "text": ".............!!<br>시오넬.",
+        "text": "............！！<br>斯奧萊爾。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4746,7 +4746,7 @@
       },
       "161": {
         "name": "塞拉比斯",
-        "text": "...하하, 나 때문에 화가 났다면... 미안.<br>나는 단지.............",
+        "text": "...哈哈，如果是因為我而生氣的話... 對不起。<br>我只是............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4756,7 +4756,7 @@
       },
       "162": {
         "name": "塞拉比斯",
-        "text": "..........너랑 한 번 붙어보고 싶어.",
+        "text": ".........我想跟你交手一次而已。",
         "bgm": "sound\\bgm\\lobby\\bgm_2026 FrostFlower Isle_02.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4767,7 +4767,7 @@
       },
       "163": {
         "name": "斯奧萊爾",
-        "text": "...............무슨 의미지.",
+        "text": "...............在說甚麼。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4777,7 +4777,7 @@
       },
       "164": {
         "name": "塞拉比斯",
-        "text": "네 강함을 보고 싶어. 어떤 방식으로라도 좋아.",
+        "text": "我想看看你的實力。無論甚麼方式也可以。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4787,7 +4787,7 @@
       },
       "165": {
         "name": "斯奧萊爾",
-        "text": "내가 왜 쓸모없는 에너지 소비를 해야 하지?",
+        "text": "為甚麼我得白費氣力做這種毫無意義的事？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4797,7 +4797,7 @@
       },
       "166": {
         "name": "塞拉比斯",
-        "text": "...아하하! 그러네. 그럴 필요 없긴 해.",
+        "text": "...啊哈哈！也是。確實沒那個必要呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4807,7 +4807,7 @@
       },
       "167": {
         "name": "塞拉比斯",
-        "text": "...그럼, 이건 어떨까? 대결에서 내가 이기면...<br>나랑 친구가 되어줘.",
+        "text": "...那麼，這樣吧？要是我贏了...<br>就請你跟我成為朋友吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4817,7 +4817,7 @@
       },
       "168": {
         "name": "斯奧萊爾",
-        "text": "................친구.",
+        "text": "...............朋友。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4827,7 +4827,7 @@
       },
       "169": {
         "name": "斯奧萊爾",
-        "text": "그럼. 내가 이기면?",
+        "text": "那麼。如果是我贏了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4837,7 +4837,7 @@
       },
       "170": {
         "name": "塞拉比斯",
-        "text": "어~... 시오넬이 원하는 거 들어주기?",
+        "text": "嗯～... 那就答應斯奧萊爾任何一個要求吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4847,7 +4847,7 @@
       },
       "171": {
         "name": "斯奧萊爾",
-        "text": "네게 원하는 건 없는데.",
+        "text": "我對你沒甚麼要求。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4857,7 +4857,7 @@
       },
       "172": {
         "name": "塞拉比斯",
-        "text": "...이런. 그 정도구나. 나한테 정말 관심 없네.",
+        "text": "...這樣啊。原來如此。你真的對我一點興趣也沒有呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4867,7 +4867,7 @@
       },
       "173": {
         "name": "斯奧萊爾",
-        "text": "(..............원하는 건 없다.<br>그렇지만.....)",
+        "text": "(...............沒甚麼要求。<br>只不過.....)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4876,8 +4876,8 @@
         }
       },
       "174": {
-        "name": "회상 속 네레이드",
-        "text": "세라피스 노엘.<br>보통의 힘을 가진 아이는 아니군.",
+        "name": "回憶中的涅瑞伊得斯",
+        "text": "塞拉比斯．諾爾。<br>看來不是個光有力氣的孩子。",
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png",
         "sound": "sound\\wishstone_past.wav",
         "ImgList":{
@@ -4889,7 +4889,7 @@
       },
       "175": {
         "name": "斯奧萊爾",
-        "text": "(...미리 탐색해 보는 건 나쁘지 않지.<br>그리고... 거슬리면 떼어내면 된다.)",
+        "text": "(...試探一下他的底細也不壞。<br>而且... 要是很礙眼就趁這機會把他甩掉。)",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4900,7 +4900,7 @@
       },
       "176": {
         "name": "斯奧萊爾",
-        "text": "............그렇지만, 흥미는 동했다.<br>네게 원하는 건, 차차 생각해 보도록 하지. 단.",
+        "text": "............這樣一說，確實有點興趣。<br>對你的要求，之後慢慢再想。但。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4909,12 +4909,12 @@
         }
       },
       "177": {
-        "text": "시오넬은 훈련장 거치대에 꽂힌 연습용 검 두 자루를 집어 들어<br>한 자루를 세라피스에게 던져주었다.",
+        "text": "斯奧萊爾拿起訓練場劍架上的兩把練習用鋼劍，<br>將其中一把拋給塞拉比斯。",
         "sound": "sound\\wishstone_Sword.wav"
       },
       "178": {
         "name": "斯奧萊爾",
-        "text": "...난 총을 쓰지 않겠다.<br>간단하게 머리에 구멍을 내버리면... 재미없을 테니.",
+        "text": "...我不會使用海神號令。<br>要是直接往頭上開洞... 那就太沒趣了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4924,7 +4924,7 @@
       },
       "179": {
         "name": "塞拉比斯",
-        "text": "...아, 난 괜찮은데... 안 죽을 자신 있거든.",
+        "text": "...啊，我倒是無所謂... 我有自信不會死。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4934,11 +4934,11 @@
       },
       "180": {
         "name": "塞拉比斯",
-        "text": "시오넬이야말로... 위험해지면 총을 꺼내도 상관없어."
+        "text": "就算是斯奧萊爾... 危險的時候，把槍掏出來也沒關係。"
       },
       "181": {
         "name": "斯奧萊爾",
-        "text": "도발인가? 재미있군.<br>세라피스 노엘. 허무하게 끝나지 않길 바라지.",
+        "text": "在挑釁嗎？有趣。<br>塞拉比斯．諾爾。希望你別這麼輕易就完蛋。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4948,7 +4948,7 @@
       },
       "182": {
         "name": "斯奧萊爾",
-        "text": "죽을 각오로 싸워라.<br>나도 자비 따윈 없을 테니.",
+        "text": "抱著必死的決心戰鬥吧。<br>我也不會手下留情的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4958,7 +4958,7 @@
       },
       "183": {
         "name": "塞拉比斯",
-        "text": "...응. 노력해야겠네.",
+        "text": "...嗯。必須努力才行了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -4968,7 +4968,7 @@
       },
       "184": {
         "name": "塞拉比斯",
-        "text": "............그럼, 갈까.",
+        "text": "............那麼，開始吧。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4998,7 +4998,7 @@
         }
       },
       "187": {
-        "text": "채앵-!",
+        "text": "鏘-！",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "sound": "sound\\wishstone_Sword.wav",
         "ImgList":{
@@ -5009,95 +5009,95 @@
         }
       },
       "188": {
-        "text": "칼날이 맞붙었다.",
+        "text": "劍刃交鋒。",
         "background": "gui3/2026_PreWinter/StoryContents/bg036.png",
         "bgm": "sound\\bgm\\assault_raid_ice_seraphis.ogg"
       },
       "189": {
-        "text": "아니, 정신을 차리자 어느 순간 맞붙어있었다는 것에 가까웠다."
+        "text": "不，與其說是交鋒，倒不如說是回過神來，兩人的劍已不知何時碰撞在一起。"
       },
       "190": {
-        "text": "세라피스의 칼날이 가볍게 시오넬의 목을 스쳤고,<br>작은 생채기가 났다.<br>그러나 그것을 느낄 새는 없었다."
+        "text": "塞拉比斯的劍輕輕擦過斯奧萊爾的脖子，<br>留下了一道細小的傷痕。<br>甚至來不及察覺。"
       },
       "191": {
-        "text": "반사적으로 방어하지 않았더라면 사정없이 베었을 것이다."
+        "text": "要不是身體反射性進行防禦，可能已經被砍中了。"
       },
       "192": {
-        "text": "시오넬은 눈을 가늘게 떴다."
+        "text": "斯奧萊爾瞇起了雙眼。"
       },
       "193": {
-        "text": "세라피스의 눈빛이── 이전과 다르다."
+        "text": "塞拉比斯的眼神── 跟之前完全不一樣。"
       },
       "194": {
-        "text": "슈웃- 채앵!!!",
+        "text": "咻- 鏘！！！",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "sound": "sound\\wishstone_sword2.wav"
       },
       "195": {
-        "text": "모든 생각을 지운다. 세라피스의 공격을 읽는다.<br>날카롭고, 군더더기 없고, 빠른 속공."
+        "text": "將所有思緒拋諸腦後。必須看穿塞拉比斯的攻勢。br>銳利、俐落、迅速的連續劍擊。"
       },
       "196": {
-        "text": "예리하게 베일 듯한 검이 쉴 새 없이 휘몰아친다."
+        "text": "看起來鋒利無比的劍影接二連三地襲來。"
       },
       "197": {
-        "text": "단순한 속공이라면 허점이 보인다. 불필요한 동작이 생긴다.<br>그러나,"
+        "text": "若只是簡單的快速劍擊，多餘的動作就會露出破綻。<br>但是，"
       },
       "198": {
-        "text": "채앵!!!!",
+        "text": "鏘！！！！",
         "sound": "sound\\wishstone_Sword.wav"
       },
       "199": {
-        "text": "눈빛이 투명했다. 상대에 대한 그 어떤 연민도, 자비도 없는,",
+        "text": "眼神澄澈。沒有絲毫對對手的憐憫和同情，",
         "background": "gui3/2026_PreWinter/StoryContents/bg037.png"
       },
       "200": {
-        "text": "모든 걸 비워낸 인간이 도달한<br>군더더기 없는, 얼음 같은 칼날처럼."
+        "text": "毫無保留般俐落的劍擊，就像冰冷徹骨的劍一樣。"
       },
       "201": {
         "name": "斯奧萊爾",
-        "text": "(...............제법...)",
+        "text": "(...............這...)",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png"
       },
       "202": {
-        "text": "방심이 스쳤던 눈매가 서늘하게 가라앉았다.<br>평소의 이성으로 움직임을 계산해 거리를 벌린다."
+        "text": "原本略帶鬆懈的眼神瞬間變得冰冷。<br>一如既往地冷靜計算對方的動作，拉開距離。"
       },
       "203": {
-        "text": "공격 패턴을 파악하고, 냉정 속에서 단숨에 틈을 노린다.<br>그것이 총사의 법칙이었다."
+        "text": "掌握對手的攻擊模式，冷靜地在露出破綻的一瞬間突破。<br>這就是槍手的作風。"
       },
       "204": {
-        "text": "하지만, 그것을 용납하지 않는다는 듯이<br>세라피스 노엘은 더욱 날카로운 공격으로 거리를 좁혀왔다."
+        "text": "然而，彷彿不打算容許這種情況出現一樣，<br>塞拉比斯．諾爾以更加凌厲的攻勢拉近了距離。"
       },
       "205": {
         "name": "塞拉比斯",
-        "text": "시오넬. 네 각인. 보여줘.",
+        "text": "斯奧萊爾。刻印。讓我看看。",
         "background": "gui3/2026_PreWinter/StoryContents/bg035.png"
       },
       "206": {
         "name": "斯奧萊爾",
-        "text": "뭐?"
+        "text": "啊？"
       },
       "207": {
         "name": "塞拉比斯",
-        "text": "네가 궁금해. 너에 대해 알고 싶어."
+        "text": "我很好奇。我想知道你的一切。"
       },
       "208": {
         "name": "塞拉比斯",
-        "text": "'정령을 품은 네가, 어떻게 너로서 존재할 수 있는지.'"
+        "text": "「被精靈所刻印，是怎樣仍以自己的身分活著的。」"
       },
       "209": {
-        "text": "치-잉─!!<br>마주친 칼날에 무게가 실린다.",
+        "text": "鏘-鏘─！！<br>交錯的劍刃上傳來更沉重的力道。",
         "sound": "sound\\wishstone_sword2.wav"
       },
       "210": {
-        "text": "세라피스의 칼날이 더욱 깊게 파고든다.<br>그의 목소리가 나직하고 선명하게 귓가에 꽂힌다."
+        "text": "塞拉比斯的劍刃進一步逼近。<br>他的聲音低沉而清晰地傳入耳中。"
       },
       "211": {
         "name": "塞拉比斯",
-        "text": ".........그러니, 전력으로 싸워줘.<br>정령 네레이드의 힘으로."
+        "text": ".........所以，拿出全力應戰吧。<br>使用海神精靈涅瑞伊得斯的力量吧。"
       },
       "212": {
         "name": "斯奧萊爾",
-        "text": "............하.",
+        "text": "............哈。",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5108,11 +5108,11 @@
       },
       "213": {
         "name": "斯奧萊爾",
-        "text": "착각하지 마라, 세라피스 노엘."
+        "text": "別自以為是了，塞拉比斯．諾爾。"
       },
       "214": {
         "name": "斯奧萊爾",
-        "text": "(....이 녀석. 대련이 목적이 아니다.)",
+        "text": "(...這傢伙。目的根本不是跟我對練。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5122,11 +5122,11 @@
       },
       "215": {
         "name": "斯奧萊爾",
-        "text": "(날 극한까지 몰아붙여, 억지로라도 각인을 끌어내려는 수작이로군.)"
+        "text": "(是想將我逼至極限，強迫我使用刻印吧。)"
       },
       "216": {
         "name": "斯奧萊爾",
-        "text": "(그렇다면... 그 계산부터 박살 내주지.)",
+        "text": "(既然如此... 就先粉碎你的如意算盤吧。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5135,7 +5135,7 @@
         }
       },
       "217": {
-        "text": "총사의 법칙은 지웠다.<br>물러서며 거리를 재던 발끝이, 돌연 방향을 바꿨다.",
+        "text": "拋棄了槍手的作風。<br>原本用來測量後退距離的腳尖，突然改變了方向。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5144,27 +5144,27 @@
         }
       },
       "218": {
-        "text": "시오넬은 단 한 치의 망설임도 없이<br>세라피스의 칼날 안쪽으로 거침없이 몸을 밀어 넣었다."
+        "text": "斯奧萊爾毫無半點猶豫，<br>毫不遲疑地將身體逼入塞拉比斯的劍刃內。"
       },
       "219": {
         "name": "塞拉比斯",
         "text": "......?!"
       },
       "220": {
-        "text": "검을 피하지 않은 시오넬의 뺨 위로 얕은 핏줄기가 스쳤다.<br>그 순간, 옆으로 흐르는 핏방울과 함께 시오넬의 입가엔 미소가 걸렸다."
+        "text": "斯奧萊爾沒有避開劍刃，臉頰上掠過一道淺淺的血痕。<br>那瞬間，血珠滑落，斯奧萊爾的嘴角也揚起了一抹微笑。"
       },
       "221": {
         "name": "斯奧萊爾",
-        "text": "....어이. 이 꽉 깨물어라."
+        "text": "...喂。做好心理準備吧。"
       },
       "222": {
-        "text": "카앙──── 채앵!!!",
+        "text": "鏘──── 鏘！！！",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "bgm": "off",
         "sound": "sound\\wishstone_sword2.wav"
       },
       "223": {
-        "text": "시오넬의 무거운 완력을 실어 코등이를 거칠게 비틀어 올리자,<br>세라피스의 강철검이 허공으로 튕겨 나갔다.",
+        "text": "斯奧萊爾使出渾身解數，粗暴地向上扭動劍柄，<br>塞拉比斯的劍隨即被彈飛至半空。",
         "sound": "sound\\wishstone_Falldown2.wav"
       },
       "224": {
@@ -5175,7 +5175,7 @@
       },
       "225": {
         "name": "斯奧萊爾",
-        "text": ".......시시하게 끝났군.",
+        "text": "......就這麼結束了，真沒趣。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5184,7 +5184,7 @@
         }
       },
       "226": {
-        "text": "시오넬의 코끝에서 가벼운 웃음이 스쳤다.",
+        "text": "一聲輕笑拂過斯奧萊爾的鼻尖。",
         "sound": "sound\\off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5194,14 +5194,14 @@
         }
       },
       "227": {
-        "text": "검사의 손에 검은 사라졌고, 승부는 종료되었다.<br>시오넬 역시 세라피스가 물러설 것이라 생각했다."
+        "text": "劍士的劍從手中彈飛，勝負本應已定。<br>斯奧萊爾也以為塞拉比斯會就此罷休。"
       },
       "228": {
-        "text": "그러나─"
+        "text": "然而─"
       },
       "229": {
         "name": "塞拉比斯",
-        "text": ".........빙결, 밀도 압축.",
+        "text": ".........冰結，密度壓縮。",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "sound": "sound\\wishstone_Magic.wav"
       },
@@ -5210,64 +5210,64 @@
         "text": "......!!!!!"
       },
       "231": {
-        "text": "세라피스는 차분한 목소리로 손을 뻗었다.",
+        "text": "塞拉比斯以平靜的聲音伸出手。",
         "background": "gui3/2026_PreWinter/StoryContents/bg038.png",
         "bgm": "sound\\bgm\\relay_racing_oxygen_training.ogg"
       },
       "232": {
-        "text": "가느다란 손끝에, 주변의 한기가 모여든다.<br>마력이 소용돌이치고, 공기가 얼어붙는다."
+        "text": "周圍的寒氣聚集於纖細的指尖。<br>魔力流轉，空氣也隨之凍結。"
       },
       "233": {
-        "text": "콰득, 콰드득-",
+        "text": "喀喀，喀喀喀-",
         "sound": "sound\\wishstone_ice.wav"
       },
       "234": {
-        "text": "주변의 기온이 순식간에 떨어진다.<br>떠돌던 공기가 강제로 결정화되며 얼음의 형태로 변화된다"
+        "text": "周圍的氣溫在瞬間驟降。<br>流動的空氣被強行凝結，化作冰的形態。"
       },
       "235": {
-        "text": "그리고 그것은-"
+        "text": "而那正是-"
       },
       "236": {
         "name": "塞拉比斯",
-        "text": "...빙검, 형태 변환.",
+        "text": "...冰劍，形態轉換。",
         "sound": "sound\\wishstone_Magic.wav"
       },
       "237": {
-        "text": "가장 차갑고도 날카로운 '검'의 모습으로 바뀌었다.",
+        "text": "轉變成最冰冷、最鋒利的「劍」形態。",
         "background": "gui3/2026_PreWinter/StoryContents/bg039.png"
       },
       "238": {
         "name": "斯奧萊爾",
-        "text": "(....!! 얼음 마법....!<br>얼음의 형태를 검 모양으로 변화시키는 건가?)"
+        "text": "(...！！冰結魔法...！<br>把冰的形態轉變成劍了嗎？)"
       },
       "239": {
         "name": "斯奧萊爾",
-        "text": ".........칫...!"
+        "text": ".........切...！"
       },
       "240": {
-        "text": "단순히 검을 만들어낸 것이 아니었다."
+        "text": "那並不是單純製造出一把劍。"
       },
       "241": {
-        "text": "한 걸음 뒤로 물러서려 하자, 발뒤꿈치에서 '서걱'하는 소리가 났다.<br>조각난 얼음의 소리."
+        "text": "正想後退一步時，腳跟處傳來「喀嚓」一聲。<br>那是冰塊碎裂的聲音。"
       },
       "242": {
-        "text": "주변 공기층이 얼어붙으며, <br>발밑까지 얼어붙어 움직임을 둔화시키고 있었다."
+        "text": "周圍的空氣逐漸凍結，<br>連腳下也結了冰，動作也變得緩慢起來。"
       },
       "243": {
         "name": "塞拉比斯",
-        "text": "...안 끝났어, 시오넬."
+        "text": "...還沒完呢，斯奧萊爾。"
       },
       "244": {
-        "text": "세라피스의 눈엔 망설임이 없었다.<br>그는 다시 벼려진 검으로, 다시 거리를 좁혀왔다."
+        "text": "塞拉比斯眼裡沒有任何一絲猶豫。<br>揮舞著全新打造的利劍，向斯奧萊爾逼近。"
       },
       "245": {
-        "text": "채앵───!!",
+        "text": "鏘───！！",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "sound": "sound\\wishstone_Sword.wav"
       },
       "246": {
         "name": "斯奧萊爾",
-        "text": "큿....!",
+        "text": "咳...！",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5277,7 +5277,7 @@
         }
       },
       "247": {
-        "text": "마력이 응축된, 더욱 무거워진 검신.",
+        "text": "灌注了魔力，變得更加沉重的劍。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5286,20 +5286,20 @@
         }
       },
       "248": {
-        "text": "연습용 강철검으로 그 압축된 마력을 받아내는 순간,<br>묵직한 충격과 함께 한기가 손목부터 어깨까지 파고들었다."
+        "text": "以練習用鋼劍承受那股壓縮魔力的瞬間，<br>伴隨沉重的衝擊，寒氣從手腕侵入肩膀。"
       },
       "249": {
-        "text": "맞닿은 검신 위로 성에가 번져 나가고 있었다.<br>이대로 계속 부딪히다간 마력에 얼어붙어 검이 바스러질 것만 같았다.<br>아니, 바스러뜨릴 기세로 더욱 시린 기운을 모으고 있었다."
+        "text": "冰霜沿著相互碰撞的劍身蔓延。<br>繼續下去的話，劍可能會被魔力凍結，隨即崩解。<br>不，塞拉比斯正聚集更加刺骨的寒氣，打算將劍徹底粉碎。"
       },
       "250": {
-        "text": "그 파편 너머로, 푸른 눈빛이 말하고 있었다."
+        "text": "在冰碎的另一側，藍色的眼眸彷彿正訴說著些甚麼。"
       },
       "251": {
-        "text": "어서, 정령의 힘을 꺼내라고."
+        "text": "快點，展現精靈的力量吧。"
       },
       "252": {
         "name": "斯奧萊爾",
-        "text": "(..........웃기지 마라, 세라피스 노엘.)",
+        "text": "(.........別開玩笑了，塞拉比斯．諾爾。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5309,11 +5309,11 @@
       },
       "253": {
         "name": "斯奧萊爾",
-        "text": "(...자존심인가? 그래, 오기일지도 모르지.<br>그러나 굽힐 생각은 없다.)"
+        "text": "(...是自尊心作祟嗎？是啊，可能只是在逞強。<br>但我沒有打算屈服。)"
       },
       "254": {
         "name": "斯奧萊爾",
-        "text": "(내가 궁금하다고?<br>.....그럼, 똑바로 봐둬라.)",
+        "text": "(不是想看嗎？<br>......那，就給我睜大眼睛看清楚。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5322,7 +5322,7 @@
         }
       },
       "255": {
-        "text": "채앵-! 챙!!!",
+        "text": "鏘-！鏘！！！",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "sound": "sound\\wishstone_sword2.wav",
         "ImgList":{
@@ -5333,21 +5333,21 @@
         }
       },
       "256": {
-        "text": "수십 번의 검이 교차하며 부딪힌다.<br>얼음의 검은 부딪힐수록 더욱 서늘한 형태가 완성되어간다.",
+        "text": "數十次的劍刃交錯碰撞。<br>冰劍在每次碰撞間，逐漸變得更加冰冷。",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png"
       },
       "257": {
-        "text": "방어 궤도를 한 번 읽을 때마다, 즉각 형태를 미세하게 바꾸며<br>한 번 휘두를 때마다 더욱 위협적인 각도로 공격이 들어온다. "
+        "text": "每次看穿防禦軌跡，冰劍就會立即細微地改變形態，<br>每揮出一次，攻擊便會以更加致命的角度襲來。"
       },
       "258": {
-        "text": "철검은 얼어가고, 얼음의 검은 정교해진다."
+        "text": "鋼劍逐漸凍結，冰劍卻逐漸變得精巧。"
       },
       "259": {
-        "text": "이건, 검을 많이 부딪힐수록 손해다."
+        "text": "這樣下去，交鋒次數越多，情況就越不利。"
       },
       "260": {
         "name": "斯奧萊爾",
-        "text": "(...내가 놈의 패턴을 읽는 것처럼, 놈도 나를 읽고 있군.)",
+        "text": "(...就像我在觀察他的攻擊模式一樣，他也在觀察我。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5357,10 +5357,10 @@
       },
       "261": {
         "name": "斯奧萊爾",
-        "text": "(마력이 점점 안정화되고 있다.<br>빨리 승부수를 내야 해.)"
+        "text": "(魔力逐漸變得穩定。<br>必須擊出決定性的一擊才行。)"
       },
       "262": {
-        "text": "빙결 마법. 그리고 실시간으로 반영되는 형태 변환.",
+        "text": "冰結魔法。以及能即時變化的形態轉換。",
         "background": "gui3/2026_PreWinter/StoryContents/bg038.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5370,33 +5370,33 @@
         }
       },
       "263": {
-        "text": "그것은 곧─<br>검을 휘두르는 찰나, 마력을 모으는 '틈'이 생긴다."
+        "text": "那就說明─<br>揮劍的瞬間，就會出現凝聚魔力的「空隙」。"
       },
       "264": {
-        "text": "기회는 짧다. 그러나 상관없다.<br>그것보다, 더 정확하게 노리면 되니까."
+        "text": "機會只有一瞬。但那也沒關係。<br>比起那，更精確地瞄準就行。"
       },
       "265": {
         "name": "斯奧萊爾",
-        "text": "(.........허점.)",
+        "text": "(.........有破綻。)",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png"
       },
       "266": {
-        "text": "──시오넬은 검을 한 바퀴 돌려,"
+        "text": "──斯奧萊爾將劍旋轉，"
       },
       "267": {
-        "text": "파앗!!!",
+        "text": "啪！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "268": {
-        "text": "검자루를 정확히, 마력을 모으는 세라피스의 손목을 가격했다."
+        "text": "劍柄精準地擊中了，塞拉比斯正在凝聚魔力的手腕。"
       },
       "269": {
         "name": "塞拉比斯",
-        "text": "윽...!!!"
+        "text": "呃...！！！"
       },
       "270": {
         "name": "斯奧萊爾",
-        "text": "(...마력이 흐트러졌다. 지금인가...!!)",
+        "text": "(...擾亂了魔力流向。就是現在...！！)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5405,7 +5405,7 @@
         }
       },
       "271": {
-        "text": "망설일 틈 따위 없다.<br>흐트러진 마력 속에는 균열이 생긴다.",
+        "text": "沒有絲毫猶豫。<br>分散的魔力中出現了一道裂痕。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5414,17 +5414,17 @@
         }
       },
       "272": {
-        "text": "단단했던 얼음의 결정을 눈에 담는다.<br>그리고 중요한 건, 작은 균열이 생긴 그 틈을 노리는──"
+        "text": "將原本堅固的冰晶映入眼中。<br>最重要的是，瞄準那細微的裂痕──"
       },
       "273": {
-        "text": "─한 방이다."
+        "text": "─定勝負的一擊。"
       },
       "274": {
         "name": "斯奧萊爾",
-        "text": "하앗!!!!"
+        "text": "哈啊！！！！"
       },
       "275": {
-        "text": "쨍그랑─!!!",
+        "text": "鏗啷─！！！",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png",
         "sound": "sound\\wishstone_BrokenGlass.wav"
       },
@@ -5433,19 +5433,19 @@
         "text": "!!!!!"
       },
       "277": {
-        "text": "얼음의 검은 순식간에 산산조각 났다.",
+        "text": "冰劍在瞬間碎裂成無數的碎片。",
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png"
       },
       "278": {
-        "text": "검을 쥐고 있던 세라피스의 손이 당황하며, 다시 마력을 모으려 한다."
+        "text": "握著劍的塞拉比斯慌張地伸出手，打算再次凝聚魔力。"
       },
       "279": {
-        "text": "시오넬은 그 손목을 잡아채 꽉 쥐었다.",
+        "text": "斯奧萊爾緊緊抓住他的手腕。",
         "bgm": "off"
       },
       "280": {
         "name": "斯奧萊爾",
-        "text": ".........마검사인가.",
+        "text": ".........魔劍士嗎。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5465,7 +5465,7 @@
       },
       "282": {
         "name": "斯奧萊爾",
-        "text": "손목을 날려버리진 않겠다.<br>...내가 이긴 걸로 하지.",
+        "text": "我不打算折斷你的手腕。<br>...當作是我贏了吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5474,7 +5474,7 @@
         }
       },
       "283": {
-        "text": "시오넬은 손목을 잡았던 손에 힘을 풀고, 들고 있던 검을 내던졌다.<br>그리고, 아무 일도 없었다는 것처럼 뒤돌았다.",
+        "text": "斯奧萊爾鬆開手，將手中的劍扔在一旁。<br>然後，若無其事地轉過身。",
         "sound": "sound\\wishstone_walk1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5485,12 +5485,12 @@
       },
       "284": {
         "name": "塞拉比斯",
-        "text": ".......손목, 안 꺾어?",
+        "text": "......手腕，真的不打算折斷嗎？",
         "sound": "sound\\off"
       },
       "285": {
         "name": "斯奧萊爾",
-        "text": "...? 바란다면 꺾어줄 수도 있다.",
+        "text": "...？要是想要的話那倒不是不行。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5500,7 +5500,7 @@
       },
       "286": {
         "name": "斯奧萊爾",
-        "text": "그리고 너. 전력으로 싸우지 않더군.",
+        "text": "還有你。剛才還沒使出全力吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5520,7 +5520,7 @@
       },
       "288": {
         "name": "斯奧萊爾",
-        "text": "날 몰아세우기만 하고, 전혀 급소를 노리지 않아.<br>그런 자의 손목을 꺾어 봤자... 재미없지.",
+        "text": "只是步步緊逼，卻沒瞄準要害。<br>折斷這種人的手腕... 也沒意思。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5530,7 +5530,7 @@
       },
       "289": {
         "name": "塞拉比斯",
-        "text": "..........하하.....",
+        "text": ".........哈哈......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5540,7 +5540,7 @@
       },
       "290": {
         "name": "塞拉比斯",
-        "text": "아하하... 하하하하하!",
+        "text": "啊哈哈... 哈哈哈哈哈！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5560,7 +5560,7 @@
       },
       "292": {
         "name": "斯奧萊爾",
-        "text": "...어이. 진 주제에 뭐가 좋다고 웃는 거지.",
+        "text": "...喂。明明輸了還在笑。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_4_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5569,14 +5569,14 @@
         }
       },
       "293": {
-        "text": "세라피스는, 승부에서 진 사람이라곤 믿을 수 없는<br>해맑은 웃음을 지으며 다가왔다."
+        "text": "塞拉比斯，露出燦爛的笑容走過來，<br>完全看不出是剛在對練中落敗的人。"
       },
       "294": {
-        "text": "마치, 오랫동안 찾아온 무언가를 발견한 사람처럼."
+        "text": "彷彿是，終於找到了尋覓已久的東西一樣。"
       },
       "295": {
         "name": "塞拉比斯",
-        "text": "시오넬...<br>안 되겠어. 역시 나랑 친구 해야겠다.",
+        "text": "斯奧萊爾...<br>不可以喔。果然還得跟我做朋友才行。",
         "bgm": "sound\\bgm\\wishstone_Rain.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5587,7 +5587,7 @@
       },
       "296": {
         "name": "塞拉比斯",
-        "text": "이제야 알겠어. 이 정도로 강해야지만...<br>네레이드 같은 정령도 다룰 수 있는 거구나.",
+        "text": "我終於明白了。原來要強成這樣...<br>才能駕馭涅瑞伊得斯那樣的精靈啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_shine_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5597,7 +5597,7 @@
       },
       "297": {
         "name": "斯奧萊爾",
-        "text": "(....딱히 다루는 것도 뭣도 아닌데.)",
+        "text": "(...也沒駕馭甚麼的。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_shine_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5607,7 +5607,7 @@
       },
       "298": {
         "name": "塞拉比斯",
-        "text": "...응? 친구, 여전히 싫어?<br>나... 싸우는 거 별로였나?",
+        "text": "...嗯？朋友，還是不願意嗎？<br>我... 是不是太不擅長戰鬥了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5617,7 +5617,7 @@
       },
       "299": {
         "name": "斯奧萊爾",
-        "text": "....하아. 세라피스 노엘.",
+        "text": "...哈啊。塞拉比斯．諾爾。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5627,11 +5627,11 @@
       },
       "300": {
         "name": "斯奧萊爾",
-        "text": "내가 이기면 뭐든 들어준다는 약속. 유효하나?"
+        "text": "我贏了，你就答應我任何要求的約定。還算數嗎？"
       },
       "301": {
         "name": "塞拉比斯",
-        "text": "? 응!",
+        "text": "？嗯！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5641,7 +5641,7 @@
       },
       "302": {
         "name": "斯奧萊爾",
-        "text": "..............친한 척, 시오넬이라고 부르지 마.",
+        "text": "...............別裝熟，別直接叫我斯奧萊爾。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5651,7 +5651,7 @@
       },
       "303": {
         "name": "塞拉比斯",
-        "text": ".....아?",
+        "text": "......啊？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_shine_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5661,7 +5661,7 @@
       },
       "304": {
         "name": "斯奧萊爾",
-        "text": "그 외에도, 친구 금지.<br>1m 내 허락 없이 접근 금지.<br>멋대로 신체 접촉을 하는 것도 금지다.",
+        "text": "除此之外，也不准叫我朋友。<br>未得我批准，不准進入我1m範圍內。<br>也不准擅自觸我的身體。",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5672,7 +5672,7 @@
       },
       "305": {
         "name": "塞拉比斯",
-        "text": "뭐? 그건 너무 가혹한 것 같은데...<br>그리고 들어주기로 한 건 하나야...",
+        "text": "啊？太苛刻了吧...<br>而且說好只有一個要求...",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5683,7 +5683,7 @@
       },
       "306": {
         "name": "斯奧萊爾",
-        "text": "....그 불쌍한 척하는 눈도 금지.",
+        "text": "...也別裝成可憐小狗。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5693,7 +5693,7 @@
       },
       "307": {
         "name": "塞拉比斯",
-        "text": "......후후. 하하핫.",
+        "text": "......呵呵。哈哈哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5703,7 +5703,7 @@
       },
       "308": {
         "name": "塞拉比斯",
-        "text": "....알았어. 그럼... 시오넬 말고, 클라우스.<br>그건 괜찮지?",
+        "text": "...知道了。那麼... 不叫斯奧萊爾，叫克勞斯吧。<br>這樣可以吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_5", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5713,7 +5713,7 @@
       },
       "309": {
         "name": "斯奧萊爾",
-        "text": ".............하.",
+        "text": "............哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_5_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5723,7 +5723,7 @@
       },
       "310": {
         "name": "塞拉比斯",
-        "text": "아, 나름 괜찮은 것 같기도...<br>교내에서 클라우스라고 부르는 사람은 아무도 없었잖아.",
+        "text": "啊，感覺好像也不錯...<br>畢竟學校裡也沒人叫你克勞斯嘛。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5733,7 +5733,7 @@
       },
       "311": {
         "name": "塞拉比斯",
-        "text": "나름 특별해서, 더 친구 같아.",
+        "text": "感覺挺特別，反而更像朋友了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5743,7 +5743,7 @@
       },
       "312": {
         "name": "斯奧萊爾",
-        "text": "............헛소리.",
+        "text": "............亂說甚麼。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5753,7 +5753,7 @@
       },
       "313": {
         "name": "塞拉比斯",
-        "text": "...어? 클라우스! 갈 거야?<br>나도 같이 가자.",
+        "text": "...咦？克勞斯！要走了嗎？<br>我也要一起。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5763,7 +5763,7 @@
       },
       "314": {
         "name": "斯奧萊爾",
-        "text": "떨어져.",
+        "text": "滾。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5773,7 +5773,7 @@
       },
       "315": {
         "name": "塞拉比斯",
-        "text": "싫어.",
+        "text": "不要。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5783,7 +5783,7 @@
       },
       "316": {
         "name": "塞拉比斯",
-        "text": "....하하. 하하핫!",
+        "text": "...哈哈。哈哈哈！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5792,21 +5792,21 @@
         }
       },
       "317": {
-        "text": "시오넬은 눈치채지 못했다.<br>입으로는 떨어져라 말하면서도, 더는 걸음을 멈추거나<br>그를 매몰차게 떨쳐내지 않았다는 사실을."
+        "text": "斯奧萊爾沒有察覺到。<br>雖然嘴上讓對方滾開，但對方卻沒有停下來，<br>他也不再冷漠地甩開對方。"
       },
       "318": {
-        "text": "아직은 친구라는 이름을 허락하지 않았으나,<br>분명 곁을 내어주기 시작한 첫걸음이었다."
+        "text": "雖然他沒批准對方把自己成為朋友，<br>但很明顯是他開始接納對方陪伴在旁的第一步。"
       },
       "319": {
-        "text": "그러나 끝내 그 거리를 좁힐 수 없었던 것은,<br>결코 시오넬의 경계심 때문만이 아니었다.",
+        "text": "然而，最終未能縮短彼此距離的原因，<br>不僅是因為斯奧萊爾的戒心。",
         "bgm": "off"
       },
       "320": {
-        "text": "....얼음이 녹고 있었다.",
+        "text": "...冰正在融化。",
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png"
       },
       "321": {
-        "text": "자신도 모르는 사이,<br>내면 깊숙이 똬리를 튼 기이한 열기 속에서."
+        "text": "在渾然不知之際，<br>詭異的熱氣正盤踞在內心深處。"
       }
     },
     {
