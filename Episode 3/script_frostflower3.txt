@@ -5661,7 +5661,7 @@
       },
       "304": {
         "name": "斯奧萊爾",
-        "text": "除此之外，也不准叫我朋友。<br>未得我批准，不准進入我1m範圍內。<br>也不准擅自觸我的身體。",
+        "text": "除此之外，也不准叫我朋友。<br>未得我批准，不准進入我1米範圍內。<br>也不准擅自碰我的身體。",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
