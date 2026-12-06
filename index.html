@@ -16,6 +16,10 @@
 .chapter-password-input{display:block;width:100%;margin:14px 0 8px;padding:12px 13px;border:1px solid #e8d09a66;border-radius:9px;background:#080f1d;color:#f0f3fa;font:inherit;letter-spacing:.08em;outline:none}
 .chapter-password-input:focus{border-color:#e8d09a;box-shadow:0 0 0 2px #e8d09a22}
 .chapter-password-error{min-height:20px;color:#f0a6a6;font-size:12px;margin:5px 0 10px}.screenshot-preview{display:block;width:100%;max-height:58vh;object-fit:contain;background:#080f1d;border:1px solid #e8d09a55;border-radius:10px;margin:14px 0}.screenshot-actions{margin-top:12px}.history{display:flex;flex-direction:column;gap:9px;max-height:58vh;overflow:auto;margin-top:14px}.entry{padding:10px 12px;background:#ffffff08;border-left:2px solid #d4b779;border-radius:0 9px 9px 0}.entry b{display:block;font-size:11px;color:#f0dcae}.entry div{font-size:12px;line-height:1.6;margin-top:5px;color:#d8e0ec}.history-entry{display:block;width:100%;text-align:left;white-space:normal;font:inherit;color:#d8e0ec;border:0;border-left:2px solid #d4b779;background:#ffffff08;cursor:pointer}.history-entry:hover{border-left-color:#f0dcae;background:#ffffff12}.history-entry:focus-visible{outline:2px solid #e8d09a;outline-offset:2px}.toast{position:fixed;z-index:30;left:50%;bottom:20px;transform:translate(-50%,15px);opacity:0;pointer-events:none;padding:10px 15px;border-radius:20px;background:#1d2a43;border:1px solid #e8d09a66;color:#f0e4c8;font-size:12px;transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}
+.video-stage{position:absolute;z-index:5;inset:0;display:grid;place-items:center;background:#000}
+.video-stage iframe{display:block;width:100%;height:100%;border:0;background:#000}
+.stage.video-story{width:min(100%,1024px,calc((100vh - 245px)*1.777));aspect-ratio:16/9;background:#000}
+.stage.video-story .scene-clear,.stage.video-story .art,.stage.video-story .sprites,.stage.video-story .choices,.stage.video-story .dialogue{display:none!important}
 
 .character-card{width:min(900px,100%);height:min(680px,78vh);max-height:78vh;display:flex;flex-direction:column;overflow:hidden;padding:20px 22px}
 .character-modalhead{flex:0 0 auto;margin-bottom:14px}
@@ -63,7 +67,7 @@
 @media(max-width:820px){.workspace{grid-template-columns:minmax(0,1fr);grid-template-areas:"episodes" "settings" "main";gap:10px}.episode-panel,.settings-panel{position:static;padding:12px}.episode-panel h2,.settings-panel h2{margin-bottom:9px}.episode-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.episode-option{padding:7px 8px;min-height:62px}.episode-option .episode-name{font-size:10px}.settings-panel{display:block}.setting-item{display:grid;grid-template-columns:1fr;gap:2px}.story-column{width:100%}.header{align-items:flex-start}.head-actions{max-width:55%}}
 
 @media(max-width:700px){body{padding:9px 7px 18px}.brand small{display:none}.logo{width:36px;height:36px}.brand b{font-size:13px}.head-actions button{font-size:10px;padding:7px 8px}.chapter{min-width:100px}.chapter span{font-size:11px}.stage{width:calc(100vw - 14px);border-radius:12px}.dialogue{height:30%;min-height:30%;max-height:30%;padding:13px 14px 10px}.line{font-size:14px;line-height:1.3;height:91px;min-height:91px;max-height:91px;flex:0 0 91px}.speaker{font-size:16px}.choices{width:84%;top:38%;gap:7px}.choice{padding:10px 8px;font-size:11px}.controls button{font-size:10px;padding:8px 9px}.under{gap:9px}.note{font-size:9px}}
-@media(max-width:700px){.character-card{height:min(760px,92vh);max-height:92vh;padding:14px}.character-layout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,42%) minmax(0,1fr);gap:12px}.character-details{gap:8px;padding:2px}.character-name{font-size:18px}.character-bio{max-height:none;font-size:12px;line-height:1.75;text-align:top;}.character-nav{margin-top:2px;padding-top:8px}.character-nav button{padding:7px 9px}}
+@media(max-width:700px){.stage.video-story{width:calc(100vw - 14px)}.character-card{height:min(760px,92vh);max-height:92vh;padding:14px}.character-layout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,42%) minmax(0,1fr);gap:12px}.character-details{gap:8px;padding:2px}.character-name{font-size:18px}.character-bio{max-height:none;font-size:12px;line-height:1.75;text-align:top;}.character-nav{margin-top:2px;padding-top:8px}.character-nav button{padding:7px 9px}}
 </style></head>
 <body><div class="shell">
 <header class="header"><div class="brand"><div class="logo">❄️</div><div><b>情感群島：霜花冰島的故事</b><small>非官方劇情播放器</small></div></div><div class="head-actions"><button id="preloadBtn" type="button">預載入素材</button><button id="screenshotBtn" type="button" disabled>截圖</button><button id="charactersBtn" type="button" aria-label="開啟角色介紹">角色介紹</button></div></header>
@@ -80,7 +84,7 @@
   <p id="selectionHint">請從左側選擇章節。<br>建議先進行「預載入素材」。</p>
   <div class="selection-mark">✧</div>
 </section>
-<section class="stage" id="stage" hidden><img class="scene-clear" id="sceneClear" alt="" aria-hidden="true"><div class="art" id="art"></div><div class="sprites" id="sprites"></div><div class="choices" id="choices" hidden></div><div class="dialogue" id="dialoguePanel" role="button" tabindex="0"><div class="speaker" id="speaker"></div><div class="line" id="line"></div><div class="dialogue-foot"><span id="count"></span><span class="hint" id="hint">SPACE / 點擊對話框　下一段 ▾</span></div></div></section>
+<section class="stage" id="stage" hidden><img class="scene-clear" id="sceneClear" alt="" aria-hidden="true"><div class="video-stage" id="videoStage" hidden><iframe id="videoFrame" title="伊林斯想速覽的真相《情感群島：霜花冰島》" src="about:blank" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="art" id="art"></div><div class="sprites" id="sprites"></div><div class="choices" id="choices" hidden></div><div class="dialogue" id="dialoguePanel" role="button" tabindex="0"><div class="speaker" id="speaker"></div><div class="line" id="line"></div><div class="dialogue-foot"><span id="count"></span><span class="hint" id="hint">SPACE / 點擊對話框　下一段 ▾</span></div></div></section>
 <div class="under" id="under" hidden><div class="progress"><div class="progress-label"><span id="progressName"></span><span id="percent"></span></div><div class="bar"><div class="fill" id="fill"></div></div></div><div class="controls"><button id="prevBtn">← 上一段</button><button class="primary" id="nextBtn">下一段 →</button><button class="primary" id="skipBtn">跳至本話結尾</button></div></div>
 <div class="note" id="note" hidden>ⓒ RHAON Entertainment. All Rights Reserved. Blomics. All Rights Reserved.<br>Create by ChatGPT. Modify, localize & translate (Traditional Chinese) by UB.</div>
 </main>
@@ -119,6 +123,12 @@
       <button class="primary" id="storyGuideBtn" type="button" style="width:100%;margin-top:9px">閱讀</button>
       <p class="setting-hint">查看本話相關故事。</p>
     </div>
+  </div>
+  <div class="guide-section" aria-label="Extra Story">
+    <div class="panel-kicker">EXTRA STORY</div><h2>Extra Story</h2>
+    <button class="episode-option" id="extra2Btn" type="button" style="width:100%">
+      <span class="episode-number">EX. 2</span><span class="episode-name">伊林斯想速覽的真相</span>
+    </button>
   </div>
 </aside>
 </div>
@@ -162,6 +172,9 @@ let dialogueHidden=false,screenshotLibraryPromise=null,screenshotBlob=null,scree
 const EPISODE_DATA_CACHE=new Map();
 const SPECIAL_OPTION={id:'SPECIAL',label:'SPECIAL',title:'讓冰花盛開的死囚'};
 const EXTRA_STORY_OPTION={id:'EX1',label:'EX. 1',title:'軍校畢業紀念冊'};
+const EXTRA_STORY_2_OPTION={id:'EX2',label:'EX. 2',title:'伊林斯想速覽的真相'};
+const EXTRA_STORY_2_CHAPTER_TITLE='伊林斯想速覽的真相《情感群島：霜花冰島》';
+const EXTRA_STORY_2_VIDEO_URL='https://www.youtube-nocookie.com/embed/0rRBFZUBwfw?rel=0';
 const UNLOCKED_CHAPTERS=new Set();
 let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
@@ -352,31 +365,56 @@ function showStoryGuide(){
   $('guideContent').innerHTML=htmlText(item.ment);
   openModal('guideModal');
 }
+function updateVideoStoryStage(active){
+  const stage=$("stage"),wrapper=$("videoStage"),frame=$("videoFrame");
+  if(!stage||!wrapper||!frame)return;
+  stage.classList.toggle("video-story",active);
+  wrapper.hidden=!active;
+  if(active&&frame.dataset.active!=="true"){
+    frame.src=EXTRA_STORY_2_VIDEO_URL;
+    frame.dataset.active="true";
+  }else if(!active&&frame.dataset.active==="true"){
+    frame.src="about:blank";
+    frame.dataset.active="false";
+  }
+}
 function updateStartScreen(){
   const hasEpisode=selectedEpisode!==null;
   const isExtraStory=selectedEpisode===EXTRA_STORY_OPTION.id;
+  const isExtraStory2=selectedEpisode===EXTRA_STORY_2_OPTION.id;
   const isSpecialStory=selectedEpisode===SPECIAL_OPTION.id;
+  const isVideoStory=storyStarted&&isExtraStory2;
   $('selectionScreen').hidden=storyStarted;
   $('chapters').hidden=!hasEpisode;
-  $('dialoguePanel').hidden=!storyStarted||dialogueHidden;
+  $('dialoguePanel').hidden=!storyStarted||dialogueHidden||isVideoStory;
   $('screenshotBtn').disabled=!storyStarted;
-  $('dialogueToggleBtn').disabled=!storyStarted;
+  $('dialogueToggleBtn').disabled=!storyStarted||isVideoStory;
   $('dialogueToggleBtn').textContent=dialogueHidden?'顯示對話框':'隱藏對話框';
   $('stage').hidden=!storyStarted;
+  updateVideoStoryStage(isVideoStory);
   $('under').hidden=!storyStarted;
   $('note').hidden=!storyStarted;
-  $('historyControl').hidden=!storyStarted;
-  $('skipBtn').hidden=!storyStarted;
+  $('historyControl').hidden=!storyStarted||isVideoStory;
+  $('skipBtn').hidden=!storyStarted||isVideoStory;
+  $('autoBtn').disabled=isVideoStory;
+  if(isVideoStory){stopAuto();auto=false;$('autoBtn').textContent='關閉'}
+  const extra2Button=$('extra2Btn');
+  if(extra2Button){extra2Button.disabled=!STORY||episodeLoading;extra2Button.classList.toggle('active',isExtraStory2)}
   updateGuideButton();
   updateCurrentVoiceButton();
   if(!storyStarted){
-    $('selectionTitle').textContent=isExtraStory
-      ?'Ex. 1 · '+(STORY?.episode_title||EXTRA_STORY_OPTION.title)
-      :isSpecialStory?'Special · '+(STORY?.episode_title||SPECIAL_OPTION.title)
-      :hasEpisode?'Episode. '+String(selectedEpisode).padStart(2,'0')+' · '+(EPISODE_OPTIONS.find(x=>x.number===selectedEpisode)?.title||'')
-      :'請先選擇章節';
+    $('selectionTitle').textContent=isExtraStory2
+      ?'Ex. 2 · '+(STORY?.episode_title||EXTRA_STORY_2_OPTION.title)
+      :isExtraStory
+        ?'Ex. 1 · '+(STORY?.episode_title||EXTRA_STORY_OPTION.title)
+        :isSpecialStory?'Special · '+(STORY?.episode_title||SPECIAL_OPTION.title)
+        :hasEpisode?'Episode. '+String(selectedEpisode).padStart(2,'0')+' · '+(EPISODE_OPTIONS.find(x=>x.number===selectedEpisode)?.title||'')
+        :'請先選擇章節';
     $('selectionHint').textContent=hasEpisode
-      ?(isExtraStory?'請從上方選擇「軍校畢業紀念冊」':isSpecialStory?'請從上方選擇 Special 章節':'請從上方選擇其中一話')
+      ?(isExtraStory2?'請從上方選擇「伊林斯想速覽的真相」'
+        :isExtraStory?'請從上方選擇「軍校畢業紀念冊」'
+        :isSpecialStory?'請從上方選擇 Special 章節'
+        :'請從上方選擇其中一話')
       :'請從左側選擇章節。建議先進行「預載入素材」。';
   }
 }
@@ -433,6 +471,11 @@ function buildEpisodeList(){
       box.appendChild(extra);
     }
   });
+  const extra2Button=$("extra2Btn");
+  if(extra2Button){
+    extra2Button.disabled=!STORY||episodeLoading;
+    extra2Button.classList.toggle("active",selectedEpisode===EXTRA_STORY_2_OPTION.id);
+  }
 }
 async function ensureEpisodePackage(number){
   const cached=EPISODE_DATA_CACHE.get(number);
@@ -547,6 +590,30 @@ async function selectExtraStory(){
     buildEpisodeList();
   }
   selectedEpisode=EXTRA_STORY_OPTION.id;
+  storyStarted=false;
+  chapter=0;
+  route=[];
+  position=0;
+  historyEntries=[];
+  bgm.pause();
+  bgm.removeAttribute('src');
+  sfx.pause();
+  currentBGMRef='';
+  currentSFXRef='';
+  $('autoBtn').textContent='關閉';
+  buildChapterTabs();
+  buildEpisodeList();
+  updateStartScreen();
+}
+function selectExtraStory2(){
+  if(episodeLoading||!STORY)return;
+  stopAuto();
+  auto=false;
+  STORY={episode:'EX.2',episode_title:EXTRA_STORY_2_OPTION.title,chapter_title:EXTRA_STORY_2_CHAPTER_TITLE,script:[{'1':{name:'',text:''}}]};
+  chapterTitles=[EXTRA_STORY_2_CHAPTER_TITLE];
+  storyGuide=[];
+  loadedEpisodeNumber=0;
+  selectedEpisode=EXTRA_STORY_2_OPTION.id;
   storyStarted=false;
   chapter=0;
   route=[];
@@ -840,12 +907,12 @@ function renderSprites(imgList){
 function renderArt(ref){let box=$('art');box.innerHTML='';if(!ref){box.classList.remove('show');return}box.classList.add('show');let u=fileURL(ref);if(u){let im=document.createElement('img');im.src=u;im.alt=ref;box.appendChild(im)}else{let m=document.createElement('div');m.className='missing';m.innerHTML=`<b>劇情圖片素材尚未載入</b>${escapeHTML(ref)}`;box.appendChild(m)}}
 function renderChoices(d){let box=$('choices');box.innerHTML='';let selection=d.selection;if(!selection){box.hidden=true;return}box.hidden=false;Object.entries(selection).forEach(([id,label])=>{let b=document.createElement('button');b.className='choice';b.textContent=label;b.onclick=e=>{e.stopPropagation();chooseBranch(id)};box.appendChild(b)})}
 function render(){if(dialogueHidden)setDialogueVisibility(false);let {key,data:d}=node();const visual=visualStateAtCurrentNode();setSceneBG(visual.background||FALLBACK);syncBGMToCurrentNode();if(d.sound)playSound(d.sound);$('speaker').textContent=d.name||'';$('line').innerHTML=htmlText(d.text);$('count').textContent=`${position+1} / ${route.length}`;$('progressName').textContent=`CHAPTER. ${chapter+1} · ${chapterTitles[chapter]}`;let pct=Math.round((position+1)/route.length*100);$('percent').textContent=pct+'%';$('fill').style.width=pct+'%';$('prevBtn').disabled=position===0;$('nextBtn').textContent=position===route.length-1?'完成本話 ✓':'下一段 →';$('hint').textContent=d.selection?'請選擇一條劇情路線':'SPACE / 點擊對話框　下一段 ▾';renderChoices(d);renderSprites(visual.ImgList);updateCurrentVoiceButton(d);$('art').innerHTML='';$('art').classList.remove('show');if(!historyEntries.length||historyEntries.at(-1).key!==key){historyEntries.push({key,chapter,name:d.name||'',text:d.text||'',route:route.slice()})}scheduleAuto()}
-function scheduleAuto(){stopAuto();if(!auto)return;let d=node().data;if(d.selection)return;let delay=Math.min(7000,2200+String(d.text||'').length*35);autoTimer=setTimeout(next,delay)}
+function scheduleAuto(){stopAuto();if(!auto||selectedEpisode===EXTRA_STORY_2_OPTION.id)return;let d=node().data;if(d.selection)return;let delay=Math.min(7000,2200+String(d.text||'').length*35);autoTimer=setTimeout(next,delay)}
 function next(){stopAuto();let d=node().data;if(d.selection){toast('請先選擇一條劇情路線');return}if(position<route.length-1){position++;render()}else{auto=false;$('autoBtn').textContent='關閉';$('finishText').textContent=`「${chapterTitles[chapter]}」已閱讀完成。`;$('nextChapterBtn').style.display=chapter<STORY.script.length-1?'':'none';openModal('finishModal')}}
 function previous(){stopAuto();if(position>0){position--;render()}}
 function chooseBranch(id){stopAuto();if(chapter!==0||node().key!=='18'){toast('分支選項只在第一章 Node 18 出現');return}try{let newRoute=buildBranchRoute(id);route=newRoute;position=route.indexOf(`18-${id}-1`);auto=false;$('autoBtn').textContent='關閉';render();toast(`已選擇路線 ${id}`)}catch(e){toast(e.message)}}
 function skipChapter(){stopAuto();if(chapter===0){let keys=chapterKeys(0);route=[...keys.slice(0,keys.indexOf('18')),...keys.slice(keys.indexOf('19'))]}else route=chapterKeys(chapter);position=route.length-1;render();next()}
-function toggleAuto(){auto=!auto;$('autoBtn').textContent=`${auto?'開啟':'關閉'}`;if(auto)scheduleAuto();else stopAuto()}
+function toggleAuto(){if(selectedEpisode===EXTRA_STORY_2_OPTION.id){auto=false;$('autoBtn').textContent='關閉';return}auto=!auto;$('autoBtn').textContent=`${auto?'開啟':'關閉'}`;if(auto)scheduleAuto();else stopAuto()}
 
 function collectStoryAssetRefs(stories=[STORY]){
   const refs=new Set();
@@ -1082,7 +1149,7 @@ async function saveStageScreenshot(){
   }
 }
 $('chapterPasswordConfirmBtn').onclick=confirmChapterPassword;$('chapterPasswordCancelBtn').onclick=()=>{pendingLockedChapter=null;closeModal('chapterPasswordModal')};$('chapterPasswordCancelActionBtn').onclick=()=>{pendingLockedChapter=null;closeModal('chapterPasswordModal')};$('chapterPasswordInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();confirmChapterPassword()}});
-$('settingsToggleBtn').onclick=toggleSettingsCollapse;$('playVoiceBtn').onclick=playCurrentNodeVoice;
+$('settingsToggleBtn').onclick=toggleSettingsCollapse;$('playVoiceBtn').onclick=playCurrentNodeVoice;$('extra2Btn').onclick=selectExtraStory2;
 $('screenshotBtn').onclick=captureStageScreenshot;$('copyScreenshotBtn').onclick=copyStageScreenshot;$('saveScreenshotBtn').onclick=saveStageScreenshot;$('dialogueToggleBtn').onclick=toggleDialogueVisibility;$('charactersBtn').onclick=openCharacters;$('characterPrevBtn').onclick=()=>changeCharacter(-1);$('characterNextBtn').onclick=()=>changeCharacter(1);$('historyBtn').onclick=showHistory;$('skipBtn').onclick=skipChapter;$('storyGuideBtn').onclick=showStoryGuide;$('prevBtn').onclick=previous;$('nextBtn').onclick=next;$('autoBtn').onclick=toggleAuto;$('preloadBtn').onclick=preloadStoryAssets;$('volumeSlider').oninput=e=>applyMasterVolume(e.target.value);$('dialoguePanel').onclick=next;$('nextChapterBtn').onclick=()=>{closeModal('finishModal');if(chapter<STORY.script.length-1)loadChapter(chapter+1)};$('replayBtn').onclick=()=>{closeModal('finishModal');loadChapter(chapter)};document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeModal(b.dataset.close));document.querySelectorAll('.modal').forEach(m=>m.onclick=e=>{if(e.target===m)closeModal(m.id)});
 document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA'].includes(document.activeElement?.tagName))return;if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(m=>closeModal(m.id));return}if($('charactersModal').classList.contains('open')){if(e.key==='ArrowRight')changeCharacter(1);else if(e.key==='ArrowLeft')changeCharacter(-1);return}if(document.querySelector('.modal.open'))return;if(!storyStarted)return;if(e.code==='Space'||e.key==='ArrowRight'){e.preventDefault();next()}else if(e.key==='ArrowLeft')previous();else if(e.key.toLowerCase()==='a')toggleAuto();else if(e.key.toLowerCase()==='s')skipChapter()});
 async function mergeCustomImageMapFile(fileName,reset=false){
