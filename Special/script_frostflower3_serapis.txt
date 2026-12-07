@@ -12,7 +12,7 @@
   "script": [
     {
       "1": {
-        "text": "빰- 빠라밤-",
+        "text": "燈- 噠啦燈-",
         "background": "gui3/2026_PreWinter/StoryContents/bg042.png",
         "sound": "sound\\wishstone_tada1.wav",
         "ImgList":{
@@ -23,8 +23,8 @@
         }
       },
       "2": {
-        "name": "스토리 삐에로",
-        "text": "안녕하세요, 런너 여러분?<br>오랜만에 돌아온~ 스토리 삐에로입니다!",
+        "name": "故事小丑",
+        "text": "各位跑者，大家好嗎？<br>好久不見～我是故事小丑！",
         "bgm": "sound\\bgm\\dimension_lobby.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"piero_hi", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -34,8 +34,8 @@
         }
       },
       "3": {
-        "name": "스토리 삐에로",
-        "text": "네? 제 근황은 궁금하지 않으셨다고요?",
+        "name": "故事小丑",
+        "text": "咦？大家不想知道我的近況嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"piero_pose", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -44,8 +44,8 @@
         }
       },
       "4": {
-        "name": "스토리 삐에로",
-        "text": "괜찮습니다! <br>제 근황보다 더 흥미로운 분의 근황 토크를 하러 나왔거든요.",
+        "name": "故事小丑",
+        "text": "沒關係的！<br>比起我的近況，我今天是來特地分享另一位更有趣的人物的近況呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"piero_normal2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -54,14 +54,14 @@
         }
       },
       "5": {
-        "name": "스토리 삐에로",
-        "text": "오늘의 손님은... 두구 두구 두구...",
+        "name": "故事小丑",
+        "text": "今天的來賓是... 咚隆 咚隆 咚隆...",
         "bgm": "off",
         "sound": "sound\\wishstone_timpani.wav"
       },
       "6": {
-        "name": "스토리 삐에로",
-        "text": "영도의 감옥, 1급 죄수!!<br>세라피스 노엘!!!!",
+        "name": "故事小丑",
+        "text": "零度監獄的，1級囚犯！！<br>塞拉比斯．諾爾！！！！",
         "sound": "sound\\wishstone_tada2.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"piero_pose", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -71,8 +71,8 @@
         }
       },
       "7": {
-        "name": "세라피스",
-        "text": "...와. 카메라, 켜진 건가요...?",
+        "name": "塞拉比斯",
+        "text": "...哇。錄影，已經開始了嗎...？",
         "bgm": "sound\\bgm\\dimension_lobby.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_shine", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -82,8 +82,8 @@
         }
       },
       "8": {
-        "name": "세라피스",
-        "text": "안녕하세요. 세라피스 노엘입니다.",
+        "name": "塞拉比斯",
+        "text": "大家好。我是塞拉比斯．諾爾。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -92,8 +92,8 @@
         }
       },
       "9": {
-        "name": "세라피스",
-        "text": "현재 하는 일은... 음.... 사형수? <br>이것도 직업으로 쳐주시는 걸까요? ",
+        "name": "塞拉比斯",
+        "text": "目前的工作是... 嗯.... 死囚？<br>這也算是職業嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -102,8 +102,8 @@
         }
       },
       "10": {
-        "name": "스토리 삐에로",
-        "text": "....사형수? 진짜 사형수 맞나요?",
+        "name": "故事小丑",
+        "text": "...死囚？真的是死囚嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_surprised", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -112,8 +112,8 @@
         }
       },
       "11": {
-        "name": "세라피스",
-        "text": "그럼요. 사형되기 전에 인터뷰를 할 수 있어서 다행이에요.",
+        "name": "塞拉比斯",
+        "text": "是啊。在受刑之前能接受採訪真是太好了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -122,8 +122,8 @@
         }
       },
       "12": {
-        "name": "스토리 삐에로",
-        "text": "어, 음. 흉악범 이미지를 생각했는데 생각보다...",
+        "name": "故事小丑",
+        "text": "呃，嗯。原本還以為會是很兇惡的罪犯，但這比想像中...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -132,8 +132,8 @@
         }
       },
       "13": {
-        "name": "세라피스",
-        "text": "하하, 그런 이야기 많이 들어요.<br>그래도... 저 같은 사람은 이곳이 어울린다고 생각해요.",
+        "name": "塞拉比斯",
+        "text": "哈哈，常常聽到這種話呢。<br>不過... 像我這樣的人，待在這種地方才合適。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -142,8 +142,8 @@
         }
       },
       "14": {
-        "name": "세라피스",
-        "text": "보시다시피, 구속복도 제대로 입고 있어요.<br>사형수 같죠?",
+        "name": "塞拉比斯",
+        "text": "拘束服，我有好好穿著呢。<br>很有死囚的樣子吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -152,8 +152,8 @@
         }
       },
       "15": {
-        "name": "스토리 삐에로",
-        "text": "아? 구속복을 입고 이렇게 자유롭게 돌아다니셔도...<br>상관없는 건가요?!",
+        "name": "故事小丑",
+        "text": "啊？穿著拘束服還能這樣自由活動...<br>真的可以嗎？！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_surprised", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -162,8 +162,8 @@
         }
       },
       "16": {
-        "name": "세라피스",
-        "text": "아... 물론... 경비 골렘이나 간수분들 눈에 띄면 혼나겠지만요~ 하하.",
+        "name": "塞拉比斯",
+        "text": "啊... 當然... 要是被警備魔像或看守他們發現，肯定會被罵了就是了～哈哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -172,8 +172,8 @@
         }
       },
       "17": {
-        "name": "세라피스",
-        "text": "오늘 스토리 삐에로 님이 오신대서, 특별히 구속구를 풀고 있었어요.",
+        "name": "塞拉比斯",
+        "text": "因為聽說今天故事小丑大人要來，所以才特地解開拘束具的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -182,8 +182,8 @@
         }
       },
       "18": {
-        "name": "스토리 삐에로",
-        "text": "네에?! 죄수가 구속구를 마음대로 풀어도 되나요?!",
+        "name": "故事小丑",
+        "text": "是嗎？！原來囚犯能隨意解開拘束具的嗎？！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -193,8 +193,8 @@
         }
       },
       "19": {
-        "name": "세라피스",
-        "text": "엇... 안 되죠. 그렇지만....<br>연결부만 살짝 얼려서 톡 건드리면... 이렇게 탁 풀리거든요.",
+        "name": "塞拉比斯",
+        "text": "呃... 當然不行。不過...<br>只要稍微凍結連接的地方，然後敲幾下... 就能解開了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -203,8 +203,8 @@
         }
       },
       "20": {
-        "name": "스토리 삐에로",
-        "text": "네에?!? 그럼 탈출할 수 있었던 거 아닌가요?!",
+        "name": "故事小丑",
+        "text": "甚麼？！？那不就代表你本來就能逃獄了嗎？！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -214,8 +214,8 @@
         }
       },
       "21": {
-        "name": "세라피스",
-        "text": "에이, 탈출이라뇨. 그랬다간 간수분들도 곤란해질 텐데...",
+        "name": "塞拉比斯",
+        "text": "欸，逃獄啊。這樣的話看守們會很為難的...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -224,8 +224,8 @@
         }
       },
       "22": {
-        "name": "세라피스",
-        "text": "으음....<br>....역시 다시 묶여있을까요? 하하.",
+        "name": "塞拉比斯",
+        "text": "嗯嗯...<br>...還是重新綁起來好了？哈哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -234,8 +234,8 @@
         }
       },
       "23": {
-        "name": "스토리 삐에로",
-        "text": "아, 아뇨... 괜찮습니다. 넘어갈게요...",
+        "name": "故事小丑",
+        "text": "不，不用了... 沒關係的。當作沒看見吧...",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -245,8 +245,8 @@
         }
       },
       "24": {
-        "name": "스토리 삐에로",
-        "text": "그, 그럼!! 본격적으로, 첫 번째 질문드립니다!",
+        "name": "故事小丑",
+        "text": "那，那麼！！接下來，正式進入第一個問題！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_pose", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -255,8 +255,8 @@
         }
       },
       "25": {
-        "name": "스토리 삐에로",
-        "text": "이 영도의 감옥엔 험악한 죄수들만 모였다고 들었는데요.",
+        "name": "故事小丑",
+        "text": "聽說在這座零度監獄裡，關押的都是非常危險的罪犯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -265,12 +265,12 @@
         }
       },
       "26": {
-        "name": "스토리 삐에로",
-        "text": "처음 수감되셨을 때...<br>다른 죄수들의 텃세 같은 건 없었나요?"
+        "name": "故事小丑",
+        "text": "剛進來的時候...<br>沒受到其他囚犯的排擠或欺凌之類的嗎？"
       },
       "27": {
-        "name": "세라피스",
-        "text": "텃세요...? 아. 그러고 보니...<br>제가 처음 감옥에 왔을 때, 분위기가 좀 썰렁하긴 했어요.",
+        "name": "塞拉比斯",
+        "text": "排擠嗎...？啊。說起來...<br>剛來到這裡的時候，氣氛確實有點冷清呢。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_embarrassed2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -280,8 +280,8 @@
         }
       },
       "28": {
-        "name": "죄수 A",
-        "text": "어이, 신입.<br>여기가 어디라고 헤실헤실 웃고 자빠졌어!!<br>죽고 싶냐?!?",
+        "name": "囚犯 A",
+        "text": "喂，新來的。<br>你以為這裡是哪裡，居然還笑的那麼開心！！<br>找死嗎？！？",
         "background": "gui3/2026_PreWinter/StoryContents/bg043.png",
         "bgm": "sound\\bgm\\wishstone_MysteryCat.ogg",
         "ImgList":{
@@ -292,86 +292,86 @@
         }
       },
       "29": {
-        "name": "죄수 B",
-        "text": "곱상하게 생겨선 간도 크군.<br>거긴 우리 구역이다!!! 썩 꺼져!!!!",
+        "name": "囚犯 B",
+        "text": "長得皮細肉嫩的，膽子倒是不小啊。<br>這裡是我們的地盤！！！滾遠點！！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "30": {
-        "name": "세라피스",
-        "text": "아, 안녕하세요. 죄수 선배님들!<br>앞으로 잘 부탁드려요."
+        "name": "塞拉比斯",
+        "text": "啊，你們好。各位前輩囚犯們！<br>請多多指教。"
       },
       "31": {
-        "name": "세라피스",
-        "text": "이건 제 입소 기념 선물이에요.<br>받아주실 수 있을까요?",
+        "name": "塞拉比斯",
+        "text": "這是我的入獄紀念禮物。<br>請問你們願意收下嗎？",
         "sound": "sound\\wishstone_shining.wav"
       },
       "32": {
-        "name": "죄수 A",
-        "text": "....엉? 이거 뭐야.<br>얼음... 꽃?"
+        "name": "囚犯 A",
+        "text": "...咦？這是甚麼。<br>冰做的... 花？"
       },
       "33": {
-        "name": "세라피스",
-        "text": "네. 저, 얼음꽃을 잘 만들거든요.<br>마음에 드세요?"
+        "name": "塞拉比斯",
+        "text": "是的。我啊，很擅長製作冰花喔。<br>你們喜歡嗎？"
       },
       "34": {
-        "name": "죄수 B",
-        "text": "와, 반짝거리네... 고, 고맙다...."
+        "name": "囚犯 B",
+        "text": "哇，好漂亮... 謝，謝謝..."
       },
       "35": {
-        "name": "죄수 B",
-        "text": "....가 아니라!!!!!",
+        "name": "囚犯 B",
+        "text": "...以為我會這樣說嗎！！！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "36": {
-        "text": "쨍그랑!!!!",
+        "text": "鏗啷！！！！",
         "sound": "sound\\wishstone_BrokenGlass.wav"
       },
       "37": {
-        "name": "죄수 B",
-        "text": "어이. 우리가 우습냐? 앙? 우스워?!"
+        "name": "囚犯 B",
+        "text": "喂。你是瞧不起我們嗎？啊？很有趣嗎？！"
       },
       "38": {
-        "name": "세라피스",
-        "text": "앗. 깨져버렸다..."
+        "name": "塞拉比斯",
+        "text": "啊。碎掉了..."
       },
       "39": {
-        "name": "죄수 B",
-        "text": "크윽... 집에 토끼 같은 자식과 여우 같은 마누라가 기다리는데...<br>언제 출소할지도 모르는데, 이딴 꽃 받고 즐거워할 줄 알아!?"
+        "name": "囚犯 B",
+        "text": "顆嗚... 家裡還有像兔子一樣乖巧的孩子和像狐狸一樣狡猾的老婆在等著我...<br>甚麼時候出獄都不知道，你以為我收到這種破花就會開心嗎！？"
       },
       "40": {
-        "name": "세라피스",
-        "text": "....................아.",
+        "name": "塞拉比斯",
+        "text": ".....................啊。",
         "bgm": "off"
       },
       "41": {
-        "text": "세라피스는 얼음 형태 변환 능력을 사용해<br>토끼와 여우 얼음조각상을 만들어주었다.",
+        "text": "塞拉比斯改變冰塊形態的能力，<br>為他製作了兔子與狐狸的冰雕。",
         "sound": "sound\\wishstone_Magic.wav"
       },
       "42": {
-        "name": "세라피스",
-        "text": "....가족분들이 그리우셨군요.",
+        "name": "塞拉比斯",
+        "text": "...原來你很想念家人啊。",
         "bgm": "sound\\bgm\\wishstone_Love.ogg"
       },
       "43": {
-        "name": "세라피스",
-        "text": "이거, 받으시면 위로가 될까요?<br>출소하면 가족분들께 선물해도 괜찮을 거예요."
+        "name": "塞拉比斯",
+        "text": "這些，收下的話能安慰到你嗎？<br>出獄之後也能當作禮物送給家人。"
       },
       "44": {
-        "name": "세라피스",
-        "text": "그러니까... 나갈 때까지 너무 슬퍼하지 않았으면 좋겠어요."
+        "name": "塞拉比斯",
+        "text": "所以... 在出獄之前，希望你不要太悲傷。"
       },
       "45": {
-        "name": "죄수 B",
+        "name": "囚犯 B",
         "text": ".....!!!!!!!!!!!!",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "46": {
-        "name": "죄수 B",
-        "text": "크윽... 뭐야... 이 자식..... 크흐흑...!!!<br>어쩌면 좋은 녀석일지도......."
+        "name": "囚犯 B",
+        "text": "顆嗚... 甚麼啊... 這傢伙...... 嗚嗚嗚...！！！<br>搞不好是個好人啊......"
       },
       "47": {
-        "name": "세라피스",
-        "text": ".....아. 역시 그거...<br>텃세였던 걸까요.... 혹시나 하긴 했는데.... 하하하.",
+        "name": "塞拉比斯",
+        "text": "......啊。果然那個...<br>算是排擠嗎... 雖然有這樣懷疑過... 哈哈哈。",
         "background": "gui3/2026_PreWinter/StoryContents/bg042.png",
         "bgm": "off",
         "ImgList":{
@@ -382,8 +382,8 @@
         }
       },
       "48": {
-        "name": "스토리 삐에로",
-        "text": "....그러니까...<br>맨손으로 얼음 마법을 사용해 흉악범들의 기선 제압을 한 거군요!!!!",
+        "name": "故事小丑",
+        "text": "...所以說...<br>你赤手空拳地用冰結魔法打倒了那些兇惡的囚犯對吧！！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -393,13 +393,13 @@
         }
       },
       "49": {
-        "name": "스토리 삐에로",
-        "text": "역시 1급 사형수답습니다!!!!",
+        "name": "故事小丑",
+        "text": "真不愧是1級死囚！！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "50": {
-        "name": "스토리 삐에로",
-        "text": "그럼, 다음 질문.",
+        "name": "故事小丑",
+        "text": "那麼，接下來是下一個問題。",
         "bgm": "sound\\bgm\\dimension_lobby.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -409,8 +409,8 @@
         }
       },
       "51": {
-        "name": "스토리 삐에로",
-        "text": "감옥에 있으면 딱히 즐길 게 없을 텐데...<br>평소 일과는 어떻게 보내고 계시나요?",
+        "name": "故事小丑",
+        "text": "在監獄裡應該沒娛樂活動吧...<br>平時是怎麼打發時間的呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -419,8 +419,8 @@
         }
       },
       "52": {
-        "name": "세라피스",
-        "text": "아. 요즘 가장 자주 하는 일이라고 하면....",
+        "name": "塞拉比斯",
+        "text": "啊。說到最近最常做的事...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -429,8 +429,8 @@
         }
       },
       "53": {
-        "name": "세라피스",
-        "text": "역시, 다 같이 모여서 틱택토 하기?",
+        "name": "塞拉比斯",
+        "text": "還得是，大家聚在一起玩井字棋吧？",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -440,8 +440,8 @@
         }
       },
       "54": {
-        "name": "세라피스",
-        "text": "음.... 여기에 두면 제가 또 이겨버리니까...<br>이번엔 이쪽 칸에 그어볼까요?",
+        "name": "塞拉比斯",
+        "text": "嗯... 要是下在這裡，那我又會贏了呢...<br>這次要不要下在這格？",
         "background": "gui3/2026_PreWinter/StoryContents/bg044.png",
         "bgm": "sound\\bgm\\wishstone_Happy.ogg",
         "ImgList":{
@@ -452,48 +452,48 @@
         }
       },
       "55": {
-        "name": "죄수 A",
-        "text": "크아악!!! 또 졌어!!! 벌써 열두 판째잖아!!!"
+        "name": "囚犯 A",
+        "text": "可惡！！！又輸了！！！都第十二局了！！！"
       },
       "56": {
-        "name": "세라피스",
-        "text": "......아. 화나게 하려는 건 아니었는데."
+        "name": "塞拉比斯",
+        "text": "......啊。不是故意要讓你生氣的。"
       },
       "57": {
-        "name": "죄수 B",
-        "text": "어이, 세라피스!!! 너!!!<br>아까부터 우리 불쌍하다고 은근슬쩍 봐주면서 두는 거 다 티 난다?! 자존심 상한다고!!!",
+        "name": "囚犯 B",
+        "text": "喂，塞拉比斯！！！你！！！<br>從剛才開始就一直暗中放水，因為覺得我們很可憐吧？！這樣很傷自尊的！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "58": {
-        "name": "세라피스",
-        "text": "아하하, 들켰나요?<br>처음엔 생각 없이 두다가... 자꾸 이기기만 하니 다들 저랑 틱택토를 안 해주시기에..."
+        "name": "塞拉比斯",
+        "text": "啊哈哈，被發現了嗎？<br>一開始只是隨意下... 但因為總是贏，大家後來都不跟我玩了..."
       },
       "59": {
-        "name": "죄수 A",
-        "text": "너 인마!! 밥 먹고 틱택토만 했어?!<br>왜 이렇게 잘해!!!",
+        "name": "囚犯 A",
+        "text": "你這傢伙！！吃飽飯沒事做嗎？！<br>為甚麼那麼厲害啊！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "60": {
-        "name": "세라피스",
-        "text": "아아... 그게... 전략이나 전술을 대입하다 보니...",
+        "name": "塞拉比斯",
+        "text": "啊啊... 那個... 因為我試著用策略和戰術...",
         "sound": "sound\\wishstone_effect3.wav"
       },
       "61": {
-        "name": "세라피스",
-        "text": "요령껏 져드리는 건 생각보다 고난이도네요.<br>다음 판엔 진짜 빈틈 보여드릴게요!"
+        "name": "塞拉比斯",
+        "text": "要放水的話，難度真的很高呢。<br>下一次真的會有破綻喔！"
       },
       "62": {
-        "name": "죄수 A",
-        "text": "됐어, 인마!!! 너는 심판이나 해!!!",
+        "name": "囚犯 A",
+        "text": "算了，你這傢伙！！！你來當裁判就算！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "63": {
-        "name": "세라피스",
-        "text": "하하! 그럴까요? 심판도 좋아요."
+        "name": "塞拉比斯",
+        "text": "哈哈！就這麼吧？當裁判也不錯呢。"
       },
       "64": {
-        "name": "스토리 삐에로",
-        "text": "....그러니까... 사관학교 수석을 다투던 두뇌를<br>틱택토 접대용으로 쓰고 계셨군요.",
+        "name": "故事小丑",
+        "text": "...也就是說... 你把當年爭奪軍校首席的頭腦，<br>用在玩井字棋上啊。",
         "background": "gui3/2026_PreWinter/StoryContents/bg042.png",
         "bgm": "off",
         "ImgList":{
@@ -504,8 +504,8 @@
         }
       },
       "65": {
-        "name": "세라피스",
-        "text": "다들 승부욕이 강하셔서, 같이 놀다 보면 시간이 금방 가요.",
+        "name": "塞拉比斯",
+        "text": "大家的勝負欲都很強，陪他們玩時間很快就過了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -514,8 +514,8 @@
         }
       },
       "66": {
-        "name": "스토리 삐에로",
-        "text": "....정말 이게 감옥 생활이 맞는 건가요...?<br>사실 세라피스 씨는 죄수 체질...?",
+        "name": "故事小丑",
+        "text": "...真的是在過監獄生活嗎...？<br>搞不好塞拉比斯先生天生就適合當囚犯...？",
         "sound": "sound\\wishstone_despair.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -525,8 +525,8 @@
         }
       },
       "67": {
-        "name": "세라피스",
-        "text": "하하, 그러니까요.<br>사실 진작 이런 곳에 갇혔어야 했던 게 아닐까 싶을 정도라니까요.",
+        "name": "塞拉比斯",
+        "text": "哈哈，說得也是呢。<br>我甚至覺得自己是不是早就該被關在這種地方了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -535,8 +535,8 @@
         }
       },
       "68": {
-        "name": "스토리 삐에로",
-        "text": "듣다 보니 수련회 같기도 하고...<br>크흠, 흠. 그럼 다음 질문!!",
+        "name": "故事小丑",
+        "text": "怎麼聽起來好像在參加集訓...<br>咳，咳。那麼接下來是下一個問題！！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -545,8 +545,8 @@
         }
       },
       "69": {
-        "name": "스토리 삐에로",
-        "text": "보통 이런 죄수들이 갇힌 감옥에선<br>주먹다짐이나 파벌 싸움이 있기 마련 아닌가요?",
+        "name": "故事小丑",
+        "text": "像這種關押危險囚犯的監獄裡，<br>會有肢體衝突或者幫派鬥爭嗎？",
         "bgm": "sound\\bgm\\dimension_lobby.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -556,8 +556,8 @@
         }
       },
       "70": {
-        "name": "스토리 삐에로",
-        "text": "세라피스 씨, 너무 태평하게 받아들여서 걱정돼요!!!",
+        "name": "故事小丑",
+        "text": "塞拉比斯先生看起來有點輕視，所以有點擔心！！！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_surprised", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -566,8 +566,8 @@
         }
       },
       "71": {
-        "name": "세라피스",
-        "text": "아... 그건 저도 걱정이 되긴 해요.",
+        "name": "塞拉比斯",
+        "text": "啊... 那個我也確實有點擔心呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -576,12 +576,12 @@
         }
       },
       "72": {
-        "name": "세라피스",
-        "text": "스토리 삐에로 님의 말대로, 가끔 사소한 오해로 언성을 높이시는 분들이 많거든요."
+        "name": "塞拉比斯",
+        "text": "就像故事小丑先生所說的，確實偶爾會有些人因為一些小誤會而大聲爭吵呢。"
       },
       "73": {
-        "name": "세라피스",
-        "text": "그럴 땐, 역시 서로 마주 보고 대화하는 게 최고죠.",
+        "name": "塞拉比斯",
+        "text": "那種時候，果然還是要面對面好好對話才行呢。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_shine_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -591,8 +591,8 @@
         }
       },
       "74": {
-        "name": "죄수 A",
-        "text": "이 자식!!! 눈깔 똑바로 안 떠?!",
+        "name": "囚犯 A",
+        "text": "你這混帳！！！你的眼睛是用來裝飾的嗎？！",
         "background": "gui3/2026_PreWinter/StoryContents/bg045.png",
         "bgm": "sound\\bgm\\park\\bgm-horror_house_bgm.ogg",
         "sound": "sound\\wishstone_effect1.wav",
@@ -604,91 +604,91 @@
         }
       },
       "75": {
-        "name": "죄수 B",
-        "text": "내 눈깔은 원래 이렇게 생겨 먹었어!!!<br>어쩔 건데!! 한판 붙어!!!!",
+        "name": "囚犯 B",
+        "text": "本大爺的眼睛要你管！！！<br>那又怎樣！！想打架嗎！！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "76": {
-        "name": "세라피스",
-        "text": "...어.... 싸우시는 건가요?<br>두 분 다 너무 그러시지 말고요..."
+        "name": "塞拉比斯",
+        "text": "...啊... 是在吵架嗎？<br>先別這麼激動嘛..."
       },
       "77": {
-        "name": "죄수 A",
-        "text": "비켜!!! 이런 놈은 혼쭐을 내줘야..."
+        "name": "囚犯 A",
+        "text": "滾開！！！這種傢伙就得好好教訓一頓..."
       },
       "78": {
-        "name": "세라피스",
-        "text": "자자, 두 분. 진정하시고. 이리 손 좀 줘보실래요?"
+        "name": "塞拉比斯",
+        "text": "好了，兩位。先冷靜一下。能把手給我嗎？"
       },
       "79": {
-        "name": "죄수 A",
-        "text": "엉? 갑자기 손은 왜....."
+        "name": "囚犯 A",
+        "text": "嗯？怎麼那麼突然......"
       },
       "80": {
-        "text": "세라피스는 두 죄수의 손을 강제로 맞잡게 했다."
+        "text": "塞拉比斯強行讓他們握手。"
       },
       "81": {
-        "name": "세라피스",
-        "text": "화가 나셔도 이번엔 양보 못해요.<br>화해하세요, 어서."
+        "name": "塞拉比斯",
+        "text": "就算現在很生氣，那也是不行的喔。<br>快點，和好吧。"
       },
       "82": {
-        "name": "죄수 B",
-        "text": "어이, 장난해?! 너부터 한 대 맞고 싶냐?!"
+        "name": "囚犯 B",
+        "text": "喂，在說甚麼？！你是想先嚐嚐我的拳頭嗎？！"
       },
       "83": {
-        "name": "죄수 A",
-        "text": "징그럽게 악수는 무슨....!!!"
+        "name": "囚犯 A",
+        "text": "握手甚麼的真令人作嘔...！！！"
       },
       "84": {
-        "text": "두 죄수가 손을 떼려는 그때.....",
+        "text": "就在正要鬆開手的瞬間......",
         "bgm": "off"
       },
       "85": {
-        "name": "세라피스",
-        "text": ".......결빙. 형태 지속.",
+        "name": "塞拉比斯",
+        "text": "......冰結。維持形態。",
         "sound": "sound\\wishstone_Magic.wav"
       },
       "86": {
-        "text": "콰지직!!!",
+        "text": "喀啦啦！！！",
         "sound": "sound\\wishstone_ice.wav"
       },
       "87": {
-        "text": "...손을 맞잡은 죄수들의 손 위로 얼음이 얼어붙어 단단히 고정되고 말았다."
+        "text": "...冰塊凍結了他們緊握的手，把他們凍結在一起。"
       },
       "88": {
-        "name": "죄수 A",
-        "text": "크아아악?!? 이, 이게 뭐야!!! 차가워!!!!",
+        "name": "囚犯 A",
+        "text": "顆啊啊啊？！？這，這是甚麼啊！！！好冷啊！！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "89": {
-        "name": "죄수 B",
-        "text": "모, 못 떼겠어!! 손이 통째로 얼어붙었어!!!!"
+        "name": "囚犯 B",
+        "text": "拔，拔不出來！！整隻手都凍住了！！！！"
       },
       "90": {
-        "name": "세라피스",
-        "text": "당분간 이렇게 하고 계세요.<br>그 얼음은... 두 분 마음이 진정될 때쯤 자연스럽게 녹을 거예요.<br>알았죠?",
+        "name": "塞拉比斯",
+        "text": "先這樣待著吧。<br>冰塊... 兩位的情緒平復下來自然就會融了。<br>知道嗎？",
         "bgm": "sound\\bgm\\wishstone_Happy.ogg"
       },
       "91": {
-        "name": "죄수 A",
-        "text": "사, 사, 사, 살려주십쇼!!! 세라피스 형님!!!<br>미안하다!! 내가 잘못했다!!!!",
+        "name": "囚犯 A",
+        "text": "饒，饒，饒，饒命啊！！！塞拉比斯哥！！！<br>對不起！！是我錯了！！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "92": {
-        "name": "죄수 B",
-        "text": "세라피스 형님!!!! 제가 더 잘못했습니다!!!<br>이것 좀 풀어주십쇼!!!!!"
+        "name": "囚犯 B",
+        "text": "塞拉比斯哥！！！！我才是錯的！！！<br>求您把這個解開吧！！！！！"
       },
       "93": {
-        "name": "세라피스",
-        "text": ".....아? 형님....?<br>아아... 무섭게 하려던 건 아닌데... 아하하!"
+        "name": "塞拉比斯",
+        "text": "......啊？哥...？<br>啊啊... 不是故意嚇你們的... 啊哈哈！"
       },
       "94": {
-        "name": "세라피스",
-        "text": "그럼 화해한 것 같으니...<br>얼음은 풀어드릴게요."
+        "name": "塞拉比斯",
+        "text": "既然已經和好了...<br>那就解開吧。"
       },
       "95": {
-        "name": "스토리 삐에로",
-        "text": "대...화? 몸의 대화 아닌가요, 이건?<br>영도의 감옥 죄수들의 기강을 잡아버렸는데요?!",
+        "name": "故事小丑",
+        "text": "對...話嗎？這是用拳頭溝通，對吧？<br>居然直接整頓了零度監獄囚犯們的紀律啊？！",
         "background": "gui3/2026_PreWinter/StoryContents/bg042.png",
         "bgm": "off",
         "sound": "sound\\wishstone_despair.wav",
@@ -700,8 +700,8 @@
         }
       },
       "96": {
-        "name": "세라피스",
-        "text": "...아아... 화해를 하게 만들고 싶었을 뿐인데...<br>어느 순간부터 다들 저를 형님이라 부르더라고요...",
+        "name": "塞拉比斯",
+        "text": "...啊啊... 我只是想讓他們和好而已...<br>不知道為甚麼他們都開始叫我哥了...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -710,8 +710,8 @@
         }
       },
       "97": {
-        "name": "스토리 삐에로",
-        "text": "감옥의 실세가 됐어...?!?",
+        "name": "故事小丑",
+        "text": "居然成為監獄的話事人了嗎...？！？",
         "sound": "sound\\wishstone_despair.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -721,8 +721,8 @@
         }
       },
       "98": {
-        "name": "세라피스",
-        "text": "아하하... 그 바람에 요주의 인물로 찍혀서 조만간 독방 신세를 지게 되었네요.",
+        "name": "塞拉比斯",
+        "text": "啊哈哈... 我也因為這樣被當成重點監視對象，過了不久就被關進單人牢房了呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_embarrassed2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -731,8 +731,8 @@
         }
       },
       "99": {
-        "name": "세라피스",
-        "text": "그래도 마지막까지 다들 웃는 걸 봐서 다행이에요.",
+        "name": "塞拉比斯",
+        "text": "不過大家最後都很開心，真是太好了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_closed", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -741,8 +741,8 @@
         }
       },
       "100": {
-        "name": "스토리 삐에로",
-        "text": "하하... 하하하하...",
+        "name": "故事小丑",
+        "text": "哈哈... 哈哈哈哈...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_closed_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -751,8 +751,8 @@
         }
       },
       "101": {
-        "name": "스토리 삐에로",
-        "text": "네에, 세라피스 씨의 근황 토크!!! 잘 들었습니다.<br>아주 알차고 재미있는 감옥 라이프였고요!",
+        "name": "故事小丑",
+        "text": "那麼，以上就是塞拉比斯先生的近況分享！！！我們都很喜歡。<br>真是一段充實又有趣的監獄生活呢！",
         "bgm": "sound\\bgm\\dimension_lobby.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -762,12 +762,12 @@
         }
       },
       "102": {
-        "name": "스토리 삐에로",
-        "text": "그럼 마지막 질문!!<br>세라피스 씨? 여기서 나가면 제일 먼저 뭘 하고 싶으세요?"
+        "name": "故事小丑",
+        "text": "那麼最後一個問題！！<br>塞拉比斯先生？離開這裡之後最先會想做甚麼呢？"
       },
       "103": {
-        "name": "세라피스",
-        "text": "...................나가면,이라....",
+        "name": "塞拉比斯",
+        "text": "..................離開之後，嗎...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -776,8 +776,8 @@
         }
       },
       "104": {
-        "name": "세라피스",
-        "text": "하하, 전 나가지 않아요, 삐에로 님.<br>사형수에게 말도 안 되는 질문이죠.",
+        "name": "塞拉比斯",
+        "text": "哈哈，我不會離開這裡的，小丑先生。<br>對死囚來說，這種事情根本不可能發生呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -786,8 +786,8 @@
         }
       },
       "105": {
-        "name": "세라피스",
-        "text": "전 만족해요.<br>이 차가운 곳에서 사라지는 것이...<br>누구도 다치지 않는 길일 테니까....",
+        "name": "塞拉比斯",
+        "text": "我已經很滿足了。<br>能在這麼冰冷的地方迎來結局...<br>這才是不會傷害任何人的最好辦法...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -796,8 +796,8 @@
         }
       },
       "106": {
-        "name": "스토리 삐에로",
-        "text": "....정말 시오넬 왕자님이 들으면<br>'미치겠군'이라며 이마를 짚을 소리만 골라서 하시는군요.",
+        "name": "故事小丑",
+        "text": "...如果被斯奧萊爾王子聽到的話，<br>大概忍不住會扶著額說「真是瘋了」呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_surprised", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -806,8 +806,8 @@
         }
       },
       "107": {
-        "name": "스토리 삐에로",
-        "text": "네! 이상!<br>영도의 감옥에 목숨 걸고 찾아온 스토리 삐에로의 세라피스 스페셜! 특별 인터뷰는 여기까지!",
+        "name": "故事小丑",
+        "text": "好！以上就是！<br>故事小丑冒著生命危險來到零度監獄，為大家帶來的塞拉比斯特別專訪！<br>到此結束啦！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_pose", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -816,8 +816,8 @@
         }
       },
       "108": {
-        "name": "스토리 삐에로",
-        "text": "그럼~ 런너 여러분!<br>본편에서 만나요~~",
+        "name": "故事小丑",
+        "text": "那麼～各位跑者！<br>我們主線再見啦～～",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"piero_hi", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -826,8 +826,8 @@
         }
       },
       "109": {
-        "name": "세라피스",
-        "text": "안녕~ 사형 전에 만나요~",
+        "name": "塞拉比斯",
+        "text": "再見～我們在死刑執行前再見啦～",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_hi_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -843,15 +843,15 @@
         "sound": "sound\\wishstone_glitch.wav"
       },
       "2": {
-        "name": "[무전음]",
+        "name": "[對講機的聲音]",
         "text": "세라피스 중위. 치직─<br>여기는 잿빛 안개 2지구, 치직─<br>현재 상황 보고 바란다, 이상─"
       },
       "3": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "세라피스 노엘. <br>잿빛 안개 3지구. 추가 건물 붕괴 위험이 보인다."
       },
       "4": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "구조작업, 착수."
       },
       "5": {
@@ -860,7 +860,7 @@
         "sound": "sound\\wishstone_glitch.wav"
       },
       "6": {
-        "name": "[무전음]",
+        "name": "[對講機的聲音]",
         "text": "일단 철수를──────"
       },
       "7": {
@@ -868,7 +868,7 @@
         "sound": "sound\\wishstone_ppit.wav"
       },
       "8": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".....끊겨버렸네."
       },
       "9": {
@@ -888,7 +888,7 @@
         "text": "그러나, 위험을 경고하는 무전 소리보다 먼저 들리는 것은<br>사람들의 비명 소리였다."
       },
       "14": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...하하. 사관학교 시절 감점 사유도 죄다 이거였지.<br>시간이 지나도 말을 듣질 않네, 나는.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_udcv_smiling_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -914,11 +914,11 @@
         "sound": "sound\\wishstone_collapse.wav"
       },
       "18": {
-        "name": "주민 A",
+        "name": "居民 A",
         "text": "으아악!!! 지, 지붕이 무너진다!!!!"
       },
       "19": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "움직이지 마세요! 특수재난구호대입니다!<br>구조될 때까지 가만히 있으세요!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_udcv_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -944,7 +944,7 @@
         "text": "천장 틈새로 분진이 흐른다.<br>균열이 간 지지대가 무너지면 2차 붕괴가 일어날 것이다.<br>정확히 하중이 쏠린 지점을 향해 손을 뻗는다."
       },
       "23": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "결빙...! 형태 지속!",
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png"
       },
@@ -963,18 +963,18 @@
         }
       },
       "26": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "다친 데는 없으세요?<br>여기, 제 손 잡고 천천히 나오시면 됩니다!!"
       },
       "27": {
-        "name": "주민 A",
+        "name": "居民 A",
         "text": "감사합니다...!! 정말 감사합니다...!!!!"
       },
       "28": {
         "text": "떨리는 거친 손이 내 손을 맞잡아오자, 가슴에 안도감이 번진다."
       },
       "29": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(.....다행이다. 구할 수 있었어.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_udcv_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -996,12 +996,12 @@
         "text": "그것은 누군가를 구원하는 것과 동시에, 구원받는 것이었다.<br>나 역시 조금은 괜찮은 사람이라는 환상 속에 숨을 수 있었기 때문에."
       },
       "32": {
-        "name": "주민 B",
+        "name": "居民 B",
         "text": "구호대님!! 안쪽 무너진 건물에 아직 못 나온 사람이 있는 것 같아요!!",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "33": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "안쪽은 제가 확인할게요.<br>두 분은 외곽 대피소로 먼저 가 계세요.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_udcv_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1011,7 +1011,7 @@
         }
       },
       "34": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...너무 걱정 마시고요.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_udcv_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1024,7 +1024,7 @@
         "text": "─그렇기에, 나는 무너지는 건물을 향해 주저 없이 몸을 던질 수 있었다."
       },
       "36": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(...생각보다 붕괴 범위가 넓어.<br>여긴 지반이 내려앉은 것 같은데....)",
         "bgm": "off",
         "sound": "sound\\wishstone_gymwalk.wav",
@@ -1036,18 +1036,18 @@
         }
       },
       "37": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "혹시 안에 누구 계십니까?"
       },
       "38": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "소리 들리시면 벽을 두드려주세요!! 구조대입니다!!!"
       },
       "39": {
         "text": "..........................."
       },
       "40": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(...기척이 없어. 분명 누군가 있다고 했는데.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_udcv_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1057,7 +1057,7 @@
         }
       },
       "41": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(....조금만 더 안쪽으로.....)"
       },
       "42": {
@@ -1080,7 +1080,7 @@
         "sound": "sound\\wishstone_Burning.wav"
       },
       "45": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "........?!",
         "background": "gui3/2026_PreWinter/StoryContents/bg034.png"
       },
@@ -1099,7 +1099,7 @@
         "text": "급히 소매로 코를 틀어막았지만, 매캐한 냄새를 걸러내진 못했다."
       },
       "50": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(....숨이 막혀온다. 이건 평범한 화재 연기가 아냐.<br>머릿속이... 아득하게 멀어져....)"
       },
       "51": {
@@ -1111,16 +1111,16 @@
         "sound": "sound\\wishstone_Heartbeat.wav"
       },
       "53": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "..................",
         "background": "gui3/2026_PreWinter/StoryContents/bg047.png"
       },
       "54": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "정신 차려, 세라피스 노엘."
       },
       "55": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "온도 변환. 흩어져라."
       },
       "56": {
@@ -1131,7 +1131,7 @@
         "text": "그러나, 손끝에선 냉기 한 줌 피어나지 않았다."
       },
       "58": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...........하아...... 윽......"
       },
       "59": {
@@ -1167,7 +1167,7 @@
         "text": "\"하얀 재가 되어버린 그곳에서<br>비로소 너는 살아있음을 느끼게 될 거야.\""
       },
       "68": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "......아니... 아니야. 난... 절대....",
         "background": "gui3/2026_PreWinter/StoryContents/bg047.png",
         "sound": "sound\\wishstone_Burning.wav"
@@ -1200,7 +1200,7 @@
         "background": "gui3/2026_PreWinter/StoryContents/bgwhite.png"
       },
       "77": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "─────.",
         "background": "gui3/2026_PreWinter/StoryContents/bg046.png"
       },
@@ -1233,7 +1233,7 @@
         "text": "누군가를 해치기 전에─<br>진작 사라졌어야 하는데."
       },
       "87": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".....눈 온다."
       },
       "88": {
