@@ -163,7 +163,7 @@
       },
       "16": {
         "name": "塞拉比斯",
-        "text": "啊... 當然... 要是被警備魔像或看守他們發現，肯定會被罵了就是了～哈哈。",
+        "text": "啊... 當然... 要是被警備魔像或看守他們發現，肯定會被罵就是了～哈哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_spe_smiling_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"piero_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -688,7 +688,7 @@
       },
       "95": {
         "name": "故事小丑",
-        "text": "對...話嗎？這是用拳頭溝通，對吧？<br>居然直接整頓了零度監獄囚犯們的紀律啊？！",
+        "text": "對... 話嗎？這是用拳頭溝通，對吧？<br>居然直接整頓了零度監獄囚犯們的紀律啊？！",
         "background": "gui3/2026_PreWinter/StoryContents/bg042.png",
         "bgm": "off",
         "sound": "sound\\wishstone_despair.wav",
