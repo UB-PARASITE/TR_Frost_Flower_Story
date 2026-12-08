@@ -920,7 +920,7 @@ function collectStoryAssetRefs(stories=[STORY]){
   };
   stories.filter(Boolean).forEach(story=>visit(story));
   (characterList.length?characterList:FALLBACK_CHARACTERS).forEach(item=>{if(item.image)refs.add(item.image);if(item.background)refs.add(item.background)});
-  return [...refs].map(resolveAssetURL).filter(Boolean).filter(url=>/\.(?:png|jpe?g|webp|gif|ogg|wav|mp3|m4a)(?:[?#]|$)/i.test(url));
+  return [...refs].map(resolveAssetURL).filter(Boolean).filter(url=>!/(?:^|\/)storycontents_epimg[^/]*(?:[?#]|$)/i.test(url)).filter(url=>/\.(?:png|jpe?g|webp|gif|ogg|wav|mp3|m4a)(?:[?#]|$)/i.test(url));
 }
 async function preloadStoryAssets(){
   if(preloadRunning)return;
