@@ -5811,13 +5811,13 @@
     },
     {
       "1": {
-        "text": "중앙 광장에 모이기 전,<br>일행이 각자 구역을 나누어 흩어진 직후.",
+        "text": "在眾人前往中央廣場集合之前，<br>一行人各自分配好負責的區域，分開行動後不久。",
         "background": "gui3/2026_PreWinter/StoryContents/bg028.png",
         "bgm": "sound\\bgm\\wishstone_happy.ogg"
       },
       "2": {
         "name": "斯奧萊爾",
-        "text": "(...상가 거리와 관광특구라...<br>확실히 소문을 주워듣기엔 가장 적합한 구역이다.)",
+        "text": "(...商店街和觀光特區啊...<br>確實是很適合打聽各種消息的區域。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5827,7 +5827,7 @@
       },
       "3": {
         "name": "斯奧萊爾",
-        "text": "(.........그런데... 눈도리 월드? 이건 또 무슨 유치한 이름이지?<br>서리꽃 빙도의 마스코트... 눈도리를 만나보세요...?)",
+        "text": "(.........那是... 雪斗笠樂園？那是甚麼幼稚的名字？<br>說是霜花冰島的吉祥物啊... 看看雪斗笠也不壞...？)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5837,7 +5837,7 @@
       },
       "4": {
         "name": "斯奧萊爾",
-        "text": "(....보나 마나 소란스러운 것이겠지.<br>저 태평한 왕자와 단둘이 움직이는 것도 피곤해.)",
+        "text": "(...毫無疑問肯定會是個吵鬧的地方。<br>跟那優哉游哉的王子一起行動就夠累人的了。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5847,7 +5847,7 @@
       },
       "5": {
         "name": "席德",
-        "text": "시오넬 왕자! 이쪽이야.",
+        "text": "斯奧萊爾王子！這邊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5857,7 +5857,7 @@
       },
       "6": {
         "name": "席德",
-        "text": "여기, 꽤 아름다운 얼음 조경이 있네.<br>하하. 오시아스에 가져가면 다 녹아버리려나.",
+        "text": "這裡，有很多漂亮的冰雕呢。<br>哈哈。要是帶回奧西亞斯應該全都會融掉吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5867,7 +5867,7 @@
       },
       "7": {
         "name": "斯奧萊爾",
-        "text": "...수출용 기념품엔 녹지 않게 마법 처리를 한다고 들었다만.",
+        "text": "...聽說要出口的紀念品會先加上防止融化的魔法。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5877,7 +5877,7 @@
       },
       "8": {
         "name": "斯奧萊爾",
-        "text": "............네 녀석도 아까부터 추워서 다리를 떨더니.<br>그 꼴로 잘도 구경하고 다니는군.",
+        "text": "............你從剛才開始就冷得一直發抖。<br>那樣居然還有興致四處觀光啊。",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5888,7 +5888,7 @@
       },
       "9": {
         "name": "席德",
-        "text": "응? 하하. 당연하잖아.",
+        "text": "嗯？哈哈。那當然啦。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5898,7 +5898,7 @@
       },
       "10": {
         "name": "席德",
-        "text": "말했잖아? 난 시장조사 겸 온 거라고.<br>이게 내 메인 스테이지인데... 어떻게 신나지 않을 수가 있겠어?",
+        "text": "我不是說了嗎？我順便來做市場調查喔。<br>這可是我的主場... 怎麼可能不興奮呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5908,7 +5908,7 @@
       },
       "11": {
         "name": "斯奧萊爾",
-        "text": "..........하. 맘대로 해.<br>가게를 통째로 매입할 생각은 말고, 조사도 철저히 부탁하지.",
+        "text": ".........哈。隨你便吧。<br>可別想著把整間店都買下來，調查當然也要做好。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5918,7 +5918,7 @@
       },
       "12": {
         "name": "斯奧萊爾",
-        "text": "그럼 난 저쪽 가게로 가볼 테니....",
+        "text": "那我先去那邊的店看看...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5928,7 +5928,7 @@
       },
       "13": {
         "name": "席德",
-        "text": "안돼, 안돼. 어딜 혼자 가려고?",
+        "text": "不行喔，不行。一個人去想哪呢？",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5939,7 +5939,7 @@
       },
       "14": {
         "name": "席德",
-        "text": "실은, 나도 네 주치의한테 특명을 받고 왔거든.<br>왕자님 혼자 무리하다 쓰러지지 않게 잘 감시하라고 말이야.",
+        "text": "那個，來之前我也接受了你的主治醫生的特別任務呢。<br>要好好監視，別讓王子獨自逞強然後累倒。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5949,7 +5949,7 @@
       },
       "15": {
         "name": "席德",
-        "text": "그러니 내가 마음에 들지 않더라도... <br>같이 다녀 줘야겠어, 시오넬 왕자.",
+        "text": "所以就算不喜歡... <br>也必須跟我一起行動喔，斯奧萊爾王子。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5959,7 +5959,7 @@
       },
       "16": {
         "name": "斯奧萊爾",
-        "text": "...엘림스 스마일... <br>쓸데없는 인수인계를 해뒀군.",
+        "text": "...微笑．伊林斯...<br>真是做了多餘的交接。",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5970,7 +5970,7 @@
       },
       "17": {
         "name": "席德",
-        "text": "아! 저기! 저것 봐.<br>아까 팸플릿 받았어? 저게 '눈도리'라고 하던데....",
+        "text": "啊！那邊！看看那個。<br>剛才有拿到宣傳冊嗎？那個好像就是「雪斗笠」呢...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5980,7 +5980,7 @@
       },
       "18": {
         "name": "斯奧萊爾",
-        "text": ".................?",
+        "text": "..................？",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5991,7 +5991,7 @@
       },
       "19": {
         "name": "雪斗笠",
-        "text": "...도리!",
+        "text": "...斗笠！",
         "bgm": "sound\\bgm\\wishstone_MysteryCat.ogg",
         "sound": "sound\\wishstone_seal.wav",
         "ImgList":{
@@ -6003,7 +6003,7 @@
       },
       "20": {
         "name": "席德",
-        "text": "...음? 좀 귀여운데?",
+        "text": "...嗯？挺可愛的嘛？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6013,7 +6013,7 @@
       },
       "21": {
         "name": "斯奧萊爾",
-        "text": "이상하게 생겼군.",
+        "text": "看起來很怪。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6023,7 +6023,7 @@
       },
       "22": {
         "name": "席德",
-        "text": "어디 보자... 뭐라고 적혀있더라...<br>[서리꽃 빙도에 사는 귀여운 친구.<br>눈도리는 사람을 아주 좋아하는 눈의 정령들입니다.]",
+        "text": "我看看... 上面是怎麼寫的...<br>[棲息在霜花冰島的可愛朋友。<br>雪斗笠是非常喜歡人類的雪之精靈。]",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6033,11 +6033,11 @@
       },
       "23": {
         "name": "席德",
-        "text": "[사람들에게 관심받는 걸 아주 좋아해서...<br>사진을 찍을 때, 제멋대로 끼어들거나...<br>서리꽃을 주면 씹어 먹기도...]"
+        "text": "[因為非常喜歡受到人們的關注...<br>所以拍照的時候，會自己跑過來...<br>有時還會把人們送給牠的霜花咬來吃...]"
       },
       "24": {
         "name": "席德",
-        "text": "...아~ 이런 걸로 마케팅을 하는구나.<br>오시아스도 이런 마스코트를 개발해서 관광지 조성에 좀 더 힘써볼까?<br>보자... 관광 동선은 이렇게....",
+        "text": "...啊～原來是用這種方式來宣傳的啊。<br>奧西亞斯要不要也開發這種吉祥物來發展觀光景點呢？<br>我看看... 觀光路線就這樣安排...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6047,7 +6047,7 @@
       },
       "25": {
         "name": "斯奧萊爾",
-        "text": "...허. 남의 나라 왕자 앞에서 잘도 벤치마킹을 하는군.",
+        "text": "...呵。還真敢明目張膽地在別國王子面前偷點子啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6057,7 +6057,7 @@
       },
       "26": {
         "name": "席德",
-        "text": "현장 실사 겸 공부하는 거지.<br>충분히 즐기면서 말이야.",
+        "text": "這是在實地考察兼學習啊。<br>當然也要盡情享受才行。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6067,7 +6067,7 @@
       },
       "27": {
         "name": "雪斗笠",
-        "text": "도리! 도리! 도리!",
+        "text": "斗笠！斗笠！斗笠！",
         "sound": "sound\\wishstone_seal.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"snowdori", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6078,7 +6078,7 @@
       },
       "28": {
         "name": "席德",
-        "text": "응? 같이 사진 찍자는 거야?",
+        "text": "嗯？是想一起拍照嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6088,7 +6088,7 @@
       },
       "29": {
         "name": "席德",
-        "text": "어때, 시오넬 왕자? 모처럼인데.<br>같이 사진 찍을까?",
+        "text": "怎樣，斯奧萊爾王子？來都來了嘛。<br>不如就一起拍吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6098,7 +6098,7 @@
       },
       "30": {
         "name": "斯奧萊爾",
-        "text": "..........아니.<br>얼굴이 박제당하는 취미는 없어서.",
+        "text": ".........不。<br>我沒興趣把自己的臉留在照片裡。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_3", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6108,11 +6108,11 @@
       },
       "31": {
         "name": "斯奧萊爾",
-        "text": "그 카메라. 들이대지 말아 줬으면 좋겠는데."
+        "text": "相機。希望你別拿過來。"
       },
       "32": {
         "name": "席德",
-        "text": "이런. 남는 건 사진뿐이랬는데.<br>그럼, 풍경이라도...",
+        "text": "真是的。能保留現在的只有照片呢。<br>那麼，至少拍一下風景吧...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_3_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6122,7 +6122,7 @@
       },
       "33": {
         "name": "雪斗笠們",
-        "text": "도리! 도리! 도리!<br>도리! 도리! 도리!",
+        "text": "斗笠！斗笠！斗笠！<br>斗笠！斗笠！斗笠！",
         "sound": "sound\\wishstone_seal.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"snowdori", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6133,7 +6133,7 @@
       },
       "34": {
         "name": "席德",
-        "text": "......음?",
+        "text": "......嗯？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6143,7 +6143,7 @@
       },
       "35": {
         "name": "斯奧萊爾",
-        "text": "...................?",
+        "text": "..................？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6153,7 +6153,7 @@
       },
       "36": {
         "name": "斯奧萊爾",
-        "text": "잠깐. 어이, 눈 괴물. <br>왜 갑자기 나에게 가까이....",
+        "text": "等下。喂，雪怪。<br>怎麼突然靠過來...",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6164,7 +6164,7 @@
       },
       "37": {
         "name": "斯奧萊爾",
-        "text": "윽....!!!!",
+        "text": "呃...！！！！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6174,7 +6174,7 @@
       },
       "38": {
         "name": "雪斗笠們",
-        "text": "도리! 도리! 도리!<br>도리! 도리! 도리!",
+        "text": "斗笠！斗笠！斗笠！<br>斗笠！斗笠！斗笠！",
         "sound": "sound\\wishstone_seal.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"snowdori", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6184,12 +6184,12 @@
         }
       },
       "39": {
-        "text": "순식간에 눈도리들이 시오넬 다리에 매달렸다.<br>...시오넬은 넘어져 꼼짝없이 눈도리들에게 둘러싸이고 말았다.",
+        "text": "雪斗笠們瞬間全都攀上了斯奧萊爾的腿。<br>...斯奧萊爾被雪斗笠們撲倒在地，動彈不得。",
         "sound": "sound\\wishstone_Falldown.wav"
       },
       "40": {
         "name": "席德",
-        "text": "어... 괜찮아, 시오넬 왕자?",
+        "text": "呃... 沒事吧，斯奧萊爾王子？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_embarrassed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6209,7 +6209,7 @@
       },
       "42": {
         "name": "席德",
-        "text": "...푸훗. 미안. 내가 사진기를 들이밀어서,<br>눈도리들이 시오넬 왕자와 사진을 찍고 싶었나 봐.",
+        "text": "...噗。抱歉喔。可能是把鏡頭對著你了，<br>雪斗笠們也想跟斯奧萊爾王子拍照吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6219,7 +6219,7 @@
       },
       "43": {
         "name": "斯奧萊爾",
-        "text": "..............가뜩이나 추워 죽겠는데,<br>덕분에 더 눈에 뒤덮이고 말았군.",
+        "text": "...............原來就已經夠冷的了，<br>多虧你，現在還要被很多雪蓋住。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6229,7 +6229,7 @@
       },
       "44": {
         "name": "席德",
-        "text": "하하! 미안하다니까~<br>일으켜줄까?",
+        "text": "哈哈！已經說了抱歉嘛～<br>要扶你嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6239,7 +6239,7 @@
       },
       "45": {
         "name": "斯奧萊爾",
-        "text": "...됐어. 혼자 일어설 수 있으니.<br>이봐, 눈 괴물. 넌 또 왜 달라붙지?",
+        "text": "...不用。我自己能站。<br>喂，雪怪。為甚麼又黏上來了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6249,7 +6249,7 @@
       },
       "46": {
         "name": "雪斗笠",
-        "text": "도리........",
+        "text": "斗笠.........",
         "sound": "sound\\wishstone_seal.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"snowdori", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6260,11 +6260,11 @@
       },
       "47": {
         "name": "雪斗笠",
-        "text": "...킁킁. 킁킁. 킁킁킁..."
+        "text": "...嗅嗅。嗅嗅。嗅嗅嗅..."
       },
       "48": {
         "name": "斯奧萊爾",
-        "text": "....읏! 어이.<br>그렇게 남의 손에 코를 박고 있으면 기분이 좋지 않은데.",
+        "text": "....呃！喂。<br>把鼻子埋進別人的手裡感覺真壞。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"snowdori_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_embarrassed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6274,10 +6274,10 @@
       },
       "49": {
         "name": "斯奧萊爾",
-        "text": "대체 무슨 냄새를...."
+        "text": "到底在聞甚麼..."
       },
       "50": {
-        "text": "(와앙!)",
+        "text": "(哇啊！)",
         "sound": "sound\\wishstone_seal.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"snowdori_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6287,11 +6287,11 @@
         }
       },
       "51": {
-        "text": "눈도리는 시오넬의 손을 야무지게 물어버렸다."
+        "text": "雪斗笠咬住斯奧萊爾的手。"
       },
       "52": {
         "name": "席德",
-        "text": "....푸훗.<br>눈 괴물이라고 불러서 복수하는 거 아닐까?",
+        "text": "...噗。<br>是不是因為你叫牠雪怪，所以在報復呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_embarrassed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6301,7 +6301,7 @@
       },
       "53": {
         "name": "斯奧萊爾",
-        "text": "....하. 설마 네레이드의 냄새를 맡은 건가.<br>꼴에 눈의 정령이라고, 내 파장에 반응해서 꼬인 모양이군.",
+        "text": "...哈。該不會是聞到涅瑞伊得斯的氣息了吧。<br>看來還真不愧是雪之精靈，似乎是察覺到這一點才集過來的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6311,7 +6311,7 @@
       },
       "54": {
         "name": "席德",
-        "text": "오, 그런 원리야? 정령들에게 인기가 많네, 시오넬 왕자.",
+        "text": "喔，這樣嗎？真受精靈呢，斯奧萊爾王子。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6321,7 +6321,7 @@
       },
       "55": {
         "name": "斯奧萊爾",
-        "text": "사양하고 싶은 인기로군.",
+        "text": "那可不用算上我。",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6332,11 +6332,11 @@
       },
       "56": {
         "name": "斯奧萊爾",
-        "text": ".....인간들에겐 성질이 더럽다고 기피당하는 판에.<br>눈 괴물들에게 환대 받는 꼴이라니."
+        "text": "......明明是個人人疏遠的脾氣差的暴君。<br>沒想到現在卻被雪怪們熱情款待。"
       },
       "57": {
         "name": "席德",
-        "text": "...본인 평판을 너무 정확하게 알고 있어서<br>차마 반박을 못 하겠네. 하하!",
+        "text": "...你還挺有自知之明的，<br>完全找不到吐槽點呢。哈哈！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4_sweat", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6345,7 +6345,7 @@
         }
       },
       "58": {
-        "text": "잠시 후",
+        "text": "不久之後",
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png",
         "bgm": "off",
         "ImgList":{
@@ -6357,7 +6357,7 @@
       },
       "59": {
         "name": "斯奧萊爾",
-        "text": "(..........추워, 젠장....<br>눈도리인지 뭔지에게 물려서 손까지 시려워 죽겠군.)",
+        "text": "(.........好冷，該死...<br>被雪怪甚麼的咬了，手都快要冷死。)",
         "background": "gui3/2026_PreWinter/StoryContents/bg026.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6368,7 +6368,7 @@
       },
       "60": {
         "name": "斯奧萊爾",
-        "text": "(그나저나, 시그문드는 어디로 간 거지.<br>광장으로 가려면 기념품 거리를 지나야 하는데...)",
+        "text": "(話說回來，席格蒙德跑哪去了。<br>要去中央廣場的話，要經過紀念品街才對...)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6378,7 +6378,7 @@
       },
       "61": {
         "name": "席德",
-        "text": "아. 기다렸어?<br>저쪽 상점 물건들이 꽤 괜찮아 보이길래<br>샘플 좀 쓸어 담느라.",
+        "text": "啊。等了很久嗎？<br>那邊店裡的商品看起來挺不錯的，<br>我順手買了些樣品。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6388,7 +6388,7 @@
       },
       "62": {
         "name": "斯奧萊爾",
-        "text": ".............? 너...",
+        "text": "............？你...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6398,7 +6398,7 @@
       },
       "63": {
         "name": "席德",
-        "text": "꽤 따뜻해 보이지 않아? 서리꽃 패딩이래.<br>이것도 인기 관광 상품이라고 하던데.",
+        "text": "看起來很暖吧？這是霜花羽絨外套。<br>聽說也是很受歡迎的觀光商品呢。",
         "bgm": "sound\\bgm\\wishstone_smilingbabyALT1.ogg",
         "sound": "sound\\wishstone_effect2.wav",
         "ImgList":{
@@ -6410,7 +6410,7 @@
       },
       "64": {
         "name": "席德",
-        "text": "실은, 나도 너무 추워서 말이야.<br>이거 입으니까 따뜻해서 좋네. 하하.",
+        "text": "其實，我也快冷得受不了了。<br>穿上之後暖多了，很舒服呢。哈哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6420,7 +6420,7 @@
       },
       "65": {
         "name": "斯奧萊爾",
-        "text": "이젠 아주 제대로 쇼핑을 하는군.",
+        "text": "現在倒是徹底開始逛街了啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6430,7 +6430,7 @@
       },
       "66": {
         "name": "席德",
-        "text": "에이. 그러지 말고. 자, 여기.",
+        "text": "欸。別這樣嘛。來，給你。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6440,7 +6440,7 @@
       },
       "67": {
         "name": "斯奧萊爾",
-        "text": ".....?",
+        "text": "......？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6449,7 +6449,7 @@
         }
       },
       "68": {
-        "text": "시드는 시오넬에게 쇼핑백 하나를 건넸다.",
+        "text": "席德把一個購物袋遞給斯奧萊爾。",
         "sound": "sound\\wishstone_clothes.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6460,7 +6460,7 @@
       },
       "69": {
         "name": "席德",
-        "text": "받아. 서리꽃 패딩.<br>대충 큰 사이즈로 샀는데... 맞을지 모르겠네.",
+        "text": "拿著吧。霜花羽絨外套。<br>我隨便選了大一碼的... 不知道合不合身就是了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6470,7 +6470,7 @@
       },
       "70": {
         "name": "斯奧萊爾",
-        "text": "...왜 주는 거지? 이런 건 됐다.",
+        "text": "...為甚麼給我？我不需要。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling4_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6480,7 +6480,7 @@
       },
       "71": {
         "name": "席德",
-        "text": "이건... 사과의 의미. 그러니 대가는 됐어.",
+        "text": "이건... 當作是賠罪吧。所以不用付我錢喔。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6490,7 +6490,7 @@
       },
       "72": {
         "name": "席德",
-        "text": "내가 아까 사진기를 들이대는 바람에, 눈도리들이 달려든 거잖아.",
+        "text": "畢竟剛才是因為我把鏡頭對著你，雪斗笠們才會蜂擁而至嘛。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6500,7 +6500,7 @@
       },
       "73": {
         "name": "斯奧萊爾",
-        "text": "......하아. 다음부턴 자중해줬으면 한다, 시그문드.",
+        "text": "......哈啊。那希望你下次能更謹慎，席格蒙德。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6510,7 +6510,7 @@
       },
       "74": {
         "name": "席德",
-        "text": "하하, 내 불찰이라니까.<br>그러니까.. 사양 말고 받아. 나 손 시려.",
+        "text": "哈哈，都說是我的錯嘛。<br>所以... 別客氣，收下吧。手都凍僵了呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6520,7 +6520,7 @@
       },
       "75": {
         "name": "斯奧萊爾",
-        "text": "........흥.",
+        "text": ".........哼。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6530,11 +6530,11 @@
       },
       "76": {
         "name": "斯奧萊爾",
-        "text": "...지나친 거절도 무례니, 받도록 하겠다."
+        "text": "...再拒絕的話也不太禮貌，那我就收下了。"
       },
       "77": {
         "name": "斯奧萊爾",
-        "text": "(..............생각보다 나쁘지 않군.<br>둔해 빠져서 전투용으론 글렀지만.)",
+        "text": "(...............比想像中還不錯。<br>雖然太臃腫，不適合戰鬥就是了。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_winter_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6544,7 +6544,7 @@
       },
       "78": {
         "name": "席德",
-        "text": "음, 딱 맞네. 이거 입고 다니면 훨씬 덜 춥겠어.",
+        "text": "嗯，尺寸剛剛好。這樣應該就不會那麼冷了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6554,7 +6554,7 @@
       },
       "79": {
         "name": "斯奧萊爾",
-        "text": "...몸 녹을 때까지만 걸치겠다.<br>둔한 옷을 입고 작전을 뛸 순 없으니.",
+        "text": "...在身體暖起來之前暫時穿著而已。<br>畢竟進行調查可不能穿得那麼臃腫。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_crying", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6564,7 +6564,7 @@
       },
       "80": {
         "name": "席德",
-        "text": "그래. 나도 둔한 건 싫으니까.<br>어서 가보자고.",
+        "text": "也是呢。我也不喜歡臃腫的衣服。<br>我們快走吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6574,7 +6574,7 @@
       },
       "81": {
         "name": "斯奧萊爾",
-        "text": ".....................시그문드 오시아스.",
+        "text": ".....................席格蒙德．奧西亞斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_crying", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6584,7 +6584,7 @@
       },
       "82": {
         "name": "席德",
-        "text": "응? 왜?",
+        "text": "嗯？怎麼了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6594,7 +6594,7 @@
       },
       "83": {
         "name": "斯奧萊爾",
-        "text": "조사 그룹을 나눌 때. 나와 동행하겠다고 한 이유가 뭐지?<br>엘림스에게 주의까지 들어가면서.",
+        "text": "分配調查小組的時候。為甚麼要堅持跟我同行？<br>還要特地接受伊林斯的委託。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6604,7 +6604,7 @@
       },
       "84": {
         "name": "席德",
-        "text": "...아? 음. 별 걸 다 궁금해하네.",
+        "text": "...啊？嗯。這種小事也想知道啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6614,7 +6614,7 @@
       },
       "85": {
         "name": "席德",
-        "text": "그야. 나는 시오넬 왕자랑 이야기해 보고 싶었는걸?",
+        "text": "那是。因為想和斯奧萊爾王子聊天喔？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6624,7 +6624,7 @@
       },
       "86": {
         "name": "席德",
-        "text": "우리, 꽤 닮은 점이 많잖아?<br>같은 왕자 출신에. 왕위 계승자. 사랑하는 여동생이 있고,<br>자유를 동경하며.... 왕이 되고 싶지 않은 점까지.",
+        "text": "畢竟，我們有很多相似之處嘛？<br>一樣是王族。一樣是王位繼承人。一樣有著可愛的妹妹，<br>一樣渴望著自由... 連不想成為國王這點也一樣呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6634,7 +6634,7 @@
       },
       "87": {
         "name": "席德",
-        "text": "...여태 시오넬 왕자가~ 까칠해서 말 붙이기 힘들었지만 말이야.",
+        "text": "...雖然到現在斯奧萊爾王子都很～難親近，不太好搭話就是了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6644,7 +6644,7 @@
       },
       "88": {
         "name": "斯奧萊爾",
-        "text": "..........................닮았다고?",
+        "text": "...........................相似？",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6655,7 +6655,7 @@
       },
       "89": {
         "name": "斯奧萊爾",
-        "text": "사막의 궁전에서 평화롭게 왕위를 양보한 네놈과...<br>나의 무엇이 닮았단 말이지.",
+        "text": "在沙漠的王宮裡和平地讓出王位的你...<br>到底跟我哪裡相似了。",
         "bgm": "sound\\bgm\\wishstone_Chill.ogg"
       },
       "90": {
@@ -6670,7 +6670,7 @@
       },
       "91": {
         "name": "斯奧萊爾",
-        "text": "네게 자유는 즐거운 유람이겠지만,<br>내겐.... 숨통을 죄는 궁으로부터 도피한 생존이다.",
+        "text": "對你來說，自由可能是愉快的出遊，<br>而我... 卻是從令人窒息的王宮中逃出來。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_winter_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6680,7 +6680,7 @@
       },
       "92": {
         "name": "斯奧萊爾",
-        "text": "....하물며 여동생 이야기까지 꺼내며 동질감을 찾는 건...",
+        "text": "...還提到妹妹來尋找同溫層...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_winter_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6690,7 +6690,7 @@
       },
       "93": {
         "name": "斯奧萊爾",
-        "text": "내 입장에선, 썩 유쾌하지 않은데.",
+        "text": "在我的角度來看，一點也不好笑。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_winter_provoke", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6700,7 +6700,7 @@
       },
       "94": {
         "name": "席德",
-        "text": "....아. 이런...<br>내가 괜한 말을 한 걸까?",
+        "text": "...啊。糟糕...<br>我說了不該說的話嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6710,11 +6710,11 @@
       },
       "95": {
         "name": "席德",
-        "text": "........그래. 내가 너무 쉽게 말했네. 미안해.<br>왕자의 기분을 상하게 하려던 건 아냐."
+        "text": ".........那個。是我說得太輕浮了。對不起。<br>我不是想讓王子不高興的。"
       },
       "96": {
         "name": "席德",
-        "text": "시오넬 왕자와 친해지고 싶었다는 말은 진심이거든.",
+        "text": "但我想跟斯奧萊爾王子交好這句，可是真心的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6724,7 +6724,7 @@
       },
       "97": {
         "name": "斯奧萊爾",
-        "text": "....글쎄. 난 너처럼 계산기를 먼저 두드리는 타입은... 이해가 안 가서.",
+        "text": "...是嗎。像你這種凡事都要先精心算計過的人... 我也不太理解。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6734,7 +6734,7 @@
       },
       "98": {
         "name": "席德",
-        "text": "응? 설마....<br>처음 찾아왔을 때, 배 안 빌려준 거. 아직 담아두고 있는 거야?",
+        "text": "嗯？難道...<br>第一次來找我的時候，沒把船借給你的事。還在懷恨在心嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6744,7 +6744,7 @@
       },
       "99": {
         "name": "斯奧萊爾",
-        "text": "....아니. 그날 내가 다짜고짜 무례를 범한 건 인정한다.<br>동맹국도 아닌데, 거절하는 게 당연하겠지.",
+        "text": "...不。我承認那天確實是我慌張地做出了無禮之舉。<br>畢竟也不是邦交國，拒絕當然的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_crying", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6754,11 +6754,11 @@
       },
       "100": {
         "name": "斯奧萊爾",
-        "text": "내가 말한 건 그다음이다."
+        "text": "說的是在那之後的。"
       },
       "101": {
         "name": "斯奧萊爾",
-        "text": "친해지고 싶다는 상대의 계약서에 슬쩍 독점권과 무관세 조항을 끼워 넣던, 그 뻔뻔함 말이지.<br>하마터면 오시아스만 배불릴 뻔했지 않나.",
+        "text": "偷偷地在想跟你交好的對象的合約裡加入壟斷權和免關稅條款，<br>我說的是這種厚顏無恥的行為。<br>差點就讓奧西亞斯佔盡便宜了吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6778,7 +6778,7 @@
       },
       "103": {
         "name": "斯奧萊爾",
-        "text": "네 우정은 단가가 꽤 높군, 시그문드 오시아스.",
+        "text": "友情的代價還真沉重呢，席格蒙德．奧西亞斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_crying2_sweat_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_provoke", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6788,7 +6788,7 @@
       },
       "104": {
         "name": "席德",
-        "text": "....................하핫. 하하하하하!",
+        "text": ".....................哈哈。哈哈哈哈哈！",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6799,7 +6799,7 @@
       },
       "105": {
         "name": "席德",
-        "text": "왕자~ 그 얘길 다시 꺼내는 건 반칙이잖아. 응?<br>바로 칼같이 찾아내서 지워버렸으면서.",
+        "text": "王子～又把那件事拿出來說，太不公平了吧。嗯？<br>你很快就找出來然後刪掉了吧。",
         "bgm": "sound\\bgm\\wishstone_Happy.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6810,7 +6810,7 @@
       },
       "106": {
         "name": "斯奧萊爾",
-        "text": "....날 호구로 보는 놈들의 서류는 원래 두 번씩 읽어 보는 편이라.",
+        "text": "...對那些把我當冤大頭的傢伙的文件，我通常都會仔細看兩次。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling4_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6820,7 +6820,7 @@
       },
       "107": {
         "name": "席德",
-        "text": "하하, 역시 만만치 않아.<br>그런 자세. 마음에 드네.",
+        "text": "哈哈，真是不好對付。<br>這種態度。我很欣賞呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6830,7 +6830,7 @@
       },
       "108": {
         "name": "席德",
-        "text": "자, 이것도 받아.",
+        "text": "來，這個也拿著。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6840,7 +6840,7 @@
       },
       "109": {
         "name": "斯奧萊爾",
-        "text": "....이번엔 또 뭐지.",
+        "text": "...這次又是甚麼。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_winter_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_winter_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6850,7 +6850,7 @@
       },
       "110": {
         "name": "席德",
-        "text": "눈도리 빵이래. 따뜻해 보여서 샀어.<br>특산품 조사 중이니까~ 시식 평도 들려주고.",
+        "text": "是雪斗笠麵包。看起來熱呼呼的所以就買了。<br>畢竟在調查特產嘛～也順便告訴我試吃心得吧。",
         "background": "gui3/2026_PreWinter/StoryContents/bg040.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -6861,55 +6861,55 @@
       },
       "111": {
         "name": "席德",
-        "text": "....우물... 아. 치즈. 잘 늘어나네. 맛있어."
+        "text": "...嗯呣... 啊。起司。拉絲拉得好長。真好吃。"
       },
       "112": {
         "name": "斯奧萊爾",
-        "text": ".........우물..."
+        "text": ".........嗯呣..."
       },
       "113": {
         "name": "斯奧萊爾",
-        "text": "....윽. 내 건 단팥인가. 단 건 질색인데.<br>혀가 절여질 것 같군."
+        "text": "...呃。我的是紅豆餡嗎？我最討厭甜食了。<br>舌頭都快受不了了。"
       },
       "114": {
         "name": "席德",
-        "text": "이런. 내 거랑 바꿔줄까?"
+        "text": "這樣啊。要不要跟我交換呢？"
       },
       "115": {
         "name": "斯奧萊爾",
-        "text": "...입 댄 걸 왜 바꾸지.<br>됐다. 손난로로 삼지."
+        "text": "...交換的是口水吧。<br>算了。當暖手包吧。"
       },
       "116": {
         "name": "斯奧萊爾",
-        "text": "...아까 그 패딩 값과 이 빵값은 나중에 정산서에 청구하도록."
+        "text": "...剛才的羽絨外套和麵包的錢，之後在結算單上申報。"
       },
       "117": {
         "name": "席德",
-        "text": "선물이라니까? 사죄와 친교의 의미를 담은 뇌물... 같은 거랄까."
+        "text": "都說是禮物嘛？算是包含賠罪與交好的賄賂... 之類的吧。"
       },
       "118": {
         "name": "斯奧萊爾",
-        "text": "네 뇌물엔 대가가 따를 것 같아서.<br>영 못 미더워서 말이지."
+        "text": "感覺你的賄賂背後一定有甚麼陰謀。<br>真讓人無法信任。"
       },
       "119": {
         "name": "席德",
-        "text": "하하하!! 들켰네.<br>걱정 마. 빵 한 봉지 값보단 훨씬 크게 돌려받을 생각이니까."
+        "text": "哈哈哈！！被發現了呢。<br>放心吧。我打算拿到的回報可 不 只是麵包的錢呢。"
       },
       "120": {
         "name": "斯奧萊爾",
-        "text": "흥. 멋대로 불릴 생각이군.<br>네 녀석은 역시 경계 1순위야."
+        "text": "哼。果然是打算擅自把人情越欠越多。<br>你這傢伙果然是我第1順位要提防的人。"
       },
       "121": {
         "name": "席德",
-        "text": "하하, 어떻게 해야 경계를 풀어주려나.<br>내가 겪은 외교 중에 제일 까다롭다니까."
+        "text": "哈哈，要怎樣才能讓你放下戒心呢？<br>這可是我交涉生涯中遇過最棘手的對象了呢。"
       },
       "122": {
         "name": "席德",
-        "text": "식기 전에 빵 하나 더 줄까? 이번엔 치즈로.<br>...아. 입이 짧다고 했던가."
+        "text": "趁麵包還沒冷掉，要不要再吃一個？這次是起司口味的喔。<br>...啊。好像說過自己食量很小吧。"
       },
       "123": {
         "name": "斯奧萊爾",
-        "text": "...........이리 내.<br>그것도 손난로로 삼을 테니까."
+        "text": "............拿來吧。<br>那個我也要拿來當暖手包。"
       }
     },
     {
