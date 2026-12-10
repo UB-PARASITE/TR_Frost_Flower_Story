@@ -7779,7 +7779,7 @@
       },
       "99": {
         "name": "微笑伊林斯",
-        "text": "以天才Artifactor的我為首...<br>再加上斯奧萊爾王子敏銳的判斷力與領導能力。席德王子的資金與談判能力。<br>至於納魯西斯嘛... 先不考慮了。",
+        "text": "以天才工藝師的我為首...<br>再加上斯奧萊爾王子敏銳的判斷力與領導能力。席德王子的資金與談判能力。<br>至於納魯西斯嘛... 先不考慮了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"ce_crying2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -7967,7 +7967,7 @@
       },
       "118": {
         "name": "納魯西斯",
-        "text": "OK！！我會在５分鐘內擺出滿意的究極姿勢，再跟你們會合！！！",
+        "text": "OK！！我會在5分鐘內擺出滿意的究極姿勢，再跟你們會合！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
