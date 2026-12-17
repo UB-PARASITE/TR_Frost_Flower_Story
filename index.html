@@ -422,7 +422,7 @@ function buildChapterTabs(){
     n.appendChild(b);
   });
 }
-const EPISODE_OPTIONS=[{number:1,title:'追尋你的明天',available:true},{number:2,title:'那天．我們',available:true},{number:3,title:'沉睡在霜花下的名字',available:true},{number:4,title:'陽光照射不到的地方',available:false},{number:5,title:'微笑的死囚',available:false},{number:6,title:'絕對零度',available:false},{number:7,title:'融冰',available:false},{number:8,title:'永恆的明天',available:false}];
+const EPISODE_OPTIONS=[{number:1,title:'追尋你的明天',available:true},{number:2,title:'那天．我們',available:true},{number:3,title:'沉睡在霜花下的名字',available:true},{number:4,title:'陽光照射不到的地方',available:true},{number:5,title:'微笑的死囚',available:false},{number:6,title:'絕對零度',available:false},{number:7,title:'融冰',available:false},{number:8,title:'永恆的明天',available:false}];
 function buildEpisodeList(){
   const box=$('episodeList');
   box.innerHTML='';
@@ -683,7 +683,7 @@ function buildBranchRoute(choice){
   return [...prefix,...branch,...mainline];
 }
 function getChapterPassword(index){
-  if(selectedEpisode===SPECIAL_OPTION.id&&index>=0&&index<=1)return 'Serapis';
+  if(selectedEpisode===4)return 'FrostFlower4';
   return '';
 }
 function chapterUnlockKey(index){return String(selectedEpisode)+':'+String(index)}
@@ -697,9 +697,7 @@ function loadChapter(i){
   if(isChapterLocked(target)){
     pendingLockedChapter=target;
     $('chapterPasswordTitle').textContent='CHAPTER. '+(target+1)+' · '+(chapterTitles[target]||'');
-    $('chapterPasswordDescription').textContent=selectedEpisode===SPECIAL_OPTION.id
-      ?'此 Special 章節需要輸入密碼才能閱讀。'
-      :'此 Episode 3 章節需要輸入密碼才能閱讀。';
+    $('chapterPasswordDescription').textContent=`此 Episode ${selectedEpisode} 章節需要輸入密碼才能閱讀。`;
     $('chapterPasswordInput').value='';
     $('chapterPasswordError').textContent='';
     openModal('chapterPasswordModal');
