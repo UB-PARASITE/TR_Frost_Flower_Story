@@ -15,7 +15,7 @@
   "script": [
     {
       "1": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아~ 정말. 이 거리는 사람이 왜 이렇게 많은 거야?<br>사람에 치여 다니는 것 같네.",
         "background": "gui3/2026_PreWinter/StoryContents/bg027.png",
         "bgm": "sound\\bgm\\park\\bgm-park_winter.ogg",
@@ -27,7 +27,7 @@
         }
       },
       "2": {
-        "name": "시드",
+        "name": "席德",
         "text": "성탄절 축제라 이쪽으로 인파가 다 모였나 봐.<br>빙도의 크리스마스라니. 로맨틱하네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -37,7 +37,7 @@
         }
       },
       "3": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "나도 소란스러운 건 질색이지만, 어쩔 수 없지 않나.<br>마을 외곽 쪽으론 경비가 깔렸어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -47,7 +47,7 @@
         }
       },
       "4": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "이럴 땐 차라리 인파에 섞여 지나가는 편이 안전하다.<br>...눈에 띄는 행동을 하거나 소란만 피우지 않는다면.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -57,7 +57,7 @@
         }
       },
       "5": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우, 시오넬 왕자? 왜 날 쳐다보고 있어?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -67,7 +67,7 @@
         }
       },
       "6": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "내 매력에 빠지기라도 한 건가? 하하하하!!",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
@@ -78,7 +78,7 @@
         }
       },
       "7": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "................",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -89,7 +89,7 @@
         }
       },
       "8": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "등잔 밑이 어두운 걸 이용하는 건 나쁘지 않군요.<br>다만....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -99,7 +99,7 @@
         }
       },
       "9": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...여기로 가면 되는 게 확실한 건가, 나르시스?<br>이쪽에 숲이 있다며.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -109,7 +109,7 @@
         }
       },
       "10": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "이 나르시스만 믿으라고~!<br>2.0 시력으로 똑똑히 봤으니까!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_wink_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -119,7 +119,7 @@
         }
       },
       "11": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "나르 좀 믿어 줘. 왜 그렇게 의심이 많아?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_wink_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -129,7 +129,7 @@
         }
       },
       "12": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "셀리아!!!!!!!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -140,7 +140,7 @@
         }
       },
       "13": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...소란은 금지라고 했을 텐데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -160,7 +160,7 @@
         }
       },
       "15": {
-        "name": "시드",
+        "name": "席德",
         "text": "음, 역시 관광도시라 그런가....<br>물품을 운송하는 마차가 많이 지나가네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -170,7 +170,7 @@
         }
       },
       "16": {
-        "name": "시드",
+        "name": "席德",
         "text": ".........?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -180,7 +180,7 @@
         }
       },
       "17": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "왜 그러지, 시그문드.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -190,7 +190,7 @@
         }
       },
       "18": {
-        "name": "시드",
+        "name": "席德",
         "text": "아니, 방금 지나간 마차 말이야.<br>보통 운송 마차는 상가나 선착장으로 가야 하는데...",
         "sound": "sound\\off",
         "ImgList":{
@@ -201,7 +201,7 @@
         }
       },
       "19": {
-        "name": "시드",
+        "name": "席德",
         "text": "그쪽이랑은 전혀 반대 방향인 것 같아서.",
         "bgm": "off",
         "sound": "sound\\wishstone_unrest.wav",
@@ -213,7 +213,7 @@
         }
       },
       "20": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...................반대 방향?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -223,7 +223,7 @@
         }
       },
       "21": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "관광도시는 마을 전체가 상업 지구이기도 하니까요.<br>워낙 지나다니는 마차가 많기도 하고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -233,7 +233,7 @@
         }
       },
       "22": {
-        "name": "시드",
+        "name": "席德",
         "text": "그것도 그러네.<br>뭐, 일단 나르시스가 얘기한 숲으로 가보자.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -254,7 +254,7 @@
         }
       },
       "24": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그러니까... 숲에 도착하긴 했는데....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -264,7 +264,7 @@
         }
       },
       "25": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "이상하네, 나르. 위에선 이 숲 너머로 탑이 보였다고 했지?<br>여기선 안개조차 안 보이는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -274,7 +274,7 @@
         }
       },
       "26": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "대체 어디로 간 거지?!<br>탑 자식...! 이 나르시스를 마주하기가 쑥스러워서 숨어버린 거냐?!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -285,7 +285,7 @@
         }
       },
       "27": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "...그건 아닌 것 같은데~",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -296,7 +296,7 @@
         }
       },
       "28": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...나르시스는 제대로 안내했다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -306,7 +306,7 @@
         }
       },
       "29": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "안개와 탑이 보이지 않는 건...<br>술식으로 가려져 있기 때문이겠지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -316,7 +316,7 @@
         }
       },
       "30": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "흐음~ 그러고 보니 겉보기엔 멀쩡한데....<br>이거, 이거. 마력 냄새가 진동을 하는군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -326,7 +326,7 @@
         }
       },
       "31": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "그럼 이 나르시스가 먼저 숲에 들어가서 살펴보고 올까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -336,7 +336,7 @@
         }
       },
       "32": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "아아~ 그래. 대신 희생해 주라.<br>여기 길 잃기 딱 좋아 보여서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -346,7 +346,7 @@
         }
       },
       "33": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오케이!!! 모두를 위해 한 몸 바쳐.....",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -357,7 +357,7 @@
         }
       },
       "34": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "나르시스? 그럴 땐 그냥 한 대 때려도 돼.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -367,7 +367,7 @@
         }
       },
       "35": {
-        "name": "시드",
+        "name": "席德",
         "text": "그럼 숲에 동전을 한 닢씩 떨어뜨리면서 가는 건 어때?<br>헨젤과 그레텔처럼.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -377,7 +377,7 @@
         }
       },
       "36": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크크, 되돌아올 길은 만들 수 있겠군요.<br>새가 동전을 쪼아 먹진 않을 테니.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -387,7 +387,7 @@
         }
       },
       "37": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그렇지만...."
       },
       "38": {
@@ -400,7 +400,7 @@
         }
       },
       "39": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "어느 쪽으로 가면서 동전을 떨어뜨려야 할까요?<br>크크크크크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -410,7 +410,7 @@
         }
       },
       "40": {
-        "name": "시드",
+        "name": "席德",
         "text": "아~ 이런. 그럼 됐어.<br>소득 없는 투자는 안 하거든.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -420,7 +420,7 @@
         }
       },
       "41": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그래서, 시오넬 왕자님? 이 술식에 대해 아는 거 없습니까?<br>아까부터 거기 쭈구려 앉아서 뭐해요?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -430,7 +430,7 @@
         }
       },
       "42": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...찾았군.",
         "bgm": "off",
         "sound": "sound\\wishstone_unrest.wav",
@@ -442,7 +442,7 @@
         }
       },
       "43": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".....예?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -452,7 +452,7 @@
         }
       },
       "44": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...우리가 찾아야 할 건 탑이 아니다.<br>사람을 들이는 길이지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -471,7 +471,7 @@
         }
       },
       "46": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "시그문드. 아까 네가 본 마차.<br>어디로 갔었지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -481,7 +481,7 @@
         }
       },
       "47": {
-        "name": "시드",
+        "name": "席德",
         "text": "...상가도 선착장도 아닌 쪽.<br>아. 이쪽이었구나.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -491,7 +491,7 @@
         }
       },
       "48": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그럼 그 마차가 감옥으로 들어갔다는 거야?<br>뒤에 죄수를 싣고?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -511,7 +511,7 @@
         }
       },
       "50": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....그건, 지금 확인하겠다.<br>다들 숨어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -542,7 +542,7 @@
         "sound": "sound\\off"
       },
       "55": {
-        "name": "남자",
+        "name": "男子",
         "text": "다 왔다. 내릴 준비들 해."
       },
       "56": {
@@ -556,7 +556,7 @@
         "text": "쥐고 있던 마법석에서 마력이 공명했다.<br>그러자 멀쩡하던 숲의 풍경이 일렁이며 그 너머로 좁은 길이 드러나기 시작했다."
       },
       "59": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(....정말로, 아직 죄수를 받고 있었군.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -566,7 +566,7 @@
         }
       },
       "60": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...호오.. 술식이 풀리는 건가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -576,7 +576,7 @@
         }
       },
       "61": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "잠깐. 지금도 사람을 받고 있으면...<br>시오넬 왕자가 직접 접견을 요청할 순 없어?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -586,7 +586,7 @@
         }
       },
       "62": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "이미 동화나라에서부터 서신은 보냈다.<br>그러나 돌아오는 소식은 없었어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -596,7 +596,7 @@
         }
       },
       "63": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "....정상적인 경로로 만나는 건 아예 불가능한 거구나.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -606,7 +606,7 @@
         }
       },
       "64": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "이젠 다른 선택지가 없다.<br>직접 확인하는 수밖에.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -616,7 +616,7 @@
         }
       },
       "65": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...그 확인, 서두르는 게 좋겠는데요.<br>벌써 길이 닫히고 있습니다만?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -626,7 +626,7 @@
         }
       },
       "66": {
-        "name": "시드",
+        "name": "席德",
         "text": "그럼 우리도 어서 들어가자.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -652,7 +652,7 @@
         "sound": "sound\\wishstone_chariot.wav"
       },
       "69": {
-        "name": "시드",
+        "name": "席德",
         "text": "어떻게든 무사히 술식은 통과한 것 같은데...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -662,7 +662,7 @@
         }
       },
       "70": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....길을 찾는 건 여기까지다.<br>이제 감옥 안으로 들어갈 차례군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -672,7 +672,7 @@
         }
       },
       "71": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "무슨 방법이라도 있어?",
         "sound": "sound\\off",
         "ImgList":{
@@ -683,7 +683,7 @@
         }
       },
       "72": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..............탈취하겠다.",
         "bgm": "sound\\bgm\\rumble_bownavi_park.ogg",
         "ImgList":{
@@ -694,7 +694,7 @@
         }
       },
       "73": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": ".....응?! 마차 말이야?!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -705,7 +705,7 @@
         }
       },
       "74": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...으흐음...?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -715,7 +715,7 @@
         }
       },
       "75": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크하하하핫!!! 마침 다리도 아팠는데. 잘 됐군요.",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -726,7 +726,7 @@
         }
       },
       "76": {
-        "name": "시드",
+        "name": "席德",
         "text": "당장 뾰족한 방법이라도 있는 거야, 시오넬 왕자?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -736,7 +736,7 @@
         }
       },
       "77": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "다행히 길이 험준해서, 마차가 천천히 이동하는군.<br>충분히 가능해. 일단 뒤를 쫓는다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -755,7 +755,7 @@
         }
       },
       "79": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....작전 지시 전 브리핑이다. 머리에 새겨.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -765,7 +765,7 @@
         }
       },
       "80": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "마차 파손은 금지다.<br>우리가 타고 갈 거니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -775,11 +775,11 @@
         }
       },
       "81": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "지시사항은 상황을 보며 전달하겠다.<br>지시 후 10초 내에 토 달지 말고 수행한다."
       },
       "82": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....시작은... 나르시스.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -789,7 +789,7 @@
         }
       },
       "83": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "!!!!!!!!!! 날 부른 거야, 절친?!?",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -800,7 +800,7 @@
         }
       },
       "84": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "헛소리 금지. 네놈은 네가 제일 잘 하는 걸 해줘야겠군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -810,7 +810,7 @@
         }
       },
       "85": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "마차의 시선을 끌어라. 위험한 일이지만 날 믿어라.<br>만일의 상황이 생겨도, 저긴 내 총의 사거리 안이다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -820,7 +820,7 @@
         }
       },
       "86": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "시선을 끄는 건 이 나르시스의 특기지!!!!<br>지금 당장 할까?!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -830,7 +830,7 @@
         }
       },
       "87": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...그래. 지금.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -840,7 +840,7 @@
         }
       },
       "88": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오케이!!!!!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_angry2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -872,7 +872,7 @@
         }
       },
       "91": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "아이!!! 엠!!!! 나르시스!!!!!!!!!"
       },
       "92": {
@@ -885,11 +885,11 @@
         }
       },
       "93": {
-        "name": "마부 A",
+        "name": "馬車夫 A",
         "text": "우와아앗!! 너, 넌 누구야!!!!!"
       },
       "94": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우.. 익스큐즈미? 난 길 잃은 관광객, 나르시스.",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
@@ -900,11 +900,11 @@
         }
       },
       "95": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "대체 포토존은 어디에 있는 걸까...?<br>아아... 아름다운 나를 카메라에 담아야 하는데....!!!"
       },
       "96": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "......천성이군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -914,7 +914,7 @@
         }
       },
       "97": {
-        "name": "시드",
+        "name": "席德",
         "text": "시키는 대로 정말 잘 하네...",
         "bgm": "off",
         "ImgList":{
@@ -925,7 +925,7 @@
         }
       },
       "98": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..좋아. 시선은 충분히 끌었군.<br>시그문드. 아까 말한 동전. 갖고 있나?",
         "bgm": "sound\\bgm\\wishstone_MysteryCat.ogg",
         "ImgList":{
@@ -936,7 +936,7 @@
         }
       },
       "99": {
-        "name": "시드",
+        "name": "席德",
         "text": "금화야 차고 넘치지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -946,7 +946,7 @@
         }
       },
       "100": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "셀리아. 호신술은 가능하겠지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -956,7 +956,7 @@
         }
       },
       "101": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "당연하지. 나 교관이거든?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -966,7 +966,7 @@
         }
       },
       "102": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그럼 엘림스 스마일. 그거. 갖고 있나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -976,7 +976,7 @@
         }
       },
       "103": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그거 뭐요?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -986,7 +986,7 @@
         }
       },
       "104": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....내가 진료 거부할 때 네놈이 쓰던 거.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -996,7 +996,7 @@
         }
       },
       "105": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....푸핫!!! 푸흡.. 크크.... 그럼요.<br>그거 제가 참 잘~ 쓰거든요.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1006,7 +1006,7 @@
         }
       },
       "106": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그거면 됐어. 시그문드.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1016,7 +1016,7 @@
         }
       },
       "107": {
-        "name": "시드",
+        "name": "席德",
         "text": "....후후, 오케이. 이해했어.<br>총보다는 조용하게. 하지만... 확실하게.",
         "bgm": "off",
         "ImgList":{
@@ -1027,7 +1027,7 @@
         }
       },
       "108": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "아아... 마부 씨... 내게 정말 알려주지 않는 걸까나?<br>이곳의 베스트 포토존...",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
@@ -1038,7 +1038,7 @@
         }
       },
       "109": {
-        "name": "마부 A",
+        "name": "馬車夫 A",
         "text": "비, 비켜!!! 여긴 관광구역이 아니라고 했잖아!!!<br>이... 이런 젠장...!!!!! 빨리 상부에 연락해!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -1049,14 +1049,14 @@
         }
       },
       "110": {
-        "name": "마부 B",
+        "name": "馬車夫 B",
         "text": "아, 알았다고...!!"
       },
       "111": {
         "text": "마부는 당황하며 품에서 긴급 통신기기를 꺼냈다."
       },
       "112": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "지금.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1066,7 +1066,7 @@
         }
       },
       "113": {
-        "name": "시드",
+        "name": "席德",
         "text": "맡겨줘.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1076,7 +1076,7 @@
         }
       },
       "114": {
-        "name": "시드",
+        "name": "席德",
         "text": "하앗!!!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -1101,14 +1101,14 @@
         "text": "마부는 들고 있던 통신기기를 떨어뜨렸다."
       },
       "117": {
-        "name": "마부 B",
+        "name": "馬車夫 B",
         "text": "으악!! 뭐, 뭐야!! 웬 동전이...."
       },
       "118": {
         "text": "마부가 당황한 사이, 재빨리 다가간 시오넬과 셀리아는...."
       },
       "119": {
-        "name": "시오넬&셀리아",
+        "name": "斯奧萊爾&셀리아",
         "text": "....................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1118,7 +1118,7 @@
         }
       },
       "120": {
-        "name": "마부 A",
+        "name": "馬車夫 A",
         "text": "응? 누구?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1128,7 +1128,7 @@
         }
       },
       "121": {
-        "name": "마부 B",
+        "name": "馬車夫 B",
         "text": "아니, 어느 틈에 다가온 거.... 크헉?!"
       },
       "122": {
@@ -1139,7 +1139,7 @@
         "text": "두 마부는 나란히 기절하고 말았다."
       },
       "124": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아~ 이거 호신술 아닌 것 같은데...",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -1150,7 +1150,7 @@
         }
       },
       "125": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "큭큭. 최고의 호신은 선제공격이다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_sweat_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1170,7 +1170,7 @@
         }
       },
       "127": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "음~ 가엾은 자들이여. 안녕하신가?<br>여기 서프라이즈~ 게스트가 왔는데 말이지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1180,7 +1180,7 @@
         }
       },
       "128": {
-        "name": "죄수 A",
+        "name": "囚犯 A",
         "text": "뭐야!! 넌 누구야!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -1191,11 +1191,11 @@
         }
       },
       "129": {
-        "name": "죄수 B",
+        "name": "囚犯 B",
         "text": "마차도 갑자기 멈추더니... 이게 무슨 일이지?!<br>뭘 하려는 거야!!!"
       },
       "130": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크크크크. 그건 알 거 없고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1205,7 +1205,7 @@
         }
       },
       "131": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "자아~ 따끔.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1225,18 +1225,18 @@
         }
       },
       "133": {
-        "name": "죄수 C",
+        "name": "囚犯 C",
         "text": "으, 으악!! 뭘 주사한 거야!!!!"
       },
       "134": {
-        "name": "죄수 A",
+        "name": "囚犯 A",
         "text": "...으음... 갑자기 졸음이......"
       },
       "135": {
         "text": "죄수들은 일제히 잠에 빠져들어 정신을 잃어버렸다."
       },
       "136": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크, 크하하핫!!! 몸에 나쁜 건 아니니, 안심하라고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1256,7 +1256,7 @@
         }
       },
       "138": {
-        "name": "시드",
+        "name": "席德",
         "text": "와. 마차를 뺏자고 할 땐 깜짝 놀랐는데.<br>이걸 성공시켰네, 시오넬 왕자.",
         "background": "gui3/2026_PreWinter/StoryContents/bg050.png",
         "bgm": "sound\\bgm\\wishstone_happy.ogg",
@@ -1268,7 +1268,7 @@
         }
       },
       "139": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...운도 함께 따랐다. 그리고 각자 역할도 제대로 해주었고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1278,7 +1278,7 @@
         }
       },
       "140": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "........................시오네에엘...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1288,7 +1288,7 @@
         }
       },
       "141": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............잘.... 했다. 일단은.",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -1299,7 +1299,7 @@
         }
       },
       "142": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "인정받았다!!!!!!!! 야후!!!!!!!!!!",
         "sound": "sound\\wishstone_tada1.wav",
         "ImgList":{
@@ -1310,7 +1310,7 @@
         }
       },
       "143": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "이번 일은 뭐랄까....<br>마차를 터는 도적 떼와 두목 같았지만요? 크크크크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1320,7 +1320,7 @@
         }
       },
       "144": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "도적이라. 그거 나쁘지 않군. 네 입도 털어줄까, 엘림스.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1330,7 +1330,7 @@
         }
       },
       "145": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "오우, 이런. 전 입 빼면 시체라서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1340,7 +1340,7 @@
         }
       },
       "146": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그럼~ 우리 전리품을 다 같이 살펴볼까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1350,7 +1350,7 @@
         }
       },
       "147": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "일단, 마차에 자고 있는 아저씨들?<br>미안하지만, 전원 내려줘야겠어~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1360,7 +1360,7 @@
         }
       },
       "148": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "죄수들의 옷도 챙겨두도록 하지.<br>엘림스 스마일. 옷 벗긴 죄수들은 저쪽 길목에 옮겨.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1370,7 +1370,7 @@
         }
       },
       "149": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크핫! 입 돌아가는 거 아닙니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1380,7 +1380,7 @@
         }
       },
       "150": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....모포를 덮어 주면 얼어 죽진 않을 거다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1390,7 +1390,7 @@
         }
       },
       "151": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "......매정한 거야, 다정한 거야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1400,7 +1400,7 @@
         }
       },
       "152": {
-        "name": "시드",
+        "name": "席德",
         "text": "음, 마차 상태는 멀쩡하네.<br>우리 다섯 명이 타고 가는덴 문제없겠어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1410,7 +1410,7 @@
         }
       },
       "153": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "안개 술식을 풀었던 마법석... 호송 명부도 있구나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1420,7 +1420,7 @@
         }
       },
       "154": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오옷!! 여기 여분의 간수복도 발견했어!!!<br>마부들의 어나더 코디네이트?! 감옥에 맞는 TPO?!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1430,7 +1430,7 @@
         }
       },
       "155": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...준비물은 충분하군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1440,7 +1440,7 @@
         }
       },
       "156": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하하! 딱 좋은 준비물들이 모두 갖춰져있으니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1450,7 +1450,7 @@
         }
       },
       "157": {
-        "name": "시드",
+        "name": "席德",
         "text": "그럼, 이제 변신해 볼까?",
         "bgm": "off",
         "ImgList":{
@@ -1472,92 +1472,92 @@
         }
       },
       "159": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "하하하, 그러니까~ 다들 이걸 입고 감옥에 잠입하자는 거지?<br>잘 어울리고 좋네.<br>이런 거라면 감옥에 쉽게 접근할 수 있겠어.",
         "bgm": "sound\\bgm\\boss_teamwork_animal_bodyguard_01.ogg"
       },
       "160": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "아아아아... 이 나르시스...<br>이젠 배우계까지 나를 탐낼 줄이야....!!!!"
       },
       "161": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "역시 간수 역할 하면 나네.<br>교관의 엄격함과 잘 어울리지 않겠어?"
       },
       "162": {
-        "name": "시드",
+        "name": "席德",
         "text": "간수들 사정은 내가 알아볼게.<br>말이 통하는 사람이면 좋겠는데 말이지."
       },
       "163": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우~ 죄수 역할로 활약할 생각을 하면<br>벌써 가슴이 두근두근~"
       },
       "164": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..........난 세라피스와 직접 만나야 한다.<br>죄수가 되어 찾아가 주지."
       },
       "165": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....다들 아주 신이 나셨네.<br>그래서. 나는 왜 죄수인지 설명해 줄 사람 있나?"
       },
       "166": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그야~ 추운 감옥에서 왕자님이 쓰러지기라도 하면.<br>누가 책임져줄 수 있는데?"
       },
       "167": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".........아. 뭐. 그렇지. 주치의로 왔으니까."
       },
       "168": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...불만스러운 표정 하지 말지.<br>누군 좋아서 이러고 있는 줄 아나?"
       },
       "169": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "특히 이 옷.",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "170": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "나르시스. 왜 한쪽 소매를 내리고 입어야 하는 건지 설명해 보도록."
       },
       "171": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "동의한다. 내가 왜 이러고 있는지 모르겠군."
       },
       "172": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우... 이 패션을 이해해 주지 못하다니. 이게 바로 나르시스 스타일.<br>힙스터 수감자가 될 수 있는 절호의 찬스!",
         "sound": "sound\\wishstone_kirakira.wav"
       },
       "173": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........바로 입겠다.",
         "sound": "sound\\off"
       },
       "174": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "이런!! 두 사람, 설마...<br>나와의 커플룩이 부끄러운 건가?"
       },
       "175": {
-        "name": "시드",
+        "name": "席德",
         "text": "...시오넬 왕자의 얼굴이 점점 창백해지고 있네."
       },
       "176": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "OH!! MY!!! GOSH!!!!! 잠깐!!!",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "177": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "엘림스, 시오넬!!! 둘 다 얼굴에 흉터가 있잖아?<br>이 나르시스도 당장 흉터 분장을 해야겠어!!!!"
       },
       "178": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".........아. 미래가 걱정되는군."
       },
       "179": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "자, 자. 걱정은 미리 할 필요 없잖아?<br>슬슬 영도의 감옥으로 가볼까?",
         "background": "gui3/2026_PreWinter/StoryContents/bg050.png",
         "ImgList":{
@@ -1568,7 +1568,7 @@
         }
       },
       "180": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "다들 마차에 타! 운전은 내가 할게.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_pri_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1578,7 +1578,7 @@
         }
       },
       "181": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하, 그럼 사양 않고 옆자리에 타야겠네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1588,7 +1588,7 @@
         }
       },
       "182": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..............그렇다는 건.<br>.............................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1598,7 +1598,7 @@
         }
       },
       "183": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".......아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1608,7 +1608,7 @@
         }
       },
       "184": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우!!! 우린 짐칸에 타야 하는 거지?!<br>뭔가 본격 잠입 같아서 두근두근하는걸?!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_pri_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1618,7 +1618,7 @@
         }
       },
       "185": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "어쩔 수 없지. 죄수가 마부석에 앉을 순 없잖아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1628,7 +1628,7 @@
         }
       },
       "186": {
-        "name": "시드",
+        "name": "席德",
         "text": "자~ 시오넬 왕자. 엘림스. 나르시스.<br>여기, 수갑 채워 줄게.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1638,7 +1638,7 @@
         }
       },
       "187": {
-        "name": "엘림스&시오넬",
+        "name": "微笑伊林斯 & 斯奧萊爾",
         "text": ".............................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1648,7 +1648,7 @@
         }
       },
       "188": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우... 역시 액세서리는 패션의 완성!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -1659,7 +1659,7 @@
         }
       },
       "189": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "아이, 엠, 나르시스.",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
@@ -1670,7 +1670,7 @@
         }
       },
       "190": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...비켜. 좁아.",
         "sound": "sound\\off",
         "ImgList":{
@@ -1681,7 +1681,7 @@
         }
       },
       "191": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "네에, 네. 비켜드려야죠.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1691,7 +1691,7 @@
         }
       },
       "192": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그럼~ 다들 꽉 잡아! 짐칸 닫고 출발한다?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1701,7 +1701,7 @@
         }
       },
       "193": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....잠깐. 출발하기 전에.",
         "bgm": "off",
         "sound": "sound\\wishstone_unrest.wav",
@@ -1713,11 +1713,11 @@
         }
       },
       "194": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "한 가지, 너희들이 알아둬야 할 일이 있다."
       },
       "195": {
-        "name": "시드",
+        "name": "席德",
         "text": "응? 갑자기 진지한 얼굴이네.<br>무슨 일인데?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1727,7 +1727,7 @@
         }
       },
       "196": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....세라피스 노엘에 대한 이야기다.",
         "bgm": "sound\\bgm\\wishstone_chill.ogg",
         "ImgList":{
@@ -1738,7 +1738,7 @@
         }
       },
       "197": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...원래 녀석의 행방을 알아내면, 직접 만나 도움을 청할 생각이었다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1748,11 +1748,11 @@
         }
       },
       "198": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...하지만 지금은 상황이 바뀌었어.<br>사형 판결까지 받은 지금, 녀석이 어떤 상태일지 나도 장담할 수 없으니.<br>모두가 알고 가야 한다."
       },
       "199": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...대체 뭘 말입니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1762,7 +1762,7 @@
         }
       },
       "200": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "........세라피스에겐....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1772,7 +1772,7 @@
         }
       },
       "201": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...스스로가 제어하지 못하는 힘이 있다."
       }
     },
@@ -1798,7 +1798,7 @@
         "text": "그렇게 그를 지켜보는 시간이 길어지니<br>'시오넬 클라우스'라는 사람에 대해 꽤 많은 것들이 눈에 들어오기 시작했다."
       },
       "7": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........너.<br>왜 내 방에 있지?",
         "background": "gui3/2026_PreWinter/StoryContents/bg002.png",
         "bgm": "sound\\bgm\\wishstone_chill.ogg",
@@ -1810,7 +1810,7 @@
         }
       },
       "8": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...진료 시간이니까요.<br>대체 몇 시간을 기다리게 하는 겁니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1820,7 +1820,7 @@
         }
       },
       "9": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "오늘 몸 상태는 나쁘지 않다. 쉬고 싶으니 이만 나가봐.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1830,7 +1830,7 @@
         }
       },
       "10": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "왕자님 컨디션이 좋고 나쁘고는 내가 판단하는 겁니다만?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1840,7 +1840,7 @@
         }
       },
       "11": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "..................흐음... 그러고 보니...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1850,7 +1850,7 @@
         }
       },
       "12": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1860,7 +1860,7 @@
         }
       },
       "13": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "오늘 국정 회의가 있는 날이었죠?<br>또 서류란 서류는 다 찢어놓으셨나.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1870,7 +1870,7 @@
         }
       },
       "14": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "아까, 시녀들이 겁에 질려서 벌벌 떨고 있는 걸 봤거든요.<br>크크크크. 성질도 고약하셔라.",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -1890,7 +1890,7 @@
         }
       },
       "16": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...내 성질머리 더러운 게 어디 하루 이틀인가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1900,7 +1900,7 @@
         }
       },
       "17": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "주치의면 진찰이나 하고 꺼져. 선 넘지 말고.<br>네 녀석도 찢기기 싫다면 말이지."
       },
       "18": {
@@ -1916,7 +1916,7 @@
         "text": "자신을 지키기 위해 칼을 먼저 겨누는 사람이었다."
       },
       "20": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "(...크크. 오늘도 저러네.<br>놀리면 화내겠지만, 그래도 재밌단 말이지.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1926,7 +1926,7 @@
         }
       },
       "21": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "이런, 이런. 내가 왕자님을 모릅니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_closed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1936,7 +1936,7 @@
         }
       },
       "22": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "오늘 회의, 비리 의혹이 있던 귀족들이 참석했죠?<br>이번엔 뭘 통과시켜 달랍니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1946,7 +1946,7 @@
         }
       },
       "23": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..................하. 떠날 녀석이 뭐가 그렇게 관심이 많지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1956,7 +1956,7 @@
         }
       },
       "24": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그래. 내가 왕실의 미친개가 되겠다는데, 뭐가 문제야.<br>그 귀족 놈들은 다행으로 여겨야 할 거다.<br>머리에 총을 겨누지 않은 것을 말이지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1978,7 +1978,7 @@
         "text": "도망치는 사람은 알아보기 쉬웠다.<br>나도 그랬으니까."
       },
       "27": {
-        "name": "과거의 엘림스",
+        "name": "過去的伊林斯",
         "text": "그래, 다 꺼져. 꺼지라고!!!<br>내 이론도 하나 이해 못 하는 멍청이들이랑 무슨 대화를 한다는 거지?",
         "bgm": "off",
         "ImgList":{
@@ -1989,7 +1989,7 @@
         }
       },
       "28": {
-        "name": "과거의 엘림스",
+        "name": "過去的伊林斯",
         "text": "학회? 그딴 건 개나 줘버려!!<br>내 논문을 읽어봐달라고 싹싹 빌기라도 해야 하나?"
       },
       "29": {
@@ -2017,7 +2017,7 @@
         }
       },
       "33": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "이런. 똑똑한 분이 왜 이러실까?<br>조금 요령만 부리면 따르는 사람도 많을 것 같은데.",
         "bgm": "sound\\bgm\\wishstone_rain.ogg",
         "ImgList":{
@@ -2028,7 +2028,7 @@
         }
       },
       "34": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............답지 않게 무슨 칭찬이지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2038,7 +2038,7 @@
         }
       },
       "35": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "칭찬이 아니라, 사실을 말한 겁니다.<br>왕자님, 일머리도 좋고 한번 본 걸 까먹는 일도 없는데.<br>유독 사람 다루는 데만 서툴다니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_smiling2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2048,7 +2048,7 @@
         }
       },
       "36": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "사람을 다룬다고? 그딴 일엔 관심 없어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_smiling2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2058,7 +2058,7 @@
         }
       },
       "37": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "언제 내 뒤통수를 칠지도 모르는데, 내가 누굴 믿지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_smiling2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2068,7 +2068,7 @@
         }
       },
       "38": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크크, 의외로 난 믿으시던데? 안 죽일 거라고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2078,7 +2078,7 @@
         }
       },
       "39": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..........넌 어차피 떠날 놈이잖아.<br>날 해할 이유가 없어 보이니 그런 것일 뿐이다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2088,7 +2088,7 @@
         }
       },
       "40": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "네에, 네. 어차피 떠날 놈 한 번 믿어 보시죠?<br>저번에도 제 조언으로 잘 풀린 일이 몇 번 있었잖아요.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2098,7 +2098,7 @@
         }
       },
       "41": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...네놈이 제법 합리적인 의견을 냈기에 납득했던 것뿐이야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2108,7 +2108,7 @@
         }
       },
       "42": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그러니까~ 크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2118,7 +2118,7 @@
         }
       },
       "43": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "왕자님, 마음에 안 드는 건 알겠지만...<br>스스로의 힘을 기르는 방법은 총과 칼만 있는 게 아닙니다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2128,7 +2128,7 @@
         }
       },
       "44": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "뒤에서 칼을 꽂더라도,<br>표면적으로 잘 지내는 건 사회생활에 굉장히 도움 되거든요.<br>요컨대 내 편을 만들어야 합니다, 편을.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_closed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2138,7 +2138,7 @@
         }
       },
       "45": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...내 편을 만들라고?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_embarrassed_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2148,7 +2148,7 @@
         }
       },
       "46": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "전쟁도 혼자 할 순 없으니까요.<br>내 의견에 동조해 주고, 지지해 줄 사람 몇 명은 있어야 하지 않겠습니까?<br>왕비파가 아닌 다른 귀족들도 많을 텐데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2158,7 +2158,7 @@
         }
       },
       "47": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...하. 좋은 사람인 척이라도 하라는 건가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2168,7 +2168,7 @@
         }
       },
       "48": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그건 바라지도 않고요.<br>인상도 펴고, 의례적인 인사도 하면서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2178,7 +2178,7 @@
         }
       },
       "49": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "삐딱하게 앉지 말고, 옷차림도 단정하게...<br>타이도 맨날 그게 뭡니까? 콘셉트예요?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2188,7 +2188,7 @@
         }
       },
       "50": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....이게 뭐가 중요하단 거지?<br>목을 조르는 것 같아 답답해서 살 수가 없는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2198,7 +2198,7 @@
         }
       },
       "51": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "중요합니다. 겉보기에 불량하면 누가 먼저 다가가겠어요?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2208,7 +2208,7 @@
         }
       },
       "52": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "일단 한 번 묶어나 보시죠?<br>...아니, 왜 또 풀어요? 이리 줘 봐요.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2218,7 +2218,7 @@
         }
       },
       "53": {
-        "name": "아슈의 목소리",
+        "name": "亞修的聲音",
         "text": "엘림스. 다음 학회엔 좀 더 꾸미고 가보는 게 어때?",
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png",
         "bgm": "off",
@@ -2230,11 +2230,11 @@
         }
       },
       "54": {
-        "name": "아슈의 목소리",
+        "name": "亞修的聲音",
         "text": "말투도 조금 더 예의 바르고 부드럽게 고쳐봐.<br>네 이야길 들어주는 사람이 많아질 테니까."
       },
       "55": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "........................"
       },
       "56": {
@@ -2270,7 +2270,7 @@
         "sound": "sound\\wishstone_clothes.wav"
       },
       "64": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....남의 타이를 쥐고 뭘 하는 거야, 엘림스 스마일.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2280,7 +2280,7 @@
         }
       },
       "65": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2290,7 +2290,7 @@
         }
       },
       "66": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "주치의가 아니라 베이비시터라도 되려는 건가?<br>이런 도움까지 원하진 않는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2300,7 +2300,7 @@
         }
       },
       "67": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_upset2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2323,7 +2323,7 @@
         "text": "그의 건강 상태가 아닌, <br>멋대로 제 자신을 비추어보고서 이리저리 간섭할 무렵부터, 이미."
       },
       "70": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....크크. 베이비보다 손이 많이 가는 분이라 어쩔 수 없죠.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2342,7 +2342,7 @@
         }
       },
       "72": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "조언을 듣고 말고는 왕자님의 판단이죠.<br>도움이 된다면 받아들이고, 아닌 것 같다면 여태 했던 대로 살면 됩니다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2352,7 +2352,7 @@
         }
       },
       "73": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "뭐, 그럼... 옷차림은 알아서 하시는 걸로.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_provoke", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2362,7 +2362,7 @@
         }
       },
       "74": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "진찰이나 마저 하죠?<br>내일 중요한 연회가 있잖아요?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2372,7 +2372,7 @@
         }
       },
       "75": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "연회 자리에서 피라도 토하면 곤란하니까 말입니다. 크크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2399,7 +2399,7 @@
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png"
       },
       "79": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "(......왕자의 측근으로 덩달아 참석하긴 했는데...<br>이런 옷까지 입게 될 줄은 몰랐군.<br>젠장. 수상하니까 가면도 쓰지 말라잖아.)",
         "background": "gui3/2026_PreWinter/StoryContents/bg054.png",
         "bgm": "sound\\bgm\\developer_2021_01_bgm.ogg",
@@ -2411,7 +2411,7 @@
         }
       },
       "80": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "(하아. 불참하고 연구나 할 걸 그랬나.<br>어차피 왕자가 올지 안 올지도 모르는데 말이지.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2421,11 +2421,11 @@
         }
       },
       "81": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "(...뭐라고 할지 안 봐도 뻔하네.)"
       },
       "82": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "(내가 왜 그런 곳에 참석해야 하지?<br>귀족 놈들이 손가락질하는 걸 눈앞에서 지켜보기라도 하라는 말인가?)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2435,7 +2435,7 @@
         }
       },
       "83": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....라고 하겠지. 크크크크크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2445,7 +2445,7 @@
         }
       },
       "84": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "뭐, 나도 시간 낭비하지 말고... 천천히 돌아가 볼...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2455,7 +2455,7 @@
         }
       },
       "85": {
-        "name": "전령",
+        "name": "信差",
         "text": "제1 왕자, 시오넬 클라우스 전하께서 입장하십니다!",
         "bgm": "off",
         "ImgList":{
@@ -2466,11 +2466,11 @@
         }
       },
       "86": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".......응?"
       },
       "87": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....!"
       },
       "88": {
@@ -2504,12 +2504,12 @@
         }
       },
       "95": {
-        "name": "귀족 A",
+        "name": "貴族 A",
         "text": "진짜 시오넬 왕자님 맞는 건가?<br>무슨 바람이 부신 거지...?",
         "sound": "sound\\wishstone_crowded.wav"
       },
       "96": {
-        "name": "귀족 B",
+        "name": "貴族 B",
         "text": "와... 멋지다...<br>오늘은 인사받아 주시려나? 눈도장이라도 찍고 싶은데..."
       },
       "97": {
@@ -2538,7 +2538,7 @@
         "text": "...처음으로 변화라는 것을 시도해 보려 하고 있었다.<br>다름 아닌, 나를 통해."
       },
       "103": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....크크... 크크크.... 크크..",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2548,7 +2548,7 @@
         }
       },
       "104": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크핫!! 크하핫...!!! 푸흐흡... 크하하핫!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2567,7 +2567,7 @@
         "text": "문득 왕자의 불행이 가엾게 느껴지기도 했다.<br>조언을 들을 사람이 없어서, 하필 나 같은 것의 말을 새겨듣는 것인지."
       },
       "108": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_fid_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2613,7 +2613,7 @@
         "text": "그중에선 아부를 떠는 사람도, 호기심을 보이는 사람도 있었다.<br>그것을 불쾌해 하면서도 왕자는 묵묵히 인내해 보는 것을 선택했다."
       },
       "115": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "................",
         "background": "gui3/2026_PreWinter/StoryContents/bg052.png",
         "ImgList":{
@@ -2639,7 +2639,7 @@
         "text": "........실제로 바뀐 것은 아무것도 없는데도."
       },
       "121": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........."
       },
       "122": {
@@ -2650,7 +2650,7 @@
         "text": "두 번째 귀족과는 아까보다 수월하게 인사를 받아냈다."
       },
       "124": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "(.....할 줄 알잖아.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2678,7 +2678,7 @@
         "text": "빨리. 나를 실망시키지 말아줬으면 하는데, 시오넬 클라우스."
       },
       "129": {
-        "name": "왕비파 귀족",
+        "name": "王妃派貴族",
         "text": "오늘 뵈니 참으로 늠름하십니다, 전하.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2688,7 +2688,7 @@
         }
       },
       "130": {
-        "name": "왕비파 귀족",
+        "name": "王妃派貴族",
         "text": "고인이 된 모친께서도 이런 모습을 보셨으면 퍽 기뻐하셨을 텐데요."
       },
       "131": {
@@ -2700,7 +2700,7 @@
         "text": "시오넬이 들고 있던 와인 잔이 깨지는 소리가 홀에 울리고,<br>음악이 멈췄다."
       },
       "133": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "지금 누구의 이름을 입에 올리는 거지.<br>....경이 내 어머니께서 무엇을 기뻐하셨는지 아나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_fid_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2710,7 +2710,7 @@
         }
       },
       "134": {
-        "name": "왕비파 귀족",
+        "name": "王妃派貴族",
         "text": "히이이익-!! 와, 왕자님!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_fid_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2720,7 +2720,7 @@
         }
       },
       "135": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "아니면, 내 인내심을 시험하려는 건가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_fid_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2730,7 +2730,7 @@
         }
       },
       "136": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그렇군. 오늘 연회에서 기어코 피를 보고 싶다면 그리하지."
       },
       "137": {
@@ -2751,7 +2751,7 @@
         "sound": "sound\\off"
       },
       "140": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...............도와드려요?",
         "bgm": "sound\\bgm\\wishstone_chill.ogg",
         "ImgList":{
@@ -2762,7 +2762,7 @@
         }
       },
       "141": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_fid_smiling3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2772,7 +2772,7 @@
         }
       },
       "142": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".............저리 꺼져."
       },
       "143": {
@@ -2837,7 +2837,7 @@
         "bgm": "sound\\bgm\\park\\bgm-park_winter.ogg"
       },
       "2": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우, 저건 또 뭐지? 뭔가 축제라도 열리려는 건가?<br>사람들이 잔뜩 모여있는데?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2847,7 +2847,7 @@
         }
       },
       "3": {
-        "name": "시드",
+        "name": "席德",
         "text": "그러고 보니, 곧 성탄절이던가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2857,7 +2857,7 @@
         }
       },
       "4": {
-        "name": "시드",
+        "name": "席德",
         "text": "오시아스에선 이 무렵에도 눈이 내리질 않으니...<br>여기서 맞이하는 성탄절은 좀 특별할 것 같네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2867,7 +2867,7 @@
         }
       },
       "5": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그럼 눈 구경은 거의 못 해본 거야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2877,7 +2877,7 @@
         }
       },
       "6": {
-        "name": "시드",
+        "name": "席德",
         "text": "그건 아냐. 개인 스키장이 있거든.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2887,7 +2887,7 @@
         }
       },
       "7": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": ".....대부호는 스케일이 다르네~",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -2898,7 +2898,7 @@
         }
       },
       "8": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그런데... 여긴 경비가 꽤 삼엄하네?<br>지금 저기로 빠지면 우리 다섯만 너무 눈에 띄겠는데? 어떡한다..",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2908,7 +2908,7 @@
         }
       },
       "9": {
-        "name": "시드",
+        "name": "席德",
         "text": "축제 점등이 끝나는 때를 노리면 어때?<br>사람들이 한꺼번에 빠져나가서, 눈을 피하기 쉬울 거야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2918,7 +2918,7 @@
         }
       },
       "10": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "흐음, 인파에 휩쓸려 나가는 작전이라.<br>그거라면 확실히 나쁘진 않을 것 같습니다만.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2928,7 +2928,7 @@
         }
       },
       "11": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...동의한다. 괜히 경비에게 붙잡혔다간 의심만 사게 될 테니.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2938,7 +2938,7 @@
         }
       },
       "12": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "그 말인즉!!!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -2949,7 +2949,7 @@
         }
       },
       "13": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "점등까진 여유 시간이라는 거지?<br>축제를 즐겨도 되는 거야?!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2959,7 +2959,7 @@
         }
       },
       "14": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....아주 마음대로 해석하는군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2969,7 +2969,7 @@
         }
       },
       "15": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "괜찮잖아~ 잠깐 들렀다 가자고~~<br>이 나르시스를 봐서~~",
         "sound": "sound\\wishstone_boing2.wav",
         "ImgList":{
@@ -2989,7 +2989,7 @@
         }
       },
       "17": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "윽!!!!!!!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3009,7 +3009,7 @@
         }
       },
       "19": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".............퍼스널 스페이스라는 개념을 상실했군....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3019,11 +3019,11 @@
         }
       },
       "20": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....한 번만 더 멋대로 팔짱을 끼거나 어깨동무를 하면<br>경고 없이 총을 쏘겠다....."
       },
       "21": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "하하하하하하!! 시오넬 왕자, 쑥스러움이 많네~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_wink_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3033,7 +3033,7 @@
         }
       },
       "22": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "하하, 괜찮지 않아?<br>어차피 기다리는 동안 구경 좀 하면 되겠네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3043,7 +3043,7 @@
         }
       },
       "23": {
-        "name": "시드",
+        "name": "席德",
         "text": "그래. 너무 빡빡하게 굴지 말자고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3053,7 +3053,7 @@
         }
       },
       "24": {
-        "name": "시드",
+        "name": "席德",
         "text": "내가 맛있는 거 사줄 테니까~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3063,7 +3063,7 @@
         }
       },
       "25": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "애들 놀이엔 관심 없지만....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3073,7 +3073,7 @@
         }
       },
       "26": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "저 크리스마스 경품 부스는 조금 관심이 가는데? 크크크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3083,7 +3083,7 @@
         }
       },
       "27": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "이 불확실성! 이 긴장감!!!<br>천재적인 두뇌조차 결과를 예측할 수 없는 승부!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3093,7 +3093,7 @@
         }
       },
       "28": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하, 그렇게 거창하게 말할 것까지야.<br>그냥 뽑기잖아?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3103,7 +3103,7 @@
         }
       },
       "29": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아~ 벌써부터 불안하네. 적당히 해라, 엘림스?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3113,7 +3113,7 @@
         }
       },
       "30": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....하아. 틈만 나면 관광할 생각뿐이군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3123,7 +3123,7 @@
         }
       },
       "31": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그럼, 점등식이 끝나면 바로 출발한다.<br>한 시간 뒤에 여기서 모여.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3133,7 +3133,7 @@
         }
       },
       "32": {
-        "name": "시드&셀리아&나르시스",
+        "name": "席德 & 賽莉亞 & 納魯西斯",
         "text": "오케이~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_smiling", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3154,7 +3154,7 @@
         }
       },
       "34": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크크, 이 부스로군!<br>어디, 설명서를 읽어볼까?",
         "bgm": "sound\\bgm\\wishstone_happy.ogg",
         "ImgList":{
@@ -3165,7 +3165,7 @@
         }
       },
       "35": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "동전을 넣고 뽑기 기계를 돌려주세요!<br>등수에 해당하는 경품 중 하나를 선택할 수 있습니다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3175,7 +3175,7 @@
         }
       },
       "36": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크, 이왕이면 아티팩트로 쓸만한 상품이면 좋겠는데 말이지.<br>일단 돌려볼까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3202,7 +3202,7 @@
         "text": "교환 가능 물품 : 서리꽃 기념 사탕, 서리꽃 초콜릿, 서리꽃 책갈피"
       },
       "40": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "......................뭐 하는 짓이지? 장난하는 건가?<br>난 사탕 따위 안 먹는다고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3212,7 +3212,7 @@
         }
       },
       "41": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "아니, 됐다. 한 번 더 돌려보지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3232,7 +3232,7 @@
         }
       },
       "43": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "..........................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3242,7 +3242,7 @@
         }
       },
       "44": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "축하해, 엘림스 스마일!! 표정은 전혀 기뻐 보이지 않지만,<br>축하를 받으면 기분이 좋아질 수도 있지 않겠어? 하하하하!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3253,7 +3253,7 @@
         }
       },
       "45": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "아니. 더 짜증 나는군.",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -3264,7 +3264,7 @@
         }
       },
       "46": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "그럼 내가 서리꽃 초콜릿, 대신 먹어도 될까?<br>음, 스위트 초콜릿~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3274,7 +3274,7 @@
         }
       },
       "47": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아~ 그럼 난 거기 사탕.<br>사과 맛도 있는 거지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3284,7 +3284,7 @@
         }
       },
       "48": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "아, 그래. 다들 가져가.<br>내가 아주 자선 사업을 하고 있군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3294,7 +3294,7 @@
         }
       },
       "49": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "하. 기계가 고장 난 게 틀림없다. 한 번 더 돌려보지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3314,7 +3314,7 @@
         }
       },
       "51": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "하핫!! 엘림스, 너. 대체 갬블을 왜 좋아하는 거야?<br>운도 지지리 없는데!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3325,7 +3325,7 @@
         }
       },
       "52": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "하. 마가 꼈다. 이 뽑기 기계가 저주받은 기계로군.",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -3336,7 +3336,7 @@
         }
       },
       "53": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "제 손으로 뽑아놓고 왜 애꿎은 기계 탓을 하지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3346,7 +3346,7 @@
         }
       },
       "54": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "기계 탓이라도 해야지, 누굴 탓합니까?<br>여기 사탕이나 드시죠? 난 단 거 질색이니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3356,7 +3356,7 @@
         }
       },
       "55": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "나도 단 거 싫어하는 거 알잖아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3366,7 +3366,7 @@
         }
       },
       "56": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그럼 책갈피라도 가져가시든가.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3376,7 +3376,7 @@
         }
       },
       "57": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "너도 안 쓰는 걸 왜 내게 처리하지? 버려.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3386,7 +3386,7 @@
         }
       },
       "58": {
-        "name": "시드",
+        "name": "席德",
         "text": "이런. 또 싸우네. 하하.<br>그 사탕, 나 줘. 바나나맛 사탕은 괜찮아 보이니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3396,7 +3396,7 @@
         }
       },
       "59": {
-        "name": "시드",
+        "name": "席德",
         "text": "...음. 고급스러운 맛은 아니지만~<br>나름 길거리 음식의 낭만이라고 하면 괜찮은데?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3406,7 +3406,7 @@
         }
       },
       "60": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "별게 다 낭만이로군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3416,7 +3416,7 @@
         }
       },
       "61": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "그럼~ 여기 동전 한 개가 남는데. 왕자님이 한 번 돌려보시죠?<br>어디, 얼마나 행운의 왕자님인가 한 번 보게 말입니다?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3426,7 +3426,7 @@
         }
       },
       "62": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "난 운이 좋은 편이 아니야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3436,7 +3436,7 @@
         }
       },
       "63": {
-        "name": "시드",
+        "name": "席德",
         "text": "그래도 궁금하잖아? 한 번 돌려 봐, 시오넬 왕자.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3446,7 +3446,7 @@
         }
       },
       "64": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3477,7 +3477,7 @@
         }
       },
       "67": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....네놈이 뽑기 기계에 저주를 걸어둔 모양이군.",
         "bgm": "sound\\bgm\\wishstone_happy.ogg",
         "ImgList":{
@@ -3488,7 +3488,7 @@
         }
       },
       "68": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크, 크하하하핫!!! 웃기지 마십쇼.<br>그건 내 탓이 아니라, 왕자님도 저랑 별반 다를 게 없다는 뜻입니다만?",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3499,7 +3499,7 @@
         }
       },
       "69": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "시끄럽군.<br>엘림스 스마일. 네가 처리해.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3509,7 +3509,7 @@
         }
       },
       "70": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "커헉?!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3529,7 +3529,7 @@
         }
       },
       "72": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....우물... 젠장... 역겨운 인공 딸기향이로군...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3539,7 +3539,7 @@
         }
       },
       "73": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하하! 이렇게 10등이 많이 나오는 건 의심할 만도 하네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3549,7 +3549,7 @@
         }
       },
       "74": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "진짜 기계가 고장 난 거 아니야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3559,7 +3559,7 @@
         }
       },
       "75": {
-        "name": "시드",
+        "name": "席德",
         "text": "글쎄. 고장은 아닐 거야.<br>나는 이미 네 번 뽑았는데 잘 나왔거든.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3569,7 +3569,7 @@
         }
       },
       "76": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "뭐? 어디....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3589,7 +3589,7 @@
         }
       },
       "78": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "대단해!! 2등도 나왔잖아?<br>엘림스랑 시오넬 왕자의 운이 이쪽으로 다 간 거 아니야?",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3600,7 +3600,7 @@
         }
       },
       "79": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하, 난 원래 이런 쪽으론 운이 잘 따르는 편이라.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3610,7 +3610,7 @@
         }
       },
       "80": {
-        "name": "시드",
+        "name": "席德",
         "text": "1등을 못 뽑은 건 조금 아쉽게 됐네~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3620,7 +3620,7 @@
         }
       },
       "81": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "와우, 대단해, 시드 왕자!!!<br>그래서 네가 고른 선물은 뭐지? 분명 번쩍번쩍한 것이겠군!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3630,7 +3630,7 @@
         }
       },
       "82": {
-        "name": "시드",
+        "name": "席德",
         "text": "글쎄? 번쩍번쩍한 것보단~ 다른 데서 구하기 힘든 걸 갖고 싶어서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3640,7 +3640,7 @@
         }
       },
       "83": {
-        "name": "시드",
+        "name": "席德",
         "text": "내 동생들... 이안에게 줄 프리미엄 서리꽃 세트, 아델린에게 줄 서리나무 차 세트.<br>레온에게 줄 눈도리 빅 사이즈 인형이랑... 로크에게 줄 아이스 바나나까지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3650,7 +3650,7 @@
         }
       },
       "84": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "뭐야, 동생들 엄청 챙기는구나?<br>다들 사이좋은 가족이네~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3660,7 +3660,7 @@
         }
       },
       "85": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하, 그러는 셀리아도 뽑아 봐.<br>우리 교관님의 운도 궁금하니까 말이야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3670,7 +3670,7 @@
         }
       },
       "86": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아~ 나도 아까 뽑아봤지. 8등이라는 애매한 등수였어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3680,7 +3680,7 @@
         }
       },
       "87": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그래도, 기념품 하나 정돈 갖고 싶어서~<br>서리꽃 모양 키 링으로 골랐지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3690,7 +3690,7 @@
         }
       },
       "88": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "뭐가 됐든 사탕이랑 초콜릿보단 낫지 않겠어? 하하!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3701,7 +3701,7 @@
         }
       },
       "89": {
-        "name": "엘림스&시오넬",
+        "name": "微笑伊林斯 & 斯奧萊爾",
         "text": ".................",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -3712,7 +3712,7 @@
         }
       },
       "90": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "Oh, My, Gosh....<br>그럼 마지막으로, 대망의 나르시스 차례인가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_provoke_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3722,7 +3722,7 @@
         }
       },
       "91": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "이 나르시스가 팁을 알려주지!!<br>뽑기에도 우아한 자세가 필요한 법!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3733,7 +3733,7 @@
         }
       },
       "92": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "돌리기 전, 이렇게 멋진 나르시스 포즈를!!!!!",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
@@ -3744,7 +3744,7 @@
         }
       },
       "93": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "유난 떨지 말고 빨리 좀 돌리지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3754,7 +3754,7 @@
         }
       },
       "94": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "...오케이!!!!!!!! 지금이야!!!! 느낌 왔어!!!!!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3776,7 +3776,7 @@
         }
       },
       "96": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": ".....진짜? 진짜로?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_embarrassed2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3786,7 +3786,7 @@
         }
       },
       "97": {
-        "name": "시드",
+        "name": "席德",
         "text": "...와. 나르시스, 운 좋구나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_embarrassed2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3796,7 +3796,7 @@
         }
       },
       "98": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "하하하하하하하하하!!<br>아이, 엠, 나르시스!!!!!!!!",
         "bgm": "sound\\bgm\\park\\bgm_animal village1.ogg",
         "sound": "sound\\wishstone_effect1.wav",
@@ -3808,7 +3808,7 @@
         }
       },
       "99": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...묘하게 배알이 꼴리는군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3818,7 +3818,7 @@
         }
       },
       "100": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........동감이다. 왠지 모르게 짜증이 치솟아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3828,7 +3828,7 @@
         }
       },
       "101": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "하하하! 둘 다 나르시스한테 제대로 배워야겠는걸?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3838,7 +3838,7 @@
         }
       },
       "102": {
-        "name": "시드",
+        "name": "席德",
         "text": "보자, 1등 상 경품은....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3848,7 +3848,7 @@
         }
       },
       "103": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "1등 경품으로, 나의 미모를 영원하게 유지시켜줘어~~!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -3859,7 +3859,7 @@
         }
       },
       "104": {
-        "name": "시드",
+        "name": "席德",
         "text": "....아니, 여기 있는 경품 중 하나로 골라야 한대.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3869,7 +3869,7 @@
         }
       },
       "105": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "이런, 이런. 어쩔 수 없지.<br>그럼... 내 1등은 셀리아에게 양보하도록 할게.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3879,7 +3879,7 @@
         }
       },
       "106": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "뭐? 나? 갑자기 왜?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3889,7 +3889,7 @@
         }
       },
       "107": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "그야~ 셀리아는 처음부터 내가 꼭 필요하다고 해줬잖아!<br>이 나르시스는 잊지 않는다고!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3899,7 +3899,7 @@
         }
       },
       "108": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "뭐야, 그런 걸로 고마워하지 않아도 되는데...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3909,7 +3909,7 @@
         }
       },
       "109": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그럼, 어디 한 번 골라볼까?<br>이왕이면 모두가 좋아하는 걸 고르고 싶네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3919,7 +3919,7 @@
         }
       },
       "110": {
-        "name": "시드",
+        "name": "席德",
         "text": "저건 어때? 사냥용 마법 총이래.<br>교관님 취향에 맞으려나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3929,7 +3929,7 @@
         }
       },
       "111": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "오, 경품으로 이런 것도 있어? 어디 구경 좀 해볼까~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3948,7 +3948,7 @@
         }
       },
       "113": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "오, 멋진데? 좀 큰 것 같기도 하지만....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3958,7 +3958,7 @@
         }
       },
       "114": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "....음?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_surprised", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3968,7 +3968,7 @@
         }
       },
       "115": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3978,7 +3978,7 @@
         }
       },
       "116": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아! 여기 총기 전문가가 있었네.<br>왜? 탐나, 시오넬 왕자?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3988,7 +3988,7 @@
         }
       },
       "117": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........그렇게 바짝 당겨 잡으면, 격발할 때 이마가 찢어진다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4007,7 +4007,7 @@
         }
       },
       "119": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...네겐 좀 큰 편이군.<br>원래 쓰던 무기인 창을 쓰거나, 가벼운 카빈 형을 추천하지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4017,7 +4017,7 @@
         }
       },
       "120": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "어? 어어.. 고마워, 왕자.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_surprised", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4027,7 +4027,7 @@
         }
       },
       "121": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "하하! 역시 전문가네.<br>역시 관심 있었던 거구나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4037,11 +4037,11 @@
         }
       },
       "122": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그렇지만~ 이 총, 막상 들어 보니까 영 둔하단 말이지.<br>그냥 내 창을 드는 게 낫겠어."
       },
       "123": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....덧붙이자면, 무게에 비해 그리 화력도 좋은 편이 아냐.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4051,7 +4051,7 @@
         }
       },
       "124": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그치? 뭔가 조잡스럽더라니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4061,7 +4061,7 @@
         }
       },
       "125": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "무기 얘기를 하니 둘이서 신이 나셨군?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4071,7 +4071,7 @@
         }
       },
       "126": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "왜? 너도 아티팩트 얘기만 나오면 말 많아지잖아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4081,7 +4081,7 @@
         }
       },
       "127": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "엘림스 스마일은 비실비실해서 못 싸운다더군.<br>네놈은 무기에 관심 갖기 전에 체력부터 길러.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4091,7 +4091,7 @@
         }
       },
       "128": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그러니까~ 연구도 좋지만 운동 좀 하지 그래?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4101,7 +4101,7 @@
         }
       },
       "129": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": ".....허? 이젠 쌍으로 나를 공격하는군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4111,7 +4111,7 @@
         }
       },
       "130": {
-        "name": "시드",
+        "name": "席德",
         "text": "이런. 본전도 못 챙겼네, 엘림스.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4121,7 +4121,7 @@
         }
       },
       "131": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "그럼, 난 창을 쓸 거니까~<br>총 대신에 맛있는 간식거리로 바꿔서 나눠먹자고.<br>자! 나르시스도 먹고 싶은 걸로 골라!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4131,7 +4131,7 @@
         }
       },
       "132": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "간식? 1등 치곤 소박한 거 아닌가?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4141,7 +4141,7 @@
         }
       },
       "133": {
-        "name": "시드",
+        "name": "席德",
         "text": "다 같이 나눠먹는 게 남는 거잖아. 나쁘지 않네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4151,7 +4151,7 @@
         }
       },
       "134": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "오우, 그럼 난 별 모양 쿠키!!<br>이 나르시스에게 딱 어울리는 간식이라고! 하하하!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_smiling3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4161,7 +4161,7 @@
         }
       },
       "135": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...................",
         "bgm": "off",
         "ImgList":{
@@ -4172,7 +4172,7 @@
         }
       },
       "136": {
-        "name": "기억 속 어머니",
+        "name": "回憶中的母親",
         "text": "시온. 크리스마스 선물이란다. 열어보겠니?<br>사브리나 공주님의 것도 같이 준비했답니다.",
         "background": "gui3/2026_PreWinter/StoryContents/bg054.png",
         "bgm": "sound\\bgm\\wishstone_love.ogg",
@@ -4184,78 +4184,78 @@
         }
       },
       "137": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "아... 감사합니다, 어머니!"
       },
       "138": {
-        "name": "어린 사브리나",
+        "name": "過去的莎賓娜",
         "text": "인형이다!! 리리안 님, 너무 마음에 들어요!"
       },
       "139": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "....이건...."
       },
       "140": {
-        "name": "어린 사브리나",
+        "name": "過去的莎賓娜",
         "text": "와!! 오빠 것도 멋있다!! 장난감 총이잖아?"
       },
       "141": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "......으음..."
       },
       "142": {
-        "name": "기억 속 어머니",
+        "name": "回憶中的母親",
         "text": "시온. 마음에 안 드니?"
       },
       "143": {
-        "name": "기억 속 어머니",
+        "name": "回憶中的母親",
         "text": "매번 도서관만 가니까...<br>또래 아이들처럼 장난감 총도 쏘면서 놀아보렴. 후후."
       },
       "144": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "(....총은... 좀 무서운데.....)"
       },
       "145": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "....네, 그럴게요. 감사합니다, 어머니."
       },
       "146": {
-        "name": "어린 사브리나",
+        "name": "過去的莎賓娜",
         "text": "오빠! 이 총, 나도 가지고 놀아도 돼?"
       },
       "147": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "그래. 위험하니까 조심하고."
       },
       "148": {
-        "name": "어린 사브리나",
+        "name": "過去的莎賓娜",
         "text": "아하하! 알았어! 빵야, 빵야!"
       },
       "149": {
         "text": "....피융!"
       },
       "150": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "아얏!!!"
       },
       "151": {
-        "name": "기억 속 어머니",
+        "name": "回憶中的母親",
         "text": "시온!! 괜찮니?<br>이런.. 이마가 빨개졌네."
       },
       "152": {
-        "name": "어린 시오넬",
+        "name": "過去的斯奧萊爾",
         "text": "아, 괜찮아요..."
       },
       "153": {
-        "name": "어린 사브리나",
+        "name": "過去的莎賓娜",
         "text": "어... 오... 오빠아....."
       },
       "154": {
-        "name": "어린 사브리나",
+        "name": "過去的莎賓娜",
         "text": "우우... 우아아아아아아앙!!!! 미안해!!!!!!"
       },
       "155": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "......................",
         "background": "gui3/2026_PreWinter/StoryContents/bg028.png",
         "ImgList":{
@@ -4266,15 +4266,15 @@
         }
       },
       "156": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(...크리스마스에 총이라. 잊고 있던 기억이 떠오르는군.<br>이후로도 한참 사브리나를 달래느라 고생했었지.)"
       },
       "157": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(.......총을 보고 전쟁이 아닌 것을 떠올리는 것도 오랜만인 것 같아.)"
       },
       "158": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "여어~! 시오넬 왕자!!!<br>우리 트리 장식할 거야!! 빨리 와!!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling5_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4284,7 +4284,7 @@
         }
       },
       "159": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4294,7 +4294,7 @@
         }
       },
       "160": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".......후후.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4315,7 +4315,7 @@
         }
       },
       "162": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "마지막으로~ 이곳 이벤트의 피날레래.<br>서리나무에 오너먼트를 장식해서 소원을 비는 거.",
         "bgm": "sound\\bgm\\park\\bgm-park_winter.ogg",
         "ImgList":{
@@ -4326,7 +4326,7 @@
         }
       },
       "163": {
-        "name": "시드",
+        "name": "席德",
         "text": "성탄절 다운 마지막이네.<br>그럼, 나도 소원을 빌어볼까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4336,7 +4336,7 @@
         }
       },
       "164": {
-        "name": "시드",
+        "name": "席德",
         "text": "모두의 평온과... 우리 오시아스의 평화를 위해.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4346,7 +4346,7 @@
         }
       },
       "165": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "우리 어머니, 아버지 모두 건강하시고....<br>가족들 친구들 모두 행복했으면 좋겠고, 내 미모도 평생 아름다움을 간직하며...<br>중얼중얼중얼....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4356,7 +4356,7 @@
         }
       },
       "166": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "아하하, 나르시스... 벌써 소원을 백 가지는 빌었겠다.",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
@@ -4367,7 +4367,7 @@
         }
       },
       "167": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "(....나도, 내 기억을 무사히 찾아낼 수 있으면 좋겠어.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4377,7 +4377,7 @@
         }
       },
       "168": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "....흥. 돈벼락이나 맞으면 좋겠군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4387,7 +4387,7 @@
         }
       },
       "169": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "아니면, 왕자님이 주치의에게 상여금이나 줬으면 좋겠는데요. 응?<br>듣고 있습니까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4397,7 +4397,7 @@
         }
       },
       "170": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...무급으로 착취당하기 전에 입 다물어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4407,7 +4407,7 @@
         }
       },
       "171": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "크크크크. 그러는 왕자님은.<br>무슨 소원을 빌고 싶어요?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4417,7 +4417,7 @@
         }
       },
       "172": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....난, 이런 걸 믿지 않는다.",
         "bgm": "off",
         "ImgList":{
@@ -4428,12 +4428,12 @@
         }
       },
       "173": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "내가 바라던 결말이 온 적은 없었어.<br>무엇이든 내가 해내야 했다. 이번이라고 다르지 않아.",
         "bgm": "sound\\bgm\\wishstone_Reminiscence.ogg"
       },
       "174": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...뭐, 나도 동의하는 편이긴 한데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4443,11 +4443,11 @@
         }
       },
       "175": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "왕자님 같은 경우엔 더 그렇게 생각할 만도 하죠.<br>지난번 소원의 돌을 사용했을 때에도... 왕자님의 소원은 이루어지지 않았으니까."
       },
       "176": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...소원의 돌이라. 일시적으로 사브리나의 젊음이 돌아오는 듯했지.<br>하지만 그뿐이었다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4457,7 +4457,7 @@
         }
       },
       "177": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "타인을 위해 비는 소원은 들어주지 않는 것일지도 모르죠.<br>아니면... 나쁜 사람이라 안 이루어졌는지도? 크크크크.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4467,7 +4467,7 @@
         }
       },
       "178": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....그럴 수도.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4477,7 +4477,7 @@
         }
       },
       "179": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그렇지만 그렇게 따지자면 네 녀석도 나쁜데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4487,7 +4487,7 @@
         }
       },
       "180": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "제 소원은 들어주던데요? 돈 엄청 받았습니다?<br>곧바로 탕진했지만.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4497,7 +4497,7 @@
         }
       },
       "181": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....풋. 안 봐도 뻔하군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4507,7 +4507,7 @@
         }
       },
       "182": {
-        "name": "시드",
+        "name": "席德",
         "text": "하하, 왕자. 그래도 한 번 빌어보는 게 어때?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4517,7 +4517,7 @@
         }
       },
       "183": {
-        "name": "시드",
+        "name": "席德",
         "text": "누가 들어줘야만 비는 건 아니라 생각하거든.<br>난 내가 뭘 바라는지 잊지 않으려고 빌 때도 있어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4527,7 +4527,7 @@
         }
       },
       "184": {
-        "name": "셀리아",
+        "name": "賽莉亞",
         "text": "...그러게. 나도 아까 빌고 나니까, 꼭 이루고 싶더라.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4537,7 +4537,7 @@
         }
       },
       "185": {
-        "name": "나르시스",
+        "name": "納魯西斯",
         "text": "시오넬 왕자! 네 소원이 뭐든 이 나르시스가 응원한다는 것도 잊지 말라고!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4547,7 +4547,7 @@
         }
       },
       "186": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4557,7 +4557,7 @@
         }
       },
       "187": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....그래, 그럼....<br>나도 한 번 빌어보겠다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4567,7 +4567,7 @@
         }
       },
       "188": {
-        "name": "엘림스 스마일",
+        "name": "微笑伊林斯",
         "text": "...역시 왕비님을 위해서?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4577,7 +4577,7 @@
         }
       },
       "189": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........글쎄.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling5", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4596,7 +4596,7 @@
         }
       },
       "191": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....이건, 누구보다 나를 위한 소원이니까."
       }
     },
@@ -4606,7 +4606,7 @@
         "background": "gui3/2026_PreWinter/StoryContents/bg032.png"
       },
       "2": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "클라우스. 오늘은 무슨 책 읽어? 나도 빌려줘.",
         "bgm": "sound\\bgm\\wishstone_rain.ogg",
         "ImgList":{
@@ -4617,7 +4617,7 @@
         }
       },
       "3": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...또 제멋대로 옆자리에 앉았군.<br>이제 허락도 구하지 않는 건가.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4627,7 +4627,7 @@
         }
       },
       "4": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "응. 물어보면 가라고 할 것 같아서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4637,7 +4637,7 @@
         }
       },
       "5": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "잘 아는군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4647,7 +4647,7 @@
         }
       },
       "6": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "어디... [왕실 독살 사건 비록]....<br>...우와, 클라우스.. 살벌한 걸 읽네...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4657,7 +4657,7 @@
         }
       },
       "7": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "......나한텐 생존 지침서 같은 거라서.",
         "sound": "sound\\wishstone_papper.wav",
         "ImgList":{
@@ -4668,7 +4668,7 @@
         }
       },
       "8": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "나도 옆에서 책 읽어야겠다.<br>[전쟁론]같은 건 그래도 무난하네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4678,7 +4678,7 @@
         }
       },
       "9": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "이젠 내 책까지 마음대로 읽나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4688,7 +4688,7 @@
         }
       },
       "10": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "깨끗하게 보고 돌려줄게~",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4698,7 +4698,7 @@
         }
       },
       "11": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...........마음대로 해.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4708,7 +4708,7 @@
         }
       },
       "12": {
-        "name": "동기 A",
+        "name": "同學 A",
         "text": "시오넬! 세라피스!<br>이따 다 같이 대련 내기하기로 했는데.<br>너희도 올래?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4718,11 +4718,11 @@
         }
       },
       "13": {
-        "name": "동기 B",
+        "name": "同學 B",
         "text": "야, 시오넬은 너무 안 봐주잖아.<br>밸런스 안 맞는 거 아니야?"
       },
       "14": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "클라우스는 적당히라는 게 없거든.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4732,7 +4732,7 @@
         }
       },
       "15": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....적당히 하면. 대련이 되나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4742,7 +4742,7 @@
         }
       },
       "16": {
-        "name": "동기 A",
+        "name": "同學 A",
         "text": "하하하, 그래도 좋으니까 놀러 와.<br>우리 학교 얼굴마담인데. 안 그러냐?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4752,7 +4752,7 @@
         }
       },
       "17": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...그런 역할은 사양이군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4762,7 +4762,7 @@
         }
       },
       "18": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "대련도 거절하지. 네 말대로, 적당히 하는 시시한 대련엔 흥이 안 나거든.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_provoke", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4772,7 +4772,7 @@
         }
       },
       "19": {
-        "name": "동기 B",
+        "name": "同學 B",
         "text": "아~ 진짜! 재수 없다니까! 하하!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_provoke_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4782,7 +4782,7 @@
         }
       },
       "20": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "억울하면 실력을 키워오도록 해.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_provoke", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4792,7 +4792,7 @@
         }
       },
       "21": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....그럼, 먼저 가지.<br>차석이 되면 붙어줄 테니, 너희끼리 대련해.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4802,7 +4802,7 @@
         }
       },
       "22": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "클라우스, 벌써 가? 책 읽는다며.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4812,7 +4812,7 @@
         }
       },
       "23": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "다음에.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_uniform_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4832,12 +4832,12 @@
         }
       },
       "25": {
-        "name": "동기 A",
+        "name": "同學 A",
         "text": "아... 오늘도 실패네. <br>애들한테 이번엔 내가 데려온다고 큰소리쳤는데.",
         "sound": "sound\\off"
       },
       "26": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "애들이 기다리고 있어?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4847,7 +4847,7 @@
         }
       },
       "27": {
-        "name": "동기 B",
+        "name": "同學 B",
         "text": "그럼. 대련 안 해도 되니까 밥이라도 같이 먹자던데?<br>정작 시오넬은 자기가 오면 다들 불편해할 줄 알걸.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4857,11 +4857,11 @@
         }
       },
       "28": {
-        "name": "동기 A",
+        "name": "同學 A",
         "text": "입학 때 생각하면 웃기지.<br>너 아니었으면 나 아직도 쟤 지나갈 때 숨 참았어."
       },
       "29": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "응...? 나?<br>나는 아무것도 안 했는데?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4871,7 +4871,7 @@
         }
       },
       "30": {
-        "name": "동기 A",
+        "name": "同學 A",
         "text": "안 하긴. 맨날 치대는데, 멀쩡히 돌아왔잖아.<br>그거 보고 우리도 말 걸어도 되겠다 싶었지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh_3_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4881,15 +4881,15 @@
         }
       },
       "31": {
-        "name": "동기 B",
+        "name": "同學 B",
         "text": "하하, 맞아.<br>근데 너. 그러고 보니, 시오넬 정령은 봤냐? 궁금해했잖아."
       },
       "32": {
-        "name": "동기 A",
+        "name": "同學 A",
         "text": "그러게. 네가 정령 얘기 듣고 뛰어가버려서<br>우리 얼마나 놀랐는데."
       },
       "33": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...아, 그러고 보니.... 아직 못 봤네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4899,7 +4899,7 @@
         }
       },
       "34": {
-        "name": "동기 B",
+        "name": "同學 B",
         "text": "그걸 이제 생각하냐?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_angry_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4909,7 +4909,7 @@
         }
       },
       "35": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "하하, 같이 검 맞대고 있으면 가끔 잊어버리거든.<br>다음엔 내가 이길 수 있을 것 같아서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4919,7 +4919,7 @@
         }
       },
       "36": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "친구 하려면 아직 멀었지만 말이야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4929,7 +4929,7 @@
         }
       },
       "37": {
-        "name": "동기 A&B",
+        "name": "同學 A & B",
         "text": "(...아직 친구가 아니었어...?)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4950,7 +4950,7 @@
         }
       },
       "39": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "........................후우....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4960,7 +4960,7 @@
         }
       },
       "40": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".............<br>....세라피스 노엘.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -4970,7 +4970,7 @@
         }
       },
       "41": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "아, 응? 클라우스?<br>웬일이야? 네가 먼저 날 부르고.",
         "bgm": "sound\\bgm\\wishstone_adreamworld.ogg",
         "ImgList":{
@@ -4981,7 +4981,7 @@
         }
       },
       "42": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "몸이 아프면 의무실을 가.<br>해가 다 지도록 시체 같은 몰골로 어슬렁거리는 꼴은 거슬리는군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -4991,7 +4991,7 @@
         }
       },
       "43": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "어? 나 아파 보였나.. 하하.<br>좀 지쳐서 그렇지, 그 정돈 아니었는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5001,7 +5001,7 @@
         }
       },
       "44": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5011,7 +5011,7 @@
         }
       },
       "45": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "구호 실습은 진작 끝났다 들었다.<br>넌 왜 이제 돌아오지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5021,7 +5021,7 @@
         }
       },
       "46": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "아... 그게.....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5031,7 +5031,7 @@
         }
       },
       "47": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "마지막에 아이 하나가 계속 울어서, 달래주고 집에 데려다주느라.<br>구출이 조금 늦어서 많이 무서웠나 봐.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5041,7 +5041,7 @@
         }
       },
       "48": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...그럼 네 할 일은 다 한 거 아닌가?<br>아무도 구하지 못한 사람처럼, 표정이 왜 그러지?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5051,7 +5051,7 @@
         }
       },
       "49": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...아니. 난 구하지 못했어.<br>난 그때 마력을 다 써서, 아무것도 할 수 없었어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_blank", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5061,7 +5061,7 @@
         }
       },
       "50": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "아이들 달래주고, 집에 데려다준 것만으로 내가 잘 한 거라고 할 수 있을까?<br>그것만으로 누군가를 구했다고 할 수 있나?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_blank2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5071,7 +5071,7 @@
         }
       },
       "51": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "............뭐?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_blank2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5081,7 +5081,7 @@
         }
       },
       "52": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...아, 아냐. 이상한 이야길 했네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5091,7 +5091,7 @@
         }
       },
       "53": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5101,7 +5101,7 @@
         }
       },
       "54": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...클라우스.",
         "bgm": "off",
         "ImgList":{
@@ -5112,7 +5112,7 @@
         }
       },
       "55": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...왜 그러지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5122,7 +5122,7 @@
         }
       },
       "56": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".......대련하자. 잠깐이면 돼.",
         "bgm": "sound\\bgm\\wishstone_Awakening.ogg",
         "ImgList":{
@@ -5133,7 +5133,7 @@
         }
       },
       "57": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "갑자기 무슨 헛소리지?<br>방금 마력을 너무 많이 썼다는 녀석이, 대련은 왜.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5143,7 +5143,7 @@
         }
       },
       "58": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "검만 써도 되잖아.<br>평소처럼 한 번만.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5153,7 +5153,7 @@
         }
       },
       "59": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5163,7 +5163,7 @@
         }
       },
       "60": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "너랑 대련할 때는 다른 생각을 할 겨를이 없거든.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5173,7 +5173,7 @@
         }
       },
       "61": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".....잠깐이라도 그러고 싶어서.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5183,7 +5183,7 @@
         }
       },
       "62": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".............싫다면.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_3_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5193,11 +5193,11 @@
         }
       },
       "63": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "왜 꼭 나여야 하지?<br>검을 맞댈 상대라면 학교에 널렸어."
       },
       "64": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...네가 정령 각인자니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5207,7 +5207,7 @@
         }
       },
       "65": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "너는 강해. 나는 네가 부러워. 너보다 강해지고 싶어.<br>아니, 그렇지만... 단순히 강해지는 것만으론 부족해...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_blank2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5217,7 +5217,7 @@
         }
       },
       "66": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "말해줘, 클라우스. 넌... 어떻게 괜찮을 수 있는 거야?<br>내가 찾고 있는 답을, 너는 알고 있는데....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5227,11 +5227,11 @@
         }
       },
       "67": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "나도 너처럼 흔들리지 않을 수 있으면 좋을 텐데..."
       },
       "68": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(....답? 무슨 소릴 하는 거지?)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5241,11 +5241,11 @@
         }
       },
       "69": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(아니, 그전에... 손이 떨리고 있군. 대체 뭘 불안해하고 있는 거지?<br>오늘따라 상태가 이상해.)"
       },
       "70": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...세라피스 노엘.<br>손끝도 못 가누는 놈이 무슨 대련을 한다는 거지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5255,7 +5255,7 @@
         }
       },
       "71": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "두 번은 말 안 한다. 돌아가서 쉬어.",
         "bgm": "off",
         "ImgList":{
@@ -5266,7 +5266,7 @@
         }
       },
       "72": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "......................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5276,7 +5276,7 @@
         }
       },
       "73": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "....알았어. 미안....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5286,7 +5286,7 @@
         }
       },
       "74": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....가겠다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5296,7 +5296,7 @@
         }
       },
       "75": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "..........응. 내일 봐.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5324,7 +5324,7 @@
         "sound": "sound\\wishstone_walk2.wav"
       },
       "79": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...................",
         "bgm": "sound\\bgm\\developer_2019_06_bgm.ogg",
         "ImgList":{
@@ -5335,11 +5335,11 @@
         }
       },
       "80": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "............"
       },
       "81": {
-        "name": "네레이드의 목소리",
+        "name": "涅瑞伊得斯的聲音",
         "text": ".....시오넬.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5349,7 +5349,7 @@
         }
       },
       "82": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........알고 있어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5369,7 +5369,7 @@
         }
       },
       "84": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(...주변이 지나치게 고요해. 공기도 건조하게 말라가고...<br>그리고 무엇보다....)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5379,7 +5379,7 @@
         }
       },
       "85": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(..........이 녀석.<br>날 죽이려 하는군.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5389,7 +5389,7 @@
         }
       },
       "86": {
-        "name": "세라피스의 목소리?",
+        "name": "塞拉比斯的聲音?",
         "text": "...클라우스.",
         "sound": "sound\\off",
         "ImgList":{
@@ -5403,11 +5403,11 @@
         "text": "발소리는 더욱 가까이 붙어왔다.<br>바로 뒤에서, '누군가'의 목소리가 들려왔다."
       },
       "88": {
-        "name": "세라피스의 목소리?",
+        "name": "塞拉比斯的聲音?",
         "text": "클라우스, 나... 못한 말이 있는데."
       },
       "89": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5431,7 +5431,7 @@
         "sound": "sound\\wishstone_Magic.wav"
       },
       "92": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(..........하나, 둘......)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5441,7 +5441,7 @@
         }
       },
       "93": {
-        "name": "세라피스의 목소리?",
+        "name": "塞拉比斯的聲音?",
         "text": "클라우스?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -5461,7 +5461,7 @@
         "bgm": "sound\\bgm\\assault_raid_giga_zichronium.ogg"
       },
       "96": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....!!!!!!"
       },
       "97": {
@@ -5489,11 +5489,11 @@
         "text": "그것은 분명 세라피스의 몸이었으나, 이 일그러지고 뒤틀린 모습을─<br>─세라피스라고 할 수 있나?"
       },
       "104": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....넌 세라피스가 아니군."
       },
       "105": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "하급 정령 따위의 파장과는 다르다.<br>누구지. 정체를 밝혀."
       },
       "106": {
@@ -5505,16 +5505,16 @@
         "text": "그릇째 바싹 태워주는 것도 나쁘지 않겠군. 크크크크크..."
       },
       "108": {
-        "name": "네레이드의 목소리",
+        "name": "涅瑞伊得斯的聲音",
         "text": "물러서, 시오넬.<br>저 불길에 닿지 마라. 위험한 존재다.",
         "background": "gui3/2026_PreWinter/StoryContents/bg047.png"
       },
       "109": {
-        "name": "네레이드의 목소리",
+        "name": "涅瑞伊得斯的聲音",
         "text": "......테리온. 저 자가 왜 여기에 있는 거지."
       },
       "110": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "테리온....? 그런 이름은 들어본 적 없는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5524,7 +5524,7 @@
         }
       },
       "111": {
-        "name": "네레이드의 목소리",
+        "name": "涅瑞伊得斯的聲音",
         "text": "당연하겠지. 인간의 역사에선 진작 잊힌 이름이니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5534,11 +5534,11 @@
         }
       },
       "112": {
-        "name": "네레이드의 목소리",
+        "name": "涅瑞伊得斯的聲音",
         "text": "그는... 나와 같은 시대를 살았던....<br>'태양'의 정령이다."
       },
       "113": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(.....태양? 그런 정령이 어째서 세라피스의 몸 안에.....)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5548,15 +5548,15 @@
         }
       },
       "114": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....세라피스도 나와 같은 정령 각인자인가?"
       },
       "115": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "그렇지만, 저 모습은 대체....."
       },
       "116": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "네레이드... 껍데기의 몸 안에서 다 듣고 있나 보군.<br>크흐흐흐흐....",
         "background": "gui3/2026_PreWinter/StoryContents/bg053.png",
         "ImgList":{
@@ -5567,19 +5567,19 @@
         }
       },
       "117": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "이 쓰레기 같은 몸에 각인된 모든 순간 중 가장 만족스러운 순간이다."
       },
       "118": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "설마 여기서 네레이드, 너를 만날 줄이야...."
       },
       "119": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "아아, 어쩐지 이상하다 했어.<br>이 껍데기가 네놈 근처에만 얼씬거리면, 내 안의 불길이 미친 듯이 들끓었거든."
       },
       "120": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "네 바다 냄새가 이렇게나 코를 찌르는데....<br>어떻게 가만히 잠들어 있을 수 있겠나! 크하하핫!!!",
         "sound": "sound\\wishstone_effect1.wav"
       },
@@ -5592,14 +5592,14 @@
         "text": "테리온이 손을 뻗자, 바닥의 잔디가 순식간에 재로 변하며<br>시뻘건 불기둥이 솟구쳤다."
       },
       "123": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "칫....!!"
       },
       "124": {
         "text": "시오넬은 반사적으로 몸을 날려 거리를 벌렸다.<br>스쳐 지나간 열기만으로도 셔츠 끝단이 까맣게 그을렸다."
       },
       "125": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "크하핫! 도망치는 거냐?<br>꼬리를 말고 도망치는 살쾡이 같군, 그래!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5609,7 +5609,7 @@
         }
       },
       "126": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "나를 즐겁게 해 줘야지. 응?<br>이 태양의 정령이 모처럼 힘을 발휘해 주는데 말이야, 하하하하!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5619,7 +5619,7 @@
         }
       },
       "127": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "짖어대는 꼴이 짐승이나 다름없군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5629,7 +5629,7 @@
         }
       },
       "128": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "네레이드.",
         "sound": "sound\\wishstone_Magic.wav",
         "ImgList":{
@@ -5669,7 +5669,7 @@
         "text": "물과 불이 맞닿으며 수증기가 터져 나왔다.<br>그러나, 총알은 모두 테리온의 급소를 비껴가 화염에 흩어질 뿐이었다."
       },
       "134": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "크핫!!! 죄다 빗맞히는군!! 이게 사관학교 수석의 사격 실력이냐?<br>한심하군, 애송이!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5679,7 +5679,7 @@
         }
       },
       "135": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "아니면..... 겁나나?<br>이 껍데기의 몸에 맞췄다가, 세라피스가 죽어버리기라도 할까 봐?<br>크하하핫!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -5690,7 +5690,7 @@
         }
       },
       "136": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..........입 닥쳐.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5700,7 +5700,7 @@
         }
       },
       "137": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "....시오넬. 지금 다른 생각을 할 때가 아니다.<br>어설프게 봐주며 싸웠다간, 네 몸이 먼저 불타버릴 거야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5710,7 +5710,7 @@
         }
       },
       "138": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...누가 봐준다고 했나.<br>쓸데없는 시체를 만들기 싫을 뿐이다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5720,7 +5720,7 @@
         }
       },
       "139": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "내 목숨 걱정은 접어두지.<br>패배 따위, 처음부터 계산에 없다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5730,7 +5730,7 @@
         }
       },
       "140": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "....말은 잘하는군.<br>빈틈 보이지 마, 시오넬.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5753,7 +5753,7 @@
         "text": "테리온의 손끝에서 뻗어 나온 거대한 화염이<br>한 번 더 대지를 덮치며 시오넬의 코앞까지 다가왔다."
       },
       "143": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "네레이드, 언제까지 이놈한테만 맡겨둘 셈이지?<br>어서 모습을 드러내라고!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5763,7 +5763,7 @@
         }
       },
       "144": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(....망설임 따위로 패배할 생각은 없다.<br>기회를 틈타, 제압만 한다면....!)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5773,7 +5773,7 @@
         }
       },
       "145": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "생각이 많군, 애송이.<br>그럼, 네 정령을 품은 채로 불태워주도록 할까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5797,7 +5797,7 @@
         "sound": "sound\\wishstone_ice.wav"
       },
       "148": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "......크윽..?! 이건...!!!"
       },
       "149": {
@@ -5808,7 +5808,7 @@
         "text": "불길이 순식간에 식으며 냉기와 열기가 충돌한다.<br>테리온은 괴로운 듯 거친 숨을 몰아쉬며 허리를 숙였다."
       },
       "151": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "쿨럭...!!! 젠장, 이 빌어먹을 껍데기가!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5818,7 +5818,7 @@
         }
       },
       "152": {
-        "name": "(회상) 세라피스",
+        "name": "(回憶) 塞拉比斯",
         "text": "'정령을 품은 네가, 어떻게 너로서 존재할 수 있는지.'",
         "background": "gui3/2026_PreWinter/StoryContents/bg037.png",
         "ImgList":{
@@ -5829,7 +5829,7 @@
         }
       },
       "153": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(....그런 뜻이었나.)",
         "background": "gui3/2026_PreWinter/StoryContents/bg047.png",
         "ImgList":{
@@ -5840,7 +5840,7 @@
         }
       },
       "154": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(아니, 감상에 젖을 시간은 없다. 지금이 기회다.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5859,7 +5859,7 @@
         }
       },
       "156": {
-        "name": "테리온",
+        "name": "特里昂",
         "text": "크억... 으윽.....!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"th_angry_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5878,7 +5878,7 @@
         }
       },
       "158": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "........큭....!!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_damaged2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5915,7 +5915,7 @@
         "text": "개머리판으로 정확히 테리온의 명치를 타격했다."
       },
       "163": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "어이. 남의 몸에 기생하는 주제에, 이제 그만 돌려주지 그래.",
         "background": "gui3/2026_PreWinter/StoryContents/bg056.png",
         "ImgList":{
@@ -5933,7 +5933,7 @@
         "text": "주위를 집어삼킬 것 같던 화염도 서서히 걷어지며<br>잿빛의 잔디와 매캐한 탄내만 남긴 채 고요만이 남았다."
       },
       "166": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "하아.... 윽...... 젠장.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_damaged2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5956,11 +5956,11 @@
         "sound": "sound\\wishstone_Magic.wav"
       },
       "169": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "........으, 음....... 클라, 우스....."
       },
       "170": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -5970,7 +5970,7 @@
         }
       },
       "171": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".....태양의 힘 따위.... 내가 감당할 수 없게 되면.....<br>그때는.........",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -5980,7 +5980,7 @@
         }
       },
       "172": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".......싫어.... 누군가를 다치게 하고 싶지..... 않..."
       },
       "173": {
@@ -6000,7 +6000,7 @@
         "bgm": "sound\\bgm\\wishstone_adreamworld.ogg"
       },
       "2": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........윽... 크윽.......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_damaged2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6019,11 +6019,11 @@
         }
       },
       "4": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "........시오넬. 가볍게 넘길 일이 아니야."
       },
       "5": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............시끄럽군.<br>어떤 미친놈이 널 노리느라 나까지 피해를 입었는데 말이지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_damaged", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6033,7 +6033,7 @@
         }
       },
       "6": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "그러니까 하는 말이다. 놈의 불길은 내게도 치명적이야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_damaged_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6043,19 +6043,19 @@
         }
       },
       "7": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "놈은 내 마력 파장에 반응하고 있어.<br>세라피스가 널 마주할 때마다 언제 또 튀어나올지 몰라."
       },
       "8": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "계약이 불안정한 상태에선, 각인자의 몸과 정신이 약해질수록<br>정령이 자아를 잠식하기 쉽지."
       },
       "9": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "....시오넬.<br>더 늦기 전에 학교에 알리든가, 왕실에 보고해."
       },
       "10": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...글쎄. 그게 좋은 방법은 아니어 보이는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6065,7 +6065,7 @@
         }
       },
       "11": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "뭐?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6075,7 +6075,7 @@
         }
       },
       "12": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "학교에 보고하면 거기서 끝날 것 같나?<br>우리 왕실이 썩어있는 건 너도 잘 알 텐데.<br>네레이드 급의 거물이 왕자도 아닌, 일개 사관학교 생도의 몸에 있단 걸 알면...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6085,7 +6085,7 @@
         }
       },
       "13": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "딱 이용해먹기 좋겠군.<br>시오넬 클라우스의 저격용으로.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6095,7 +6095,7 @@
         }
       },
       "14": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "...그럼 적어도 그 아이는 알아야 하지 않겠나.<br>제 몸으로 무슨 일이 벌어졌는지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling4_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6105,7 +6105,7 @@
         }
       },
       "15": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "네 입으로 말했다. 각인자의 정신이 흔들릴수록 정령이 몸을 빼앗기 쉽다고.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6115,7 +6115,7 @@
         }
       },
       "16": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "생판 모르는 남도 구하겠답시고 마력을 다 쓰는 놈이다.<br>그런데, 자신의 손으로 날 다치게 했다는 걸 알면?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6125,11 +6125,11 @@
         }
       },
       "17": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "제 탓을 하며 정신이 약해지겠지.<br>오늘처럼."
       },
       "18": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "..........",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6139,7 +6139,7 @@
         }
       },
       "19": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "어차피 네 마력 파장에 반응하는 거라면.....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6149,7 +6149,7 @@
         }
       },
       "20": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....나만 녀석에게서 멀어지면 된다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6159,7 +6159,7 @@
         }
       },
       "21": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "시오넬.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6169,7 +6169,7 @@
         }
       },
       "22": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "만약 다른 생도에게까지 손을 뻗는다면...<br>그땐 나도 내버려두지 않아.<br>그렇지만... 당장은 나만 노리는 거니까.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6179,7 +6179,7 @@
         }
       },
       "23": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "........정말 그거면 되겠어?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6189,7 +6189,7 @@
         }
       },
       "24": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...안될 게 뭐가 있지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6199,7 +6199,7 @@
         }
       },
       "25": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "다시 제자리로 돌아가는 것뿐이야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6209,7 +6209,7 @@
         }
       },
       "26": {
-        "name": "네레이드",
+        "name": "涅瑞伊得斯",
         "text": "...........네 맘대로 해, 시오넬.<br>단, 우리에게 치명적인 순간이 오면 네 의사와 상관없이 내가 나선다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6219,7 +6219,7 @@
         }
       },
       "27": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6240,7 +6240,7 @@
         }
       },
       "29": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(...어제저녁 이후로 기억이 잘 안 나네...<br>정신 차려보니 기숙사던데....)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6250,11 +6250,11 @@
         }
       },
       "30": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(.....나 뭔가 이상한 짓 한 건 아니겠지.)"
       },
       "31": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".........",
         "sound": "sound\\wishstone_walk1.wav",
         "ImgList":{
@@ -6265,7 +6265,7 @@
         }
       },
       "32": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "아, 클라우스!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6275,7 +6275,7 @@
         }
       },
       "33": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "안녕. 좋은 아침이네.<br>저, 혹시 어제....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6285,7 +6285,7 @@
         }
       },
       "34": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "......비켜.",
         "sound": "sound\\wishstone_clothes.wav",
         "ImgList":{
@@ -6296,7 +6296,7 @@
         }
       },
       "35": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "......어? 클라우스?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_uniform_embarrassed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6306,7 +6306,7 @@
         }
       },
       "36": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "................................",
         "sound": "sound\\wishstone_walk1.wav"
       },
@@ -6328,7 +6328,7 @@
         "background": "gui3/2026_PreWinter/StoryContents/bg032.png"
       },
       "40": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "............",
         "background": "gui3/2026_PreWinter/StoryContents/bg031.png",
         "ImgList":{
@@ -6364,7 +6364,7 @@
         "background": "gui3/2026_PreWinter/StoryContents/bg022.png"
       },
       "45": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "....클라우스. 잠깐만.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6384,7 +6384,7 @@
         }
       },
       "47": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "윽....!!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_damaged2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6409,7 +6409,7 @@
         "text": "세라피스는 고통스러워하는 시오넬을 보고 재빨리 손을 뗐다."
       },
       "51": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".....클라우스.. 또 다친 거야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6419,7 +6419,7 @@
         }
       },
       "52": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "..........별거 아닌 상처다.<br>이만 가겠다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6429,7 +6429,7 @@
         }
       },
       "53": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "미안하지만, 오늘은 그냥 못 보내.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6439,11 +6439,11 @@
         }
       },
       "54": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "클라우스, 너... 지난주에도 붕대 감고 있었잖아.<br>애들한테 들었어. 야간 훈련하다 굴러서... 타박상을 입었다고."
       },
       "55": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "사실이다만, 뭐가 문제지.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6453,7 +6453,7 @@
         }
       },
       "56": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "너, 그렇게 자주 다치는 사람 아니잖아. 이상하잖아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_blank", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6463,7 +6463,7 @@
         }
       },
       "57": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "이상한 건 없다.<br>이상하다 해도, 너와 무슨 상관이야.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_blank_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6473,7 +6473,7 @@
         }
       },
       "58": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "상관있어!!!",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
@@ -6484,7 +6484,7 @@
         }
       },
       "59": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...............",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6494,7 +6494,7 @@
         }
       },
       "60": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".......나.... 이상하게 요즘......<br>내가 피곤해서 일찍 잠들거나, 기억이 흐릿했던 다음 날이면.....<br>네가 다쳐서 나타나.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6504,7 +6504,7 @@
         }
       },
       "61": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...........",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6514,7 +6514,7 @@
         }
       },
       "62": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "말해줘, 클라우스. 그 상처........",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6524,7 +6524,7 @@
         }
       },
       "63": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "................정말 훈련하다 다친 '타박상', 맞아?"
       },
       "64": {
@@ -6537,7 +6537,7 @@
         }
       },
       "65": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "....소매, 걷어 봐.<br>진짜 훈련하다 다친 거면 보여줄 수 있잖아.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6547,7 +6547,7 @@
         }
       },
       "66": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "나도 한 번만 확인하면...."
       },
       "67": {
@@ -6563,7 +6563,7 @@
         "text": "그러나, 세라피스의 손이 소매에 닿기 전에<br>시오넬은 그의 손을 매몰차게 쳐내며 싸늘하게 내려다보았다."
       },
       "69": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "타박상이라고 했다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6573,7 +6573,7 @@
         }
       },
       "70": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...내가, 상처 낸 거... 아니야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6583,7 +6583,7 @@
         }
       },
       "71": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "........아까부터 무슨 소릴 하는지 모르겠군.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6593,7 +6593,7 @@
         }
       },
       "72": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "내가 네놈 따위에게 다칠만큼 약해 빠지지 않았다는 건, 네가 더 잘 알 텐데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6603,11 +6603,11 @@
         }
       },
       "73": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "남의 몸에 주제넘게 신경 꺼."
       },
       "74": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...그렇지...? 클라우스가 그럴 리 없지...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6617,7 +6617,7 @@
         }
       },
       "75": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "....그럼, 하나만 확실히 해줘.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6627,7 +6627,7 @@
         }
       },
       "76": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "나 때문이 아니라면, 왜 날 피하는 거야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6637,11 +6637,11 @@
         }
       },
       "77": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "...혹시 내가 너무 귀찮게 굴었어?<br>그런 거라면 앞으로 조심할게. 싫다는 건 안 할게."
       },
       "78": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "그러니까... 정말 내가 싫어진 거라면, 그냥 그렇게 말해줘.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6660,7 +6660,7 @@
         }
       },
       "80": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(...........하. 젠장. 골치 아파 죽겠군. 어쩌다 이런 놈이 꼬인 거지.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6670,7 +6670,7 @@
         }
       },
       "81": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(녀석과 가까워져선 안 된다. 이게 최선이다.<br>그냥 싫다고 한 마디만 해버리면 그만이다....)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6680,7 +6680,7 @@
         }
       },
       "82": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "........................세라피스 노엘.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6690,7 +6690,7 @@
         }
       },
       "83": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "...하아. 그래. 네가 짜증 나. 시도 때도 없이 달라붙는 것도 귀찮군.<br>앞으로도 너와 친구가 될 마음 따윈 없다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6700,7 +6700,7 @@
         }
       },
       "84": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": ".........그렇구나. 내가 싫구나.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6710,7 +6710,7 @@
         }
       },
       "85": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "....싫다고 한 적은 없다.",
         "bgm": "off",
         "ImgList":{
@@ -6721,7 +6721,7 @@
         }
       },
       "86": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "응? 어....?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6731,7 +6731,7 @@
         }
       },
       "87": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": ".....너무 가까이 다가오지만 마.",
         "bgm": "sound\\bgm\\park\\bgm_2026 FrostFlower Isle_01.ogg",
         "ImgList":{
@@ -6742,7 +6742,7 @@
         }
       },
       "88": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "정말...? 나 싫어서 피한 거 아니었어?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6752,7 +6752,7 @@
         }
       },
       "89": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "하아. 두 번 말하게 하지 않았으면 좋겠는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6762,7 +6762,7 @@
         }
       },
       "90": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "......그럼 내일은 인사해도 돼? 대련도 해도 돼?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6772,7 +6772,7 @@
         }
       },
       "91": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "하나를 허락하면 꼭 둘을 요구하는군.<br>대련은 안 돼.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_crying2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6782,7 +6782,7 @@
         }
       },
       "92": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "그럼 인사는 되는 거네.<br>하하, 알았어.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6792,7 +6792,7 @@
         }
       },
       "93": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "(......하아.. 고작 거짓말 한 마디를 못 해서 고생이로군.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6802,7 +6802,7 @@
         }
       },
       "94": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "응? 무슨 생각 해, 클라우스?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_smiling2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6812,7 +6812,7 @@
         }
       },
       "95": {
-        "name": "시오넬",
+        "name": "斯奧萊爾",
         "text": "신경 끄라고 했다.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_smiling2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6822,7 +6822,7 @@
         }
       },
       "96": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "그래, 그래. 하하하!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_4", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6845,15 +6845,15 @@
         "text": "그리고 세라피스는, 그 말을 믿었다."
       },
       "99": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "「클라우스. 그때 그냥 내가 싫다고 해주지 그랬어.」"
       },
       "100": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "「그럼 나도 널 상처 입히지 않았을지도 모르잖아.」"
       },
       "101": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "「내가 가장 혐오하는 내 안의 괴물이 널 다치게 하는데,<br>나는 그것도 모르고 네 곁을 서성거렸잖아. 바보같이.」"
       },
       "102": {
@@ -6861,7 +6861,7 @@
         "background": "gui3/2026_PreWinter/StoryContents/bg030.png"
       },
       "103": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(...특수재난구호대... 힘든 건 많지만 점점 적응도 되어가는 것 같고.)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_embarrassed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6871,11 +6871,11 @@
         }
       },
       "104": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(클라우스랑 헤어진 건 아쉽지만...<br>하고 싶은 일을 하러 온 거니까, 열심히 해봐야지.)"
       },
       "105": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(아, 생각난 김에 안부 편지라도 써볼까?)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6885,7 +6885,7 @@
         }
       },
       "106": {
-        "name": "동료",
+        "name": "同袍",
         "text": "여, 세라피스. 웬 편지? 오, 수신인이... 시오넬 왕자한테 쓰네.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_laugh_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6895,7 +6895,7 @@
         }
       },
       "107": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "아, 응. 편지하기로 했거든.<br>너도 안부 전해줄까?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6905,7 +6905,7 @@
         }
       },
       "108": {
-        "name": "동료",
+        "name": "同袍",
         "text": "아냐, 됐어.<br>그러고 보니, 걔 팔은 요즘 괜찮아?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6915,7 +6915,7 @@
         }
       },
       "109": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "응? 무슨 말이야?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6925,7 +6925,7 @@
         }
       },
       "110": {
-        "name": "동료",
+        "name": "同袍",
         "text": "걔 자주 다쳤었잖아.<br>나 의무실 당번 설 때마다 화상 연고 내줬는데.",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6935,7 +6935,7 @@
         }
       },
       "111": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "..........잠깐만. 뭐라고?<br>...화상?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -6945,7 +6945,7 @@
         }
       },
       "112": {
-        "name": "동료",
+        "name": "同袍",
         "text": "어? 너 몰랐냐? 시오넬이랑 같이 다닌 거 아니었어?",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sn_angry2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -6970,11 +6970,11 @@
         "text": "「클라우스, 잘 지내?」"
       },
       "116": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(......타박상이라며, 클라우스.)"
       },
       "117": {
-        "name": "세라피스",
+        "name": "塞拉比斯",
         "text": "(.......나는 그냥, 그 말을 믿고 싶었나 봐.)"
       },
       "118": {
