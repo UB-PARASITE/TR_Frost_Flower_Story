@@ -2,8 +2,8 @@
   "name": "FrostFlower4",
   "episode": "Episode.4",
   "episode_image": { "image":"gui3/2026_PreWinter/StoryContents/StoryContents_EpImg01.png", "rect":{"x":0, "y":402, "x1":335, "y1":401} },
-  "episode_title": "태양이 들지 않는 곳",
-  "chapter_title": "안개 너머로@[외전] 완치일 미정@[SIDE] 서리나무에 걸어 둔 소원은@수석과 차석, 태양의 거리(1)@수석과 차석, 태양의 거리(2)",
+  "episode_title": "陽光照射不到的地方",
+  "chapter_title": "霧的彼端@[番外] 未定的康復日期@[SIDE] 懸掛霜樹上的願望@首席與次席，太陽的距離 (1)@首席與次席，太陽的距離 (2)",
   "chapter_tooltip": [
 	"2026년 12월 16일 점검 후부터 ~ 2026년 12월 30일 점검 전까지 기간 내 접속 시<br><color=ffcc00>서리꽃 메모리 스톤 IV</color>를 획득할 수 있습니다.",
 	"2026년 12월 20일 ~ 2026년 12월 30일 점검 전까지 기간 내 접속 시<br><color=ffcc00>서리꽃 메모리 스톤 IV</color>를 획득할 수 있습니다.",
