@@ -5525,7 +5525,7 @@
       },
       "111": {
         "name": "涅瑞伊得斯的聲音",
-        "text": "那是正常的。畢竟那已經是早已被人類歷史所遺忘的名字。",
+        "text": "那是正常的。畢竟那是早就被人類歷史所遺忘的名字。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
