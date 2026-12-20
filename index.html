@@ -710,7 +710,7 @@ function buildBranchRoute(choice){
   return [...prefix,...branch,...mainline];
 }
 function getChapterPassword(index){
-  if(selectedEpisode===4)return 'FrostFlower4';
+  if(selectedEpisode===4&&index!==0)return 'FrostFlower4';
   return '';
 }
 function chapterUnlockKey(index){return String(selectedEpisode)+':'+String(index)}
