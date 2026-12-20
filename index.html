@@ -178,7 +178,7 @@ const EXTRA_STORY_2_VIDEO_URL='https://www.youtube-nocookie.com/embed/0rRBFZUBwf
 const UNLOCKED_CHAPTERS=new Set();
 const UNLOCKED_PASSWORDS=new Set();
 const CHAPTER_PASSWORD_RULES=[
-  {episode:4,password:'FrostFlower4',isLocked:index=>index!==0}
+  {episode:4,password:'FrostFlower4',isLocked:index=>index>1}
 ];
 let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
