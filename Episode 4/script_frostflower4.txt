@@ -16,7 +16,7 @@
     {
       "1": {
         "name": "賽莉亞",
-        "text": "아~ 정말. 이 거리는 사람이 왜 이렇게 많은 거야?<br>사람에 치여 다니는 것 같네.",
+        "text": "啊～真是的。這條街怎麼會有這麼多人啊？<br>簡直像是一直被人群擠著前進一樣呢。",
         "background": "gui3/2026_PreWinter/StoryContents/bg027.png",
         "bgm": "sound\\bgm\\park\\bgm-park_winter.ogg",
         "ImgList":{
@@ -28,7 +28,7 @@
       },
       "2": {
         "name": "席德",
-        "text": "성탄절 축제라 이쪽으로 인파가 다 모였나 봐.<br>빙도의 크리스마스라니. 로맨틱하네.",
+        "text": "看來是因為聖誕節慶典，人潮全都聚集到這裡來呢。<br>冰島的聖誕節啊。真浪漫。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -38,7 +38,7 @@
       },
       "3": {
         "name": "斯奧萊爾",
-        "text": "나도 소란스러운 건 질색이지만, 어쩔 수 없지 않나.<br>마을 외곽 쪽으론 경비가 깔렸어.",
+        "text": "我也很討厭吵鬧，但也沒辦法。<br>村莊外圍已經部署警備人員了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -48,7 +48,7 @@
       },
       "4": {
         "name": "斯奧萊爾",
-        "text": "이럴 땐 차라리 인파에 섞여 지나가는 편이 안전하다.<br>...눈에 띄는 행동을 하거나 소란만 피우지 않는다면.",
+        "text": "像這樣混在人群裡反而比較安全。<br>...要是不做出引人注目的騷動的話就是了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -58,7 +58,7 @@
       },
       "5": {
         "name": "納魯西斯",
-        "text": "오우, 시오넬 왕자? 왜 날 쳐다보고 있어?",
+        "text": "Oh，斯奧萊爾王子？為甚麼一直看著我？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -68,7 +68,7 @@
       },
       "6": {
         "name": "納魯西斯",
-        "text": "내 매력에 빠지기라도 한 건가? 하하하하!!",
+        "text": "該不會是被我的魅力迷住了吧？哈哈哈哈！！",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_provoke_3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -90,7 +90,7 @@
       },
       "8": {
         "name": "微笑伊林斯",
-        "text": "등잔 밑이 어두운 걸 이용하는 건 나쁘지 않군요.<br>다만....",
+        "text": "利用大隱隱於市這一點倒也不錯。<br>但是...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -100,7 +100,7 @@
       },
       "9": {
         "name": "微笑伊林斯",
-        "text": "...여기로 가면 되는 게 확실한 건가, 나르시스?<br>이쪽에 숲이 있다며.",
+        "text": "...確定是走這邊嗎，納魯西斯？<br>確實說過這附近有森林呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -110,7 +110,7 @@
       },
       "10": {
         "name": "納魯西斯",
-        "text": "이 나르시스만 믿으라고~!<br>2.0 시력으로 똑똑히 봤으니까!!!",
+        "text": "相信我納魯西斯就對了～！<br>我可是用2.0的視力看得一清二楚喔！！！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_wink_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -120,7 +120,7 @@
       },
       "11": {
         "name": "賽莉亞",
-        "text": "나르 좀 믿어 줘. 왜 그렇게 의심이 많아?",
+        "text": "多信任一些納魯嘛。怎麼疑心病那麼重啊？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_wink_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"ce_smiling2_sweat", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -130,7 +130,7 @@
       },
       "12": {
         "name": "納魯西斯",
-        "text": "셀리아!!!!!!!!!",
+        "text": "賽莉亞！！！！！！！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -141,7 +141,7 @@
       },
       "13": {
         "name": "斯奧萊爾",
-        "text": "...소란은 금지라고 했을 텐데.",
+        "text": "...不是說過別引人注目嗎。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -150,7 +150,7 @@
         }
       },
       "14": {
-        "text": "덜그럭, 덜그럭... 덜그럭, 덜그럭...",
+        "text": "喀啦，喀啦... 喀啦，喀啦...",
         "sound": "sound\\wishstone_chariot.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -161,7 +161,7 @@
       },
       "15": {
         "name": "席德",
-        "text": "음, 역시 관광도시라 그런가....<br>물품을 운송하는 마차가 많이 지나가네.",
+        "text": "嗯，果然因為是觀光城鎮嗎...<br>經過的貨運馬車還真多呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -181,7 +181,7 @@
       },
       "17": {
         "name": "斯奧萊爾",
-        "text": "왜 그러지, 시그문드.",
+        "text": "怎麼了，席格蒙德。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -191,7 +191,7 @@
       },
       "18": {
         "name": "席德",
-        "text": "아니, 방금 지나간 마차 말이야.<br>보통 운송 마차는 상가나 선착장으로 가야 하는데...",
+        "text": "不，在說剛才經過的馬車而已。<br>一般的貨運馬車應該是要前往商店街或者碼頭才對...",
         "sound": "sound\\off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -202,7 +202,7 @@
       },
       "19": {
         "name": "席德",
-        "text": "그쪽이랑은 전혀 반대 방향인 것 같아서.",
+        "text": "但它的方向似乎完全相反呢。",
         "bgm": "off",
         "sound": "sound\\wishstone_unrest.wav",
         "ImgList":{
@@ -214,7 +214,7 @@
       },
       "20": {
         "name": "斯奧萊爾",
-        "text": "...................반대 방향?",
+        "text": "..................相反方向？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -224,7 +224,7 @@
       },
       "21": {
         "name": "微笑伊林斯",
-        "text": "관광도시는 마을 전체가 상업 지구이기도 하니까요.<br>워낙 지나다니는 마차가 많기도 하고.",
+        "text": "畢竟整座觀光城鎮都算是商業區嘛。<br>而且來往的馬車本來就很多。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"sd_provoke_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -234,7 +234,7 @@
       },
       "22": {
         "name": "席德",
-        "text": "그것도 그러네.<br>뭐, 일단 나르시스가 얘기한 숲으로 가보자.",
+        "text": "說得也是呢。<br>嘛，總之先去納魯西斯說的森林看看吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -243,7 +243,7 @@
         }
       },
       "23": {
-        "text": "잠시 후, 어느 숲.",
+        "text": "稍後，某座森林。",
         "background": "gui3/2026_PreWinter/StoryContents/bg049.png",
         "bgm": "sound\\bgm\\hide_n_seek_dimension_arcade.ogg",
         "ImgList":{
@@ -255,7 +255,7 @@
       },
       "24": {
         "name": "賽莉亞",
-        "text": "그러니까... 숲에 도착하긴 했는데....",
+        "text": "所以... 我們已經到了嗎...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -265,7 +265,7 @@
       },
       "25": {
         "name": "賽莉亞",
-        "text": "이상하네, 나르. 위에선 이 숲 너머로 탑이 보였다고 했지?<br>여기선 안개조차 안 보이는데.",
+        "text": "好怪啊，納魯。你不是說從上面看得到森林另一邊的塔嗎？<br>這裡連霧都沒有呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"ce_crying3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -275,7 +275,7 @@
       },
       "26": {
         "name": "納魯西斯",
-        "text": "대체 어디로 간 거지?!<br>탑 자식...! 이 나르시스를 마주하기가 쑥스러워서 숨어버린 거냐?!",
+        "text": "到底跑去哪裡了呢？！<br>那座塔...！該不會是因為看到我納魯西斯會害羞，所以躲起來了吧？！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_angry2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -286,7 +286,7 @@
       },
       "27": {
         "name": "賽莉亞",
-        "text": "...그건 아닌 것 같은데~",
+        "text": "...不會是這樣吧～",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_angry2_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -297,7 +297,7 @@
       },
       "28": {
         "name": "斯奧萊爾",
-        "text": "...나르시스는 제대로 안내했다.",
+        "text": "...納魯西斯確實沒帶錯路。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -307,7 +307,7 @@
       },
       "29": {
         "name": "斯奧萊爾",
-        "text": "안개와 탑이 보이지 않는 건...<br>술식으로 가려져 있기 때문이겠지.",
+        "text": "看不見霧和塔...<br>大概是被術式隱藏起來了吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -317,7 +317,7 @@
       },
       "30": {
         "name": "微笑伊林斯",
-        "text": "흐음~ 그러고 보니 겉보기엔 멀쩡한데....<br>이거, 이거. 마력 냄새가 진동을 하는군.",
+        "text": "哼嗯～這樣說，看起來倒沒甚麼怪的...<br>哎呀，哎呀。這裡可是充斥著濃濃的魔力呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -327,7 +327,7 @@
       },
       "31": {
         "name": "納魯西斯",
-        "text": "그럼 이 나르시스가 먼저 숲에 들어가서 살펴보고 올까?",
+        "text": "那麼，就讓我納魯西斯先進森林裡調查一圈後再回來吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"ns_laugh2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -337,7 +337,7 @@
       },
       "32": {
         "name": "微笑伊林斯",
-        "text": "아아~ 그래. 대신 희생해 주라.<br>여기 길 잃기 딱 좋아 보여서.",
+        "text": "啊啊～好吧。那就請你先犧牲一下了。<br>這裡看起來很容易迷路呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"ns_laugh2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -347,7 +347,7 @@
       },
       "33": {
         "name": "納魯西斯",
-        "text": "오케이!!! 모두를 위해 한 몸 바쳐.....",
+        "text": "OK！！！為了大家我甚麼都願意做......",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -358,7 +358,7 @@
       },
       "34": {
         "name": "賽莉亞",
-        "text": "나르시스? 그럴 땐 그냥 한 대 때려도 돼.",
+        "text": "納魯西斯？這種時候直接扁他一拳也沒關係哦。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"ce_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -368,7 +368,7 @@
       },
       "35": {
         "name": "席德",
-        "text": "그럼 숲에 동전을 한 닢씩 떨어뜨리면서 가는 건 어때?<br>헨젤과 그레텔처럼.",
+        "text": "那麼邊走邊丟硬幣怎麼樣？<br>跟《糖果屋》裡的漢賽爾和葛麗特一樣呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling5_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -378,7 +378,7 @@
       },
       "36": {
         "name": "微笑伊林斯",
-        "text": "크크크, 되돌아올 길은 만들 수 있겠군요.<br>새가 동전을 쪼아 먹진 않을 테니.",
+        "text": "顆顆顆，這樣就能知道回來的路了吧。<br>畢竟小鳥可不會吃硬幣呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -388,10 +388,10 @@
       },
       "37": {
         "name": "微笑伊林斯",
-        "text": "그렇지만...."
+        "text": "不過..."
       },
       "38": {
-        "text": "엘림스가 주머니에서 꺼낸 나침반이 계속해서 빙빙 돌고 있다.",
+        "text": "伊林斯從口袋裡拿出的指南針，正不停地胡亂打轉。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -401,7 +401,7 @@
       },
       "39": {
         "name": "微笑伊林斯",
-        "text": "어느 쪽으로 가면서 동전을 떨어뜨려야 할까요?<br>크크크크크크.",
+        "text": "丟硬幣之前，到底要向哪邊走呢？<br>顆顆顆顆顆顆。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -411,7 +411,7 @@
       },
       "40": {
         "name": "席德",
-        "text": "아~ 이런. 그럼 됐어.<br>소득 없는 투자는 안 하거든.",
+        "text": "啊～真是的。那還是算了。<br>我可不做沒有回報的投資喔。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -421,7 +421,7 @@
       },
       "41": {
         "name": "微笑伊林斯",
-        "text": "그래서, 시오넬 왕자님? 이 술식에 대해 아는 거 없습니까?<br>아까부터 거기 쭈구려 앉아서 뭐해요?",
+        "text": "那麼，斯奧萊爾王子？您知道這個術式嗎？<br>怎麼從剛才開始就蹲在那邊呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -431,7 +431,7 @@
       },
       "42": {
         "name": "斯奧萊爾",
-        "text": "...찾았군.",
+        "text": "...找到了。",
         "bgm": "off",
         "sound": "sound\\wishstone_unrest.wav",
         "ImgList":{
@@ -443,7 +443,7 @@
       },
       "43": {
         "name": "微笑伊林斯",
-        "text": ".....예?",
+        "text": "......嗯？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -453,7 +453,7 @@
       },
       "44": {
         "name": "斯奧萊爾",
-        "text": "...우리가 찾아야 할 건 탑이 아니다.<br>사람을 들이는 길이지.",
+        "text": "...要找的不是塔。<br>而是讓人進去的入口。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -462,7 +462,7 @@
         }
       },
       "45": {
-        "text": "시오넬이 발치의 눈을 걷어냈다.<br>나란히 패인 두 줄의 바큇자국이 숲 쪽으로 이어져 있었다.",
+        "text": "斯奧萊爾撥開腳邊的積雪。<br>兩道並排的轍跡，朝著森林深處延伸而去。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -472,7 +472,7 @@
       },
       "46": {
         "name": "斯奧萊爾",
-        "text": "시그문드. 아까 네가 본 마차.<br>어디로 갔었지?",
+        "text": "席格蒙德。剛才你看到的馬車。<br>向哪個方向去了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -482,7 +482,7 @@
       },
       "47": {
         "name": "席德",
-        "text": "...상가도 선착장도 아닌 쪽.<br>아. 이쪽이었구나.",
+        "text": "...不是商店街也不是碼頭。<br>啊。原來是來這邊了啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -492,7 +492,7 @@
       },
       "48": {
         "name": "賽莉亞",
-        "text": "그럼 그 마차가 감옥으로 들어갔다는 거야?<br>뒤에 죄수를 싣고?",
+        "text": "所以那馬車是進了監獄嗎？<br>而且還載著囚犯？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -501,7 +501,7 @@
         }
       },
       "49": {
-        "text": "덜그럭, 덜그럭.....",
+        "text": "喀啦，喀啦......",
         "sound": "sound\\wishstone_chariot.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -512,7 +512,7 @@
       },
       "50": {
         "name": "斯奧萊爾",
-        "text": "....그건, 지금 확인하겠다.<br>다들 숨어.",
+        "text": "...這一點，我現在親自確認。<br>先藏起來。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -521,7 +521,7 @@
         }
       },
       "51": {
-        "text": "일행은 재빨리 주변 나무들로 흩어져 몸을 숨겼다.",
+        "text": "所有人迅速散開，躲進周圍的樹木間隱藏身影。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -530,34 +530,34 @@
         }
       },
       "52": {
-        "text": "덜그럭, 덜그럭.....",
+        "text": "喀啦，喀啦......",
         "sound": "sound\\wishstone_chariot.wav"
       },
       "53": {
-        "text": "멀리서 천천히 마차가 다가왔다.<br>두 사람이 탑승한 마부석 뒤로, 커다란 천막으로 가린 짐칸이 있었다.",
+        "text": "馬車緩緩地從遠處駛來。<br>二人座的駕駛座後方，有一個用大型帆布遮蓋的貨廂。",
         "bgm": "sound\\bgm\\park\\bgm-horror-park-.ogg"
       },
       "54": {
-        "text": "마차는 숲의 입구에서 멈췄다.<br>마부가 마법석을 꺼내는 사이, 옆에 앉았던 남자가 뒤쪽 천막을 들췄다.",
+        "text": "馬車在森林入口停下來。<br>趁著車夫拿出魔法石的空檔，坐在旁邊的男人掀開後方的帆布。",
         "sound": "sound\\off"
       },
       "55": {
         "name": "男子",
-        "text": "다 왔다. 내릴 준비들 해."
+        "text": "都了。準備下車。"
       },
       "56": {
-        "text": "천막 너머 죄수복을 입은 사람들이 몸을 일으켰다.<br>남자는 안을 한 번 훑어보고 다시 천막을 내렸다."
+        "text": "帆布後方穿著囚犯服的人都站起來。<br>男人向裡面掃視後，又把帆布放下了。"
       },
       "57": {
-        "text": "우우웅-",
+        "text": "嗚嗚嗡—",
         "sound": "sound\\wishstone_Magic.wav"
       },
       "58": {
-        "text": "쥐고 있던 마법석에서 마력이 공명했다.<br>그러자 멀쩡하던 숲의 풍경이 일렁이며 그 너머로 좁은 길이 드러나기 시작했다."
+        "text": "手中的魔法石與大氣的魔力共鳴。<br>原本清晰的森林景色開始泛起漣漪，另一側的狹窄小路逐漸顯露出來。"
       },
       "59": {
         "name": "斯奧萊爾",
-        "text": "(....정말로, 아직 죄수를 받고 있었군.)",
+        "text": "(...果然，是在押送囚犯啊。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -567,7 +567,7 @@
       },
       "60": {
         "name": "微笑伊林斯",
-        "text": "...호오.. 술식이 풀리는 건가?",
+        "text": "...呵喔... 這樣就解開術式了嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -577,7 +577,7 @@
       },
       "61": {
         "name": "賽莉亞",
-        "text": "잠깐. 지금도 사람을 받고 있으면...<br>시오넬 왕자가 직접 접견을 요청할 순 없어?",
+        "text": "等下。既然現在是在交接...<br>斯奧萊爾王子不能親自申請會面嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -587,7 +587,7 @@
       },
       "62": {
         "name": "斯奧萊爾",
-        "text": "이미 동화나라에서부터 서신은 보냈다.<br>그러나 돌아오는 소식은 없었어.",
+        "text": "在童話王國的時候早就試過了。<br>但沒有任何回音。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -597,7 +597,7 @@
       },
       "63": {
         "name": "賽莉亞",
-        "text": "....정상적인 경로로 만나는 건 아예 불가능한 거구나.",
+        "text": "...看來不可能透過正常途徑會面呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -607,7 +607,7 @@
       },
       "64": {
         "name": "斯奧萊爾",
-        "text": "이젠 다른 선택지가 없다.<br>직접 확인하는 수밖에.",
+        "text": "已經沒有其他選擇了。<br>只能親自確認。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -617,7 +617,7 @@
       },
       "65": {
         "name": "微笑伊林斯",
-        "text": "...그 확인, 서두르는 게 좋겠는데요.<br>벌써 길이 닫히고 있습니다만?",
+        "text": "...那個確認，最好還是盡快進行比較好呢。<br>畢竟出入口快要關閉了喔？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -627,7 +627,7 @@
       },
       "66": {
         "name": "席德",
-        "text": "그럼 우리도 어서 들어가자.",
+        "text": "那我們也快點進去吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -636,7 +636,7 @@
         }
       },
       "67": {
-        "text": "일행은 마차를 따라 결계 안으로 들어갔다.",
+        "text": "一行人跟著馬車進入結界之中。",
         "background": "gui3/2026_PreWinter/StoryContents/bg050.png",
         "bgm": "off",
         "sound": "sound\\wishstone_run1.wav",
@@ -648,12 +648,12 @@
         }
       },
       "68": {
-        "text": "마차는 험한 숲길을 따라 천천히 나아가고 있었다.",
+        "text": "馬車沿著崎嶇的森林小徑慢慢前進。",
         "sound": "sound\\wishstone_chariot.wav"
       },
       "69": {
         "name": "席德",
-        "text": "어떻게든 무사히 술식은 통과한 것 같은데...",
+        "text": "雖然算是平安通過術式了沒錯...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -663,7 +663,7 @@
       },
       "70": {
         "name": "斯奧萊爾",
-        "text": "....길을 찾는 건 여기까지다.<br>이제 감옥 안으로 들어갈 차례군.",
+        "text": "...尋路就到此為止了。<br>接下來該進去了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -673,7 +673,7 @@
       },
       "71": {
         "name": "賽莉亞",
-        "text": "무슨 방법이라도 있어?",
+        "text": "有方法嗎？",
         "sound": "sound\\off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -684,7 +684,7 @@
       },
       "72": {
         "name": "斯奧萊爾",
-        "text": "..............탈취하겠다.",
+        "text": "...............強行奪取。",
         "bgm": "sound\\bgm\\rumble_bownavi_park.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_smiling3_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -695,7 +695,7 @@
       },
       "73": {
         "name": "賽莉亞",
-        "text": ".....응?! 마차 말이야?!",
+        "text": "......嗯？！是說馬車嗎？！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -706,7 +706,7 @@
       },
       "74": {
         "name": "微笑伊林斯",
-        "text": "...으흐음...?",
+        "text": "...嗯哼嗯...？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"ce_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -716,7 +716,7 @@
       },
       "75": {
         "name": "微笑伊林斯",
-        "text": "크하하하핫!!! 마침 다리도 아팠는데. 잘 됐군요.",
+        "text": "顆哈哈哈哈！！！正好我也走累了。真是太好了。",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -727,7 +727,7 @@
       },
       "76": {
         "name": "席德",
-        "text": "당장 뾰족한 방법이라도 있는 거야, 시오넬 왕자?",
+        "text": "現在有甚麼好點子嗎，斯奧萊爾王子？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -737,7 +737,7 @@
       },
       "77": {
         "name": "斯奧萊爾",
-        "text": "다행히 길이 험준해서, 마차가 천천히 이동하는군.<br>충분히 가능해. 일단 뒤를 쫓는다.",
+        "text": "多虧這條小徑比較崎嶇，馬車只能慢慢前進。<br>機會很多。先慢慢跟在後面。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -746,7 +746,7 @@
         }
       },
       "78": {
-        "text": "일행은 마차의 근처에서 몸을 숨겼다.",
+        "text": "一行人藏身在馬車附近。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -756,7 +756,7 @@
       },
       "79": {
         "name": "斯奧萊爾",
-        "text": "....작전 지시 전 브리핑이다. 머리에 새겨.",
+        "text": "...行動指示前的簡要說明。給我記好了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -766,7 +766,7 @@
       },
       "80": {
         "name": "斯奧萊爾",
-        "text": "마차 파손은 금지다.<br>우리가 타고 갈 거니까.",
+        "text": "禁止破壞馬車。<br>因為我們要坐著它進去。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -776,11 +776,11 @@
       },
       "81": {
         "name": "斯奧萊爾",
-        "text": "지시사항은 상황을 보며 전달하겠다.<br>지시 후 10초 내에 토 달지 말고 수행한다."
+        "text": "我會視情況下達指示。<br>下達後10秒內不得異議，立即執行。"
       },
       "82": {
         "name": "斯奧萊爾",
-        "text": "....시작은... 나르시스.",
+        "text": "...首先... 納魯西斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -790,7 +790,7 @@
       },
       "83": {
         "name": "納魯西斯",
-        "text": "!!!!!!!!!! 날 부른 거야, 절친?!?",
+        "text": "!!!!!!!!!! 是在叫我嗎，麻吉？！？",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -801,7 +801,7 @@
       },
       "84": {
         "name": "斯奧萊爾",
-        "text": "헛소리 금지. 네놈은 네가 제일 잘 하는 걸 해줘야겠군.",
+        "text": "不准胡說。你這傢伙就負責你最擅長的事吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -811,7 +811,7 @@
       },
       "85": {
         "name": "斯奧萊爾",
-        "text": "마차의 시선을 끌어라. 위험한 일이지만 날 믿어라.<br>만일의 상황이 생겨도, 저긴 내 총의 사거리 안이다.",
+        "text": "吸引馬車的注意力。雖然很危險，但相信我。<br>不管發生甚麼，那邊都在我海神號令的射程範圍之內。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_smiling4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -821,7 +821,7 @@
       },
       "86": {
         "name": "納魯西斯",
-        "text": "시선을 끄는 건 이 나르시스의 특기지!!!!<br>지금 당장 할까?!",
+        "text": "吸引注意力可是我納魯西斯最在行的！！！！<br>現在就要了嗎？！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_smiling4_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -831,7 +831,7 @@
       },
       "87": {
         "name": "斯奧萊爾",
-        "text": "...그래. 지금.",
+        "text": "...沒錯。現在。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -841,7 +841,7 @@
       },
       "88": {
         "name": "納魯西斯",
-        "text": "오케이!!!!!!!",
+        "text": "OK!!!!!!!",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_angry2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -850,7 +850,7 @@
         }
       },
       "89": {
-        "text": "덜그럭, 덜그럭.....",
+        "text": "喀啦，喀啦......",
         "bgm": "off",
         "sound": "sound\\wishstone_chariot.wav",
         "ImgList":{
@@ -861,7 +861,7 @@
         }
       },
       "90": {
-        "text": "두둥!!!!!!!",
+        "text": "咚咚！！！！！！",
         "bgm": "sound\\bgm\\squid_game.ogg",
         "sound": "sound\\wishstone_effect2.wav",
         "ImgList":{
@@ -873,10 +873,10 @@
       },
       "91": {
         "name": "納魯西斯",
-        "text": "아이!!! 엠!!!! 나르시스!!!!!!!!!"
+        "text": "I！！！AM！！！納魯西斯！！！！！！！！！"
       },
       "92": {
-        "text": "마부는 수상한 남자(?)의 등장에 급히 말고삐를 잡아당겼다.",
+        "text": "車夫見到可疑男子（？）突然現身，急忙拉住韁繩。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_closed_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -885,12 +885,12 @@
         }
       },
       "93": {
-        "name": "馬車夫 A",
-        "text": "우와아앗!! 너, 넌 누구야!!!!!"
+        "name": "車夫 A",
+        "text": "嗚哇啊啊！！你，你是誰啊！！！！！"
       },
       "94": {
         "name": "納魯西斯",
-        "text": "오우.. 익스큐즈미? 난 길 잃은 관광객, 나르시스.",
+        "text": "Oh... Excuse me？我是迷路的觀光客，納魯西斯。",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_provoke_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -901,11 +901,11 @@
       },
       "95": {
         "name": "納魯西斯",
-        "text": "대체 포토존은 어디에 있는 걸까...?<br>아아... 아름다운 나를 카메라에 담아야 하는데....!!!"
+        "text": "到底拍照景點在哪裡呢...？<br>啊啊... 明明應該把美麗的我拍進相機裡才對啊...！！！"
       },
       "96": {
         "name": "微笑伊林斯",
-        "text": "......천성이군.",
+        "text": "......真是本性難移呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"sd_embarrassed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -915,7 +915,7 @@
       },
       "97": {
         "name": "席德",
-        "text": "시키는 대로 정말 잘 하네...",
+        "text": "還真乖乖按指示行動呢...",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -926,7 +926,7 @@
       },
       "98": {
         "name": "斯奧萊爾",
-        "text": "..좋아. 시선은 충분히 끌었군.<br>시그문드. 아까 말한 동전. 갖고 있나?",
+        "text": "...很好。已經充分吸引到注意力了。<br>席格蒙德。有帶著剛才提到的硬幣嗎？",
         "bgm": "sound\\bgm\\wishstone_MysteryCat.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_embarrassed_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -937,7 +937,7 @@
       },
       "99": {
         "name": "席德",
-        "text": "금화야 차고 넘치지.",
+        "text": "我有太多了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -947,7 +947,7 @@
       },
       "100": {
         "name": "斯奧萊爾",
-        "text": "셀리아. 호신술은 가능하겠지.",
+        "text": "賽莉亞。你會一點防身術吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -957,7 +957,7 @@
       },
       "101": {
         "name": "賽莉亞",
-        "text": "당연하지. 나 교관이거든?",
+        "text": "當然。我可是教官哦？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling3", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -967,7 +967,7 @@
       },
       "102": {
         "name": "斯奧萊爾",
-        "text": "그럼 엘림스 스마일. 그거. 갖고 있나?",
+        "text": "那麼微笑．伊林斯。那個，有帶著嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -977,7 +977,7 @@
       },
       "103": {
         "name": "微笑伊林斯",
-        "text": "그거 뭐요?",
+        "text": "那個？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -987,7 +987,7 @@
       },
       "104": {
         "name": "斯奧萊爾",
-        "text": "....내가 진료 거부할 때 네놈이 쓰던 거.",
+        "text": "...就是我不願意接受治療的時候的那個。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -997,7 +997,7 @@
       },
       "105": {
         "name": "微笑伊林斯",
-        "text": "....푸핫!!! 푸흡.. 크크.... 그럼요.<br>그거 제가 참 잘~ 쓰거든요.",
+        "text": "...噗哈！！！噗呵... 顆顆... 當然。<br>那個我可是用得非常～順手呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_upset_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1007,7 +1007,7 @@
       },
       "106": {
         "name": "斯奧萊爾",
-        "text": "그거면 됐어. 시그문드.",
+        "text": "有那個就夠了。席格蒙德。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_closed_3", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1017,7 +1017,7 @@
       },
       "107": {
         "name": "席德",
-        "text": "....후후, 오케이. 이해했어.<br>총보다는 조용하게. 하지만... 확실하게.",
+        "text": "...呵呵，OK。我知道了。<br>要比槍更安靜地行動呢。不過... 要確實達成。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1028,7 +1028,7 @@
       },
       "108": {
         "name": "納魯西斯",
-        "text": "아아... 마부 씨... 내게 정말 알려주지 않는 걸까나?<br>이곳의 베스트 포토존...",
+        "text": "啊啊... 車夫先生... 真的不願意告訴我嗎？<br>這裡最棒的拍照景點...",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1038,8 +1038,8 @@
         }
       },
       "109": {
-        "name": "馬車夫 A",
-        "text": "비, 비켜!!! 여긴 관광구역이 아니라고 했잖아!!!<br>이... 이런 젠장...!!!!! 빨리 상부에 연락해!!",
+        "name": "車夫 A",
+        "text": "滾，滾開！！！都說這裡不是觀光區了！！！<br>真... 真煩人...！！！！！快向上頭報告！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying2_2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1049,15 +1049,15 @@
         }
       },
       "110": {
-        "name": "馬車夫 B",
-        "text": "아, 알았다고...!!"
+        "name": "車夫 B",
+        "text": "啊，我知道了...！！"
       },
       "111": {
-        "text": "마부는 당황하며 품에서 긴급 통신기기를 꺼냈다."
+        "text": "車夫慌張地從口袋中拿出緊急通訊器。"
       },
       "112": {
         "name": "斯奧萊爾",
-        "text": "지금.",
+        "text": "現在。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1067,7 +1067,7 @@
       },
       "113": {
         "name": "席德",
-        "text": "맡겨줘.",
+        "text": "交給我吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1077,7 +1077,7 @@
       },
       "114": {
         "name": "席德",
-        "text": "하앗!!!!!",
+        "text": "哈啊！！！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_angry2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1087,7 +1087,7 @@
         }
       },
       "115": {
-        "text": "시드는 손에 쥔 금화를.... 정확히 마부의 손에 맞췄다!!!",
+        "text": "席德將握在手中的硬幣... 精準地擊中車夫的手！！！",
         "bgm": "sound\\bgm\\rumble_bownavi_park.ogg",
         "sound": "sound\\wishstone_coin.wav",
         "ImgList":{
@@ -1098,17 +1098,17 @@
         }
       },
       "116": {
-        "text": "마부는 들고 있던 통신기기를 떨어뜨렸다."
+        "text": "車夫手中的通訊器掉在地上了。"
       },
       "117": {
-        "name": "馬車夫 B",
-        "text": "으악!! 뭐, 뭐야!! 웬 동전이...."
+        "name": "車夫 B",
+        "text": "嗚啊！！甚，甚麼！！這硬幣..."
       },
       "118": {
-        "text": "마부가 당황한 사이, 재빨리 다가간 시오넬과 셀리아는...."
+        "text": "趁著車夫慌亂之際，迅速靠近的斯奧萊爾和賽莉亞..."
       },
       "119": {
-        "name": "斯奧萊爾&셀리아",
+        "name": "斯奧萊爾 & 賽莉亞",
         "text": "....................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1118,8 +1118,8 @@
         }
       },
       "120": {
-        "name": "馬車夫 A",
-        "text": "응? 누구?",
+        "name": "車夫 A",
+        "text": "嗯？是誰？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_smiling4_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1128,19 +1128,19 @@
         }
       },
       "121": {
-        "name": "馬車夫 B",
-        "text": "아니, 어느 틈에 다가온 거.... 크헉?!"
+        "name": "車夫 B",
+        "text": "不，是甚麼時候靠過來的... 呃啊？！"
       },
       "122": {
-        "text": "셀리아와 시오넬은 동시에 마부의 목덜미를 손등으로 내려쳤다.",
+        "text": "賽莉亞和斯奧萊爾同時用手背拍打車夫的後頸。",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "123": {
-        "text": "두 마부는 나란히 기절하고 말았다."
+        "text": "兩名車夫就這樣暈死過去了。"
       },
       "124": {
         "name": "賽莉亞",
-        "text": "아~ 이거 호신술 아닌 것 같은데...",
+        "text": "啊～這好像不太算是防身術吧...",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_sweat", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1151,7 +1151,7 @@
       },
       "125": {
         "name": "斯奧萊爾",
-        "text": "큭큭. 최고의 호신은 선제공격이다.",
+        "text": "顆顆。天下武功唯快不破。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_sweat_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_smiling3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1160,7 +1160,7 @@
         }
       },
       "126": {
-        "text": "한편, 짐칸으로 들어간 엘림스.",
+        "text": "另一方面，進入貨廂的伊林斯。",
         "background": "gui3/2026_PreWinter/StoryContents/bgblack.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1171,7 +1171,7 @@
       },
       "127": {
         "name": "微笑伊林斯",
-        "text": "음~ 가엾은 자들이여. 안녕하신가?<br>여기 서프라이즈~ 게스트가 왔는데 말이지.",
+        "text": "嗯～可憐的傢伙們。最近過得好嗎？<br>這裡有位驚喜的特別～嘉賓來訪了呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1181,7 +1181,7 @@
       },
       "128": {
         "name": "囚犯 A",
-        "text": "뭐야!! 넌 누구야!!!",
+        "text": "甚麼！！你是誰啊！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1192,11 +1192,11 @@
       },
       "129": {
         "name": "囚犯 B",
-        "text": "마차도 갑자기 멈추더니... 이게 무슨 일이지?!<br>뭘 하려는 거야!!!"
+        "text": "馬車也突然停下來了... 到底發生甚麼事了？！<br>你到底想做甚麼！！！"
       },
       "130": {
         "name": "微笑伊林斯",
-        "text": "크크크크크. 그건 알 거 없고.",
+        "text": "顆顆顆顆顆。你們不需要知道的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1206,7 +1206,7 @@
       },
       "131": {
         "name": "微笑伊林斯",
-        "text": "자아~ 따끔.",
+        "text": "來～只是一下而已喔。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1215,7 +1215,7 @@
         }
       },
       "132": {
-        "text": "엘림스는 주사기를 날려 죄수들의 목덜미에 꽂아버렸다!!!",
+        "text": "伊林斯把針筒丟出，直接刺進了囚犯們的後頸！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_talk_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1226,18 +1226,18 @@
       },
       "133": {
         "name": "囚犯 C",
-        "text": "으, 으악!! 뭘 주사한 거야!!!!"
+        "text": "嗚，嗚啊！！你給我們注射了甚麼！！！！"
       },
       "134": {
         "name": "囚犯 A",
-        "text": "...으음... 갑자기 졸음이......"
+        "text": "...唔嗯... 突然想睡覺......"
       },
       "135": {
-        "text": "죄수들은 일제히 잠에 빠져들어 정신을 잃어버렸다."
+        "text": "囚犯們接連失去意識，進入夢鄉。"
       },
       "136": {
         "name": "微笑伊林斯",
-        "text": "크크, 크하하핫!!! 몸에 나쁜 건 아니니, 안심하라고.",
+        "text": "顆顆，顆哈哈哈！！！對身體無害的，放心睡吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1246,7 +1246,7 @@
         }
       },
       "137": {
-        "text": "잠시 후",
+        "text": "稍後",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1257,7 +1257,7 @@
       },
       "138": {
         "name": "席德",
-        "text": "와. 마차를 뺏자고 할 땐 깜짝 놀랐는데.<br>이걸 성공시켰네, 시오넬 왕자.",
+        "text": "哇。說要劫馬車的時候我還嚇了一跳。<br>沒想到真的成功了呢，斯奧萊爾王子。",
         "background": "gui3/2026_PreWinter/StoryContents/bg050.png",
         "bgm": "sound\\bgm\\wishstone_happy.ogg",
         "ImgList":{
@@ -1269,7 +1269,7 @@
       },
       "139": {
         "name": "斯奧萊爾",
-        "text": "...운도 함께 따랐다. 그리고 각자 역할도 제대로 해주었고.",
+        "text": "...運氣好而已。而且大家也確實做好各自的工作。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_smiling2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1279,7 +1279,7 @@
       },
       "140": {
         "name": "納魯西斯",
-        "text": "........................시오네에엘...",
+        "text": "........................斯奧萊爾爾爾...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_smiling2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1289,7 +1289,7 @@
       },
       "141": {
         "name": "斯奧萊爾",
-        "text": "...............잘.... 했다. 일단은.",
+        "text": "...............做得... 好。至少目前是。",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1300,7 +1300,7 @@
       },
       "142": {
         "name": "納魯西斯",
-        "text": "인정받았다!!!!!!!! 야후!!!!!!!!!!",
+        "text": "得到認可了！！！！！！！！呀呼！！！！！！",
         "sound": "sound\\wishstone_tada1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_provoke_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1311,7 +1311,7 @@
       },
       "143": {
         "name": "微笑伊林斯",
-        "text": "이번 일은 뭐랄까....<br>마차를 터는 도적 떼와 두목 같았지만요? 크크크크크.",
+        "text": "怎麼評價這次的行動呢...<br>感覺就像是搶劫馬車的強盜和他們的頭目？顆顆顆顆顆。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_embarrassed_down_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1321,7 +1321,7 @@
       },
       "144": {
         "name": "斯奧萊爾",
-        "text": "도적이라. 그거 나쁘지 않군. 네 입도 털어줄까, 엘림스.",
+        "text": "強盜啊。聽起來不錯。要不要也把你的嘴搶走呢，伊林斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1331,7 +1331,7 @@
       },
       "145": {
         "name": "微笑伊林斯",
-        "text": "오우, 이런. 전 입 빼면 시체라서.",
+        "text": "哎呀，不可以呢。沒這張嘴我可活不下來喔。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_question", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_4_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1341,7 +1341,7 @@
       },
       "146": {
         "name": "賽莉亞",
-        "text": "그럼~ 우리 전리품을 다 같이 살펴볼까?",
+        "text": "那麼～來看看我們的戰利品吧？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1351,7 +1351,7 @@
       },
       "147": {
         "name": "賽莉亞",
-        "text": "일단, 마차에 자고 있는 아저씨들?<br>미안하지만, 전원 내려줘야겠어~",
+        "text": "首先，在貨廂安穩睡眠的大叔們？<br>不好意思，但請他們全部下車～",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_provoke_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1361,7 +1361,7 @@
       },
       "148": {
         "name": "斯奧萊爾",
-        "text": "죄수들의 옷도 챙겨두도록 하지.<br>엘림스 스마일. 옷 벗긴 죄수들은 저쪽 길목에 옮겨.",
+        "text": "囚犯們的衣服先收好吧。<br>微笑．伊林斯。把脫掉衣服的囚犯搬到那邊的路口。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1371,7 +1371,7 @@
       },
       "149": {
         "name": "微笑伊林斯",
-        "text": "크핫! 입 돌아가는 거 아닙니까?",
+        "text": "顆哈！你的嘴巴也會說出這麼沒人性的話嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_angry3_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1381,7 +1381,7 @@
       },
       "150": {
         "name": "斯奧萊爾",
-        "text": "....모포를 덮어 주면 얼어 죽진 않을 거다.",
+        "text": "...給他們蓋毛毯就不會凍死了吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_3", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1391,7 +1391,7 @@
       },
       "151": {
         "name": "賽莉亞",
-        "text": "......매정한 거야, 다정한 거야?",
+        "text": "......到底是無情，還是溫柔啊？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_laugh_dark", "rect":{"x":57, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"ce_smiling2_sweat", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1401,7 +1401,7 @@
       },
       "152": {
         "name": "席德",
-        "text": "음, 마차 상태는 멀쩡하네.<br>우리 다섯 명이 타고 가는덴 문제없겠어.",
+        "text": "嗯，馬車的狀況完好無缺。<br>我們五個人坐上去應該沒問題。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling4", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1411,7 +1411,7 @@
       },
       "153": {
         "name": "賽莉亞",
-        "text": "안개 술식을 풀었던 마법석... 호송 명부도 있구나?",
+        "text": "解除迷霧術式的魔法石... 還有押送名單呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_crying3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1421,7 +1421,7 @@
       },
       "154": {
         "name": "納魯西斯",
-        "text": "오옷!! 여기 여분의 간수복도 발견했어!!!<br>마부들의 어나더 코디네이트?! 감옥에 맞는 TPO?!",
+        "text": "喔喔！！這裡還找到多出的看守制服呢！！！<br>車夫們的另一套穿搭？！符合監獄的TPO？！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_laugh2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1431,7 +1431,7 @@
       },
       "155": {
         "name": "斯奧萊爾",
-        "text": "...준비물은 충분하군.",
+        "text": "...準備物資很充足。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1441,7 +1441,7 @@
       },
       "156": {
         "name": "席德",
-        "text": "하하하! 딱 좋은 준비물들이 모두 갖춰져있으니까.",
+        "text": "哈哈哈！因為所有必需品都準備好了嘛。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1451,7 +1451,7 @@
       },
       "157": {
         "name": "席德",
-        "text": "그럼, 이제 변신해 볼까?",
+        "text": "那麼，現在就來變裝吧？",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_smiling2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1461,7 +1461,7 @@
         }
       },
       "158": {
-        "text": "쨔잔-!!!",
+        "text": "鏘鏘—！！！",
         "background": "gui3/2026_PreWinter/StoryContents/bg051.png",
         "sound": "sound\\wishstone_tada2.wav",
         "ImgList":{
@@ -1473,92 +1473,92 @@
       },
       "159": {
         "name": "賽莉亞",
-        "text": "하하하, 그러니까~ 다들 이걸 입고 감옥에 잠입하자는 거지?<br>잘 어울리고 좋네.<br>이런 거라면 감옥에 쉽게 접근할 수 있겠어.",
+        "text": "哈哈哈，所以呢～大家都要穿這個潛入監獄對吧？<br>大家都很合身呢。<br>這樣就能輕鬆接近監獄了。",
         "bgm": "sound\\bgm\\boss_teamwork_animal_bodyguard_01.ogg"
       },
       "160": {
         "name": "納魯西斯",
-        "text": "아아아아... 이 나르시스...<br>이젠 배우계까지 나를 탐낼 줄이야....!!!!"
+        "text": "啊啊啊啊... 我納魯西斯...<br>沒想到連演藝圈都能混了...！！！！"
       },
       "161": {
         "name": "賽莉亞",
-        "text": "역시 간수 역할 하면 나네.<br>교관의 엄격함과 잘 어울리지 않겠어?"
+        "text": "說到看守就得是我呢。<br>不覺得這身打扮很符合教官的嚴厲形象嗎？"
       },
       "162": {
         "name": "席德",
-        "text": "간수들 사정은 내가 알아볼게.<br>말이 통하는 사람이면 좋겠는데 말이지."
+        "text": "看守的情況就交由我打探吧。<br>希望對方是個講道理的人就好了。"
       },
       "163": {
         "name": "納魯西斯",
-        "text": "오우~ 죄수 역할로 활약할 생각을 하면<br>벌써 가슴이 두근두근~"
+        "text": "Oh～一想到能以囚犯的身分大顯身手，<br>就讓我心跳加速了呢～"
       },
       "164": {
         "name": "斯奧萊爾",
-        "text": "..........난 세라피스와 직접 만나야 한다.<br>죄수가 되어 찾아가 주지."
+        "text": ".........必須親自與塞拉比斯見面。<br>就以囚犯的身分去找他吧。"
       },
       "165": {
         "name": "微笑伊林斯",
-        "text": "....다들 아주 신이 나셨네.<br>그래서. 나는 왜 죄수인지 설명해 줄 사람 있나?"
+        "text": "...大家角色扮演玩得很開心呢。<br>所以說。有人能解釋一下為甚麼我是囚犯嗎？"
       },
       "166": {
         "name": "賽莉亞",
-        "text": "그야~ 추운 감옥에서 왕자님이 쓰러지기라도 하면.<br>누가 책임져줄 수 있는데?"
+        "text": "那當然是因為～要是王子殿下在寒冷的監獄倒下了的話，<br>誰能負責呢？"
       },
       "167": {
         "name": "微笑伊林斯",
-        "text": ".........아. 뭐. 그렇지. 주치의로 왔으니까."
+        "text": ".........啊。嘛。也是呢。畢竟我是以主治醫生的身分來的。"
       },
       "168": {
         "name": "斯奧萊爾",
-        "text": "...불만스러운 표정 하지 말지.<br>누군 좋아서 이러고 있는 줄 아나?"
+        "text": "...別擺出一副不滿的表情。<br>你以為是我想才這樣做的嗎？"
       },
       "169": {
         "name": "斯奧萊爾",
-        "text": "특히 이 옷.",
+        "text": "尤其是衣服。",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "170": {
         "name": "斯奧萊爾",
-        "text": "나르시스. 왜 한쪽 소매를 내리고 입어야 하는 건지 설명해 보도록."
+        "text": "納魯西斯。解釋一下為甚麼非得要穿成露肩裝。"
       },
       "171": {
         "name": "微笑伊林斯",
-        "text": "동의한다. 내가 왜 이러고 있는지 모르겠군."
+        "text": "我同意。我也不知道為甚麼非得要穿成這樣才行。"
       },
       "172": {
         "name": "納魯西斯",
-        "text": "오우... 이 패션을 이해해 주지 못하다니. 이게 바로 나르시스 스타일.<br>힙스터 수감자가 될 수 있는 절호의 찬스!",
+        "text": "Oh... 居然無法理解這種時尚。這可是納魯西斯style呢。<br>這是成為時髦囚犯的絕佳機會喔！",
         "sound": "sound\\wishstone_kirakira.wav"
       },
       "173": {
         "name": "斯奧萊爾",
-        "text": ".........바로 입겠다.",
+        "text": ".........我還是脫掉好了。",
         "sound": "sound\\off"
       },
       "174": {
         "name": "納魯西斯",
-        "text": "이런!! 두 사람, 설마...<br>나와의 커플룩이 부끄러운 건가?"
+        "text": "甚麼啊！！你們兩個，該不會...<br>是覺得跟我穿情侶裝很丟臉嗎？"
       },
       "175": {
         "name": "席德",
-        "text": "...시오넬 왕자의 얼굴이 점점 창백해지고 있네."
+        "text": "...斯奧萊爾王子的臉越來越黑了呢。"
       },
       "176": {
         "name": "納魯西斯",
-        "text": "OH!! MY!!! GOSH!!!!! 잠깐!!!",
+        "text": "OH！！MY！！！GOSH！！！！！等我一下！！！",
         "sound": "sound\\wishstone_effect1.wav"
       },
       "177": {
         "name": "納魯西斯",
-        "text": "엘림스, 시오넬!!! 둘 다 얼굴에 흉터가 있잖아?<br>이 나르시스도 당장 흉터 분장을 해야겠어!!!!"
+        "text": "伊林斯，斯奧萊爾！！！你們兩個臉上都有傷疤吧？<br>我納魯西斯也必須快點上個傷疤妝才行！！！！"
       },
       "178": {
         "name": "微笑伊林斯",
-        "text": ".........아. 미래가 걱정되는군."
+        "text": ".........啊。未來堪憂了呢。"
       },
       "179": {
         "name": "賽莉亞",
-        "text": "자, 자. 걱정은 미리 할 필요 없잖아?<br>슬슬 영도의 감옥으로 가볼까?",
+        "text": "好了，好了。不用那麼擔心的吧？<br>差不多該前往零度監獄了吧？",
         "background": "gui3/2026_PreWinter/StoryContents/bg050.png",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1569,7 +1569,7 @@
       },
       "180": {
         "name": "賽莉亞",
-        "text": "다들 마차에 타! 운전은 내가 할게.",
+        "text": "大家快上車！就由我來駕車。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_pri_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1579,7 +1579,7 @@
       },
       "181": {
         "name": "席德",
-        "text": "하하, 그럼 사양 않고 옆자리에 타야겠네.",
+        "text": "哈哈，那我就不客氣地坐到旁邊囉。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1589,7 +1589,7 @@
       },
       "182": {
         "name": "斯奧萊爾",
-        "text": "..............그렇다는 건.<br>.............................",
+        "text": "...............也就是說。<br>.............................",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1599,7 +1599,7 @@
       },
       "183": {
         "name": "微笑伊林斯",
-        "text": ".......아.",
+        "text": "......啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1609,7 +1609,7 @@
       },
       "184": {
         "name": "納魯西斯",
-        "text": "오우!!! 우린 짐칸에 타야 하는 거지?!<br>뭔가 본격 잠입 같아서 두근두근하는걸?!",
+        "text": "Oh！！！我們是要坐在貨廂裡吧？！<br>感覺真的要正式潛入，好興奮啊？！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_pri_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1619,7 +1619,7 @@
       },
       "185": {
         "name": "賽莉亞",
-        "text": "어쩔 수 없지. 죄수가 마부석에 앉을 순 없잖아.",
+        "text": "那沒辦法呢。畢竟囚犯總不能坐在車夫的座位上吧。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_laugh_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"ce_pri_upset", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1629,7 +1629,7 @@
       },
       "186": {
         "name": "席德",
-        "text": "자~ 시오넬 왕자. 엘림스. 나르시스.<br>여기, 수갑 채워 줄게.",
+        "text": "來～斯奧萊爾王子、伊林斯、納魯西斯。<br>那麼，我來幫你們戴上手銬囉。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"ce_pri_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1649,7 +1649,7 @@
       },
       "188": {
         "name": "納魯西斯",
-        "text": "오우... 역시 액세서리는 패션의 완성!!",
+        "text": "Oh... 果然有這配件才是完美的點綴！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_pri_surprised", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1660,7 +1660,7 @@
       },
       "189": {
         "name": "納魯西斯",
-        "text": "아이, 엠, 나르시스.",
+        "text": "I，AM，納魯西斯。",
         "sound": "sound\\wishstone_kirakira.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_pri_provoke", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1671,7 +1671,7 @@
       },
       "190": {
         "name": "斯奧萊爾",
-        "text": "...비켜. 좁아.",
+        "text": "...滾開。很擠。",
         "sound": "sound\\off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1682,7 +1682,7 @@
       },
       "191": {
         "name": "微笑伊林斯",
-        "text": "네에, 네. 비켜드려야죠.",
+        "text": "好吧，好。我滾了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_angry", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -1692,7 +1692,7 @@
       },
       "192": {
         "name": "賽莉亞",
-        "text": "그럼~ 다들 꽉 잡아! 짐칸 닫고 출발한다?",
+        "text": "那麼～大家都抓緊了！關上貨廂，準備出發囉？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1702,7 +1702,7 @@
       },
       "193": {
         "name": "斯奧萊爾",
-        "text": "....잠깐. 출발하기 전에.",
+        "text": "...等下。出發之前。",
         "bgm": "off",
         "sound": "sound\\wishstone_unrest.wav",
         "ImgList":{
@@ -1714,11 +1714,11 @@
       },
       "194": {
         "name": "斯奧萊爾",
-        "text": "한 가지, 너희들이 알아둬야 할 일이 있다."
+        "text": "有件事，你們必須先知道才行。"
       },
       "195": {
         "name": "席德",
-        "text": "응? 갑자기 진지한 얼굴이네.<br>무슨 일인데?",
+        "text": "嗯？突然一臉嚴肅呢。<br>怎麼了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"sd_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1728,7 +1728,7 @@
       },
       "196": {
         "name": "斯奧萊爾",
-        "text": "....세라피스 노엘에 대한 이야기다.",
+        "text": "...是關於塞拉比斯．諾爾的事。",
         "bgm": "sound\\bgm\\wishstone_chill.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1739,7 +1739,7 @@
       },
       "197": {
         "name": "斯奧萊爾",
-        "text": "...원래 녀석의 행방을 알아내면, 직접 만나 도움을 청할 생각이었다.",
+        "text": "...原本打算查清楚他的下落之後，親自去請他幫忙。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1749,11 +1749,11 @@
       },
       "198": {
         "name": "斯奧萊爾",
-        "text": "...하지만 지금은 상황이 바뀌었어.<br>사형 판결까지 받은 지금, 녀석이 어떤 상태일지 나도 장담할 수 없으니.<br>모두가 알고 가야 한다."
+        "text": "...但現在情況有變。<br>我無法保證他目前是甚麼狀態，甚至死刑可能已經執行了。<br>這件事必須讓大家知道才行。"
       },
       "199": {
         "name": "微笑伊林斯",
-        "text": "...대체 뭘 말입니까?",
+        "text": "...所以是甚麼事呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1763,7 +1763,7 @@
       },
       "200": {
         "name": "斯奧萊爾",
-        "text": "........세라피스에겐....",
+        "text": ".........塞拉比斯他...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1773,7 +1773,7 @@
       },
       "201": {
         "name": "斯奧萊爾",
-        "text": "...스스로가 제어하지 못하는 힘이 있다."
+        "text": "...有著連自己都無法控制的力量。"
       }
     },
     {
