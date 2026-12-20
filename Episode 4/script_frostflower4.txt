@@ -1799,7 +1799,7 @@
       },
       "7": {
         "name": "斯奧萊爾",
-        "text": ".........你。<br>怎麼在我房間裡？,
+        "text": ".........你。<br>怎麼在我房間裡？",
         "background": "gui3/2026_PreWinter/StoryContents/bg002.png",
         "bgm": "sound\\bgm\\wishstone_chill.ogg",
         "ImgList":{
