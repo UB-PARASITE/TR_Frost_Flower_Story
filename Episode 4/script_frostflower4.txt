@@ -3651,7 +3651,7 @@
       },
       "84": {
         "name": "賽莉亞",
-        "text": "甚麼啊，很為弟妹們著想呢？<br>家族感請真好啊～",
+        "text": "甚麼啊，很為弟妹們著想呢？<br>家族感情真好啊～",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ce_smiling2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
