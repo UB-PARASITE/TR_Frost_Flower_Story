@@ -3819,7 +3819,7 @@
       },
       "100": {
         "name": "斯奧萊爾",
-        "text": ".........一樣。不知道為甚麼突然開始煩躁了。",
+        "text": ".........同意。不知道為甚麼突然開始煩躁了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_mask_angry_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
