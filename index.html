@@ -165,7 +165,7 @@ function chapterKeys(index){
 }
 const FALLBACK='';
 /* chapterTitles are assigned only after script_frostflower1.txt has loaded. */
-let chapter=0,route=[],position=0,auto=false,autoTimer=null,historyEntries=[],files=[],customImagePaths=Object.create(null),customImageSourceRects=Object.create(null),soundOn=true,masterVolume=1,selectedEpisode=null,storyStarted=false;
+let chapter=0,route=[],position=0,auto=false,autoTimer=null,historyEntries=[],files=[],assetPathLookup=Object.create(null),customImagePaths=Object.create(null),customImageSourceRects=Object.create(null),soundOn=true,masterVolume=1,selectedEpisode=null,storyStarted=false;
 let loadedEpisodeNumber=0,episodeLoading=false,loadingEpisodeNumber=null;
 let pendingLockedChapter=null;
 let dialogueHidden=false,screenshotLibraryPromise=null,screenshotBlob=null,screenshotObjectURL="";
@@ -178,7 +178,8 @@ const EXTRA_STORY_2_VIDEO_URL='https://www.youtube-nocookie.com/embed/0rRBFZUBwf
 const UNLOCKED_CHAPTERS=new Set();
 const UNLOCKED_PASSWORDS=new Set();
 const CHAPTER_PASSWORD_RULES=[
-  {episode:4,password:'FrostFlower4',isLocked:index=>index>4}
+  {episode:4,password:'FrostFlower4',isLocked:index=>index>4},
+  {episode:5,password:'FrostFlower5',isLocked:()=>true}
 ];
 let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
@@ -203,6 +204,22 @@ function normalizeAssetPathCase(value){
     .replace(/^gui3\/2026_prewinter\/parkstorycontents\//,'gui3/2026_prewinter/ParkStoryContents/')
     .replace(/^sound\/2026prewinter_character_voice\//,'sound/2026PreWinter_character_voice/');
 }
+async function loadRepositoryAssetIndex(){
+  const treeUrl='https://api.github.com/repos/UB-PARASITE/TR_Frost_Flower_Story/git/trees/main?recursive=1';
+  const response=await fetch(treeUrl,{cache:'no-store'});
+  if(!response.ok)throw new Error('讀取素材清單失敗（HTTP '+response.status+'）');
+  const tree=await response.json();
+  if(!Array.isArray(tree.tree))throw new Error('GitHub 回傳的素材清單格式不正確');
+  const allowed=/\.(png|jpe?g|webp|gif|ogg|wav|mp3|m4a|mp4)$/i;
+  files=tree.tree.filter(item=>item.type==='blob'&&allowed.test(item.path))
+    .map(item=>({name:item.path,url:RAW_ASSET_BASE+item.path.split('/').map(encodeURIComponent).join('/')}));
+  assetPathLookup=Object.create(null);
+  files.forEach(file=>{
+    const path=String(file.name||'').replace(/\\/g,'/').toLowerCase();
+    if(path)assetPathLookup[path]=file;
+  });
+  return files.length;
+}
 function resolveAssetURL(ref){
   if(!ref)return '';
   const value=String(ref).trim();
@@ -211,10 +228,14 @@ function resolveAssetURL(ref){
   const lookupPath=normalized.toLowerCase();
   const base=lookupPath.split('/').pop().replace(/\.[^.]+$/,'');
   const mapped=customImagePaths[lookupPath]||customImagePaths[base]||'';
-  const assetPath=normalizeAssetPathCase(mapped||(normalized.includes('/')?normalized:''));
-  if(assetPath){
-    if(MISSING_ASSETS.has(assetPath.toLowerCase()))return '';
-    return RAW_ASSET_BASE+assetPath.split('/').map(encodeURIComponent).join('/');
+  const requestedPath=mapped||(normalized.includes('/')?normalized:'');
+  if(requestedPath){
+    const pathKey=requestedPath.replace(/\\/g,'/').replace(/^\.\//,'').toLowerCase();
+    if(MISSING_ASSETS.has(pathKey))return '';
+    const indexedAsset=assetPathLookup[pathKey];
+    if(indexedAsset)return indexedAsset.url;
+    const fallbackPath=normalizeAssetPathCase(requestedPath);
+    return RAW_ASSET_BASE+fallbackPath.split('/').map(encodeURIComponent).join('/');
   }
   const f=files.find(x=>String(x.name||'').replace(/\\/g,'/').toLowerCase().split('/').pop().replace(/\.[^.]+$/,'')===base);
   return f?.url||'';
@@ -454,7 +475,7 @@ function buildChapterTabs(){
     n.appendChild(b);
   });
 }
-const EPISODE_OPTIONS=[{number:1,title:'追尋你的明天',available:true},{number:2,title:'那天．我們',available:true},{number:3,title:'沉睡在霜花下的名字',available:true},{number:4,title:'陽光照射不到的地方',available:true},{number:5,title:'微笑的死囚',available:false},{number:6,title:'絕對零度',available:false},{number:7,title:'融冰',available:false},{number:8,title:'永恆的明天',available:false}];
+const EPISODE_OPTIONS=[{number:1,title:'追尋你的明天',available:true},{number:2,title:'那天．我們',available:true},{number:3,title:'沉睡在霜花下的名字',available:true},{number:4,title:'陽光照射不到的地方',available:true},{number:5,title:'太陽投下的陰影',available:true},{number:6,title:'絕對零度',available:false},{number:7,title:'融冰',available:false},{number:8,title:'永恆的明天',available:false}];
 function buildEpisodeList(){
   const box=$('episodeList');
   box.innerHTML='';
@@ -1292,7 +1313,13 @@ async function bootstrapRepository(){
     }
     const imageMapCount=Object.keys(customImagePaths).length;
     if(!imageMapCount)throw new Error('customimage.txt 沒有可用的圖片路徑');
-    $('assetNote').textContent='已連接 customimage.txt（'+mainMapCount+' 筆）及 customimage2.txt（'+supplementalMapCount+' 筆），共 '+imageMapCount+' 筆圖片路徑。';
+    let indexedAssetCount=0;
+    try{
+      indexedAssetCount=await loadRepositoryAssetIndex();
+    }catch(assetIndexError){
+      console.warn('素材路徑大小寫索引載入失敗，將使用原始路徑：',assetIndexError);
+    }
+    $('assetNote').textContent='已連接 customimage.txt（'+mainMapCount+' 筆）及 customimage2.txt（'+supplementalMapCount+' 筆），共 '+imageMapCount+' 筆圖片路徑；另已建立 '+indexedAssetCount+' 個素材的大小寫索引。';
     markAssetIndexReady();
     $('preloadBtn').disabled=false;
     if(storyStarted)render();if($('charactersModal').classList.contains('open'))renderCharacter();
@@ -1300,14 +1327,7 @@ async function bootstrapRepository(){
     console.warn('customimage.txt 載入失敗，改用 GitHub 素材索引：',e);
     // Keep the old index as a fallback so a missing/invalid mapping file does not break older deployments.
     try{
-      const treeUrl='https://api.github.com/repos/UB-PARASITE/TR_Frost_Flower_Story/git/trees/main?recursive=1';
-      const treeResponse=await fetch(treeUrl,{cache:'no-store'});
-      if(!treeResponse.ok)throw new Error('讀取素材清單失敗（HTTP '+treeResponse.status+'）');
-      const tree=await treeResponse.json();
-      if(!Array.isArray(tree.tree))throw new Error('GitHub 回傳的素材清單格式不正確');
-      const allowed=/\.(png|jpe?g|webp|gif|ogg|wav|mp3|m4a|mp4)$/i;
-      files=tree.tree.filter(x=>x.type==='blob'&&allowed.test(x.path))
-        .map(x=>({name:x.path,url:RAW_ASSET_BASE+x.path.split('/').map(encodeURIComponent).join('/')}));
+      const indexedAssetCount=await loadRepositoryAssetIndex();
       try{await mergeCustomImageMapFile('Ex 1/customimage2.txt')}catch(extraMapError){console.warn('customimage2.txt 載入失敗：',extraMapError)}
       $('assetNote').textContent='customimage.txt 無法使用；已改用 GitHub 素材索引（'+files.length+' 個檔案），並嘗試載入 customimage2.txt。';
       markAssetIndexReady();
