@@ -178,7 +178,8 @@ const EXTRA_STORY_2_VIDEO_URL='https://www.youtube-nocookie.com/embed/0rRBFZUBwf
 const UNLOCKED_CHAPTERS=new Set();
 const UNLOCKED_PASSWORDS=new Set();
 const CHAPTER_PASSWORD_RULES=[
-  {episode:4,password:'FrostFlower4',isLocked:index=>index>4}
+  {episode:4,password:'FrostFlower4',isLocked:index=>index>4},
+  {episode:5,password:'FrostFlower5',isLocked:()=>true}
 ];
 let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
@@ -474,7 +475,7 @@ function buildChapterTabs(){
     n.appendChild(b);
   });
 }
-const EPISODE_OPTIONS=[{number:1,title:'追尋你的明天',available:true},{number:2,title:'那天．我們',available:true},{number:3,title:'沉睡在霜花下的名字',available:true},{number:4,title:'陽光照射不到的地方',available:true},{number:5,title:'微笑的死囚',available:false},{number:6,title:'絕對零度',available:false},{number:7,title:'融冰',available:false},{number:8,title:'永恆的明天',available:false}];
+const EPISODE_OPTIONS=[{number:1,title:'追尋你的明天',available:true},{number:2,title:'那天．我們',available:true},{number:3,title:'沉睡在霜花下的名字',available:true},{number:4,title:'陽光照射不到的地方',available:true},{number:5,title:'太陽投下的陰影',available:true},{number:6,title:'絕對零度',available:false},{number:7,title:'融冰',available:false},{number:8,title:'永恆的明天',available:false}];
 function buildEpisodeList(){
   const box=$('episodeList');
   box.innerHTML='';
