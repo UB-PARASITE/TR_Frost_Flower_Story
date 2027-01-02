@@ -56,7 +56,7 @@
       },
       "6": {
         "name": "微笑伊林斯",
-        "text": "我倒覺得你比較像是把我的能量浪費得一乾二淨的那邊呢。",
+        "text": "我倒覺得你比較像是把能量浪費得一乾二淨那種呢。",
         "sound": "sound\\wishstone_effect3.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1082,7 +1082,7 @@
       },
       "115": {
         "name": "納魯西斯",
-        "text": "果然是我的摯友... My best Friend... <br>Xionell & Narcissus Forever...",
+        "text": "果然是我的摯友... My Best Friend... <br>Xionell & Narcissus Forever...",
         "sound": "sound\\wishstone_shining.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"ns_pri_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -1669,7 +1669,7 @@
         }
       },
       "184": {
-        "text": "시오넬은 제 할 일을 마쳤다는 듯 무심히 돌아섰다.",
+        "text": "斯奧萊爾好像已經完成自己的任務，若無其事地轉過身。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_closed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -1891,7 +1891,7 @@
       },
       "207": {
         "name": "斯奧萊爾",
-        "text": "........? 너, 무슨...",
+        "text": ".........？你，怎麼...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
