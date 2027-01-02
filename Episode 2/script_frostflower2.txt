@@ -453,7 +453,7 @@
       },
       "49": {
         "name": "LaLa",
-        "text": "在出發前, 請等我一下！！！！",
+        "text": "在出發前，請等我一下！！！！",
         "sound": "sound\\off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
