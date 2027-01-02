@@ -179,7 +179,7 @@ const UNLOCKED_CHAPTERS=new Set();
 const UNLOCKED_PASSWORDS=new Set();
 const CHAPTER_PASSWORD_RULES=[
   {episode:4,password:'FrostFlower4',isLocked:index=>index>4},
-  {episode:5,password:'FrostFlower5',isLocked:index=>index!==0}
+  {episode:5,password:'FrostFlower5',isLocked:index=>index>1}
 ];
 let assetIndexSettled=false,resolveAssetIndexReady;
 const assetIndexReady=new Promise(resolve=>{resolveAssetIndexReady=resolve});
