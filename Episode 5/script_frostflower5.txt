@@ -1991,7 +1991,7 @@
       },
       "2": {
         "name": "斯奧萊爾",
-        "text": "......이거 놔.",
+        "text": "......放開我。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2001,7 +2001,7 @@
       },
       "3": {
         "name": "微笑伊林斯",
-        "text": "잔말 말고 따라오시죠.",
+        "text": "別說話，跟我來。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2011,7 +2011,7 @@
       },
       "4": {
         "name": "斯奧萊爾",
-        "text": "놓으라고 했다.",
+        "text": "我說放手。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_angry3_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2021,7 +2021,7 @@
       },
       "5": {
         "name": "斯奧萊爾",
-        "text": "엘림스 스마일. 왜 독단적으로 나르시스를 혼자 보냈지?",
+        "text": "微笑．伊林斯。為甚麼擅自決定讓納魯西斯單獨行動？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2031,11 +2031,11 @@
       },
       "6": {
         "name": "斯奧萊爾",
-        "text": "그 녀석이 싸움에 약한 건 너도 알 텐데.<br>혹시라도 섣불리 나섰다가....."
+        "text": "你知道那傢伙不擅長戰鬥的吧。<br>要是跟剛才一樣......"
       },
       "7": {
         "name": "微笑伊林斯",
-        "text": "시끄러워요.",
+        "text": "你很吵。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2045,7 +2045,7 @@
       },
       "8": {
         "name": "斯奧萊爾",
-        "text": "윽......!!!",
+        "text": "唔......！！！",
         "sound": "sound\\wishstone_clothes.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_damaged_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2055,7 +2055,7 @@
         }
       },
       "9": {
-        "text": "엘림스가 휘청이는 시오넬의 팔을 잡아 사각지대 그늘로 끌어당겼다.<br>시오넬은 호흡을 가다듬으며 차가운 벽에 등을 기댔다.",
+        "text": "伊林斯抓住腳步踉蹌的斯奧萊爾的手臂，將他拉進視線死角的陰暗處。<br>斯奧萊爾背靠著冰冷的牆壁調整呼吸。",
         "sound": "sound\\wishstone_Falldown.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2065,11 +2065,11 @@
         }
       },
       "10": {
-        "text": "시오넬의 관자놀이를 타고 식은땀이 흘렀다."
+        "text": "冷汗沿著斯奧萊爾的太陽穴滑落。"
       },
       "11": {
         "name": "斯奧萊爾",
-        "text": "쿨럭, 쿨럭...!! 윽..... 하아.. 젠장....",
+        "text": "咳咳，咳咳...！！呃...... 哈啊... 可惡...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_damaged_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2079,7 +2079,7 @@
       },
       "12": {
         "name": "斯奧萊爾",
-        "text": "....어이. 주치의가 환자를 지나치게 막 다루는군.",
+        "text": "...喂。主治醫生對病人真粗暴。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2089,7 +2089,7 @@
       },
       "13": {
         "name": "微笑伊林斯",
-        "text": "왕자님?<br>제 인내심을 한계까지 시험하시는 것 같은데.",
+        "text": "王子？<br>您似乎正在挑戰我的底線呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2099,7 +2099,7 @@
       },
       "14": {
         "name": "微笑伊林斯",
-        "text": "괜찮다고 말하진 않으시겠죠?<br>몸 상태가 괜찮았다면 제가 왕자님 끌고 오지도 못했겠지.",
+        "text": "該不會說自己沒事吧？<br>要是那麼好就不會那麼容易被我拉過來了呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2119,7 +2119,7 @@
       },
       "16": {
         "name": "微笑伊林斯",
-        "text": "상태가 심각하면 심각하다고 말을 해야 알 것 아닙니까.<br>세라피스인지 뭔지를 만나기도 전에 쓰러지고 싶어요?",
+        "text": "如果身體狀況不好就該乖乖說出來讓我知道吧。<br>想在見到塞拉比斯之前就先倒下嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2129,7 +2129,7 @@
       },
       "17": {
         "name": "斯奧萊爾",
-        "text": "...잔소리가 길군. 말하려고 했어.<br>이래저래 타이밍을 놓쳤을 뿐이다.",
+        "text": "...話真多。我本來要說了。<br>只是因為某些傢伙錯過時機而已。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_crying2_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2139,7 +2139,7 @@
       },
       "18": {
         "name": "微笑伊林斯",
-        "text": "아, 그래요? 나르시스 뒤에서 걸음도 못 떼시던 분이?",
+        "text": "啊，是嗎？在納魯西斯身後都走不動的人？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_crying2_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2159,7 +2159,7 @@
       },
       "20": {
         "name": "微笑伊林斯",
-        "text": "...응급조치, 하겠습니다.<br>아파도 참아요.",
+        "text": "...緊急處理，要進行了。<br>痛也給我忍著。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2168,7 +2168,7 @@
         }
       },
       "21": {
-        "text": "엘림스는 아티팩트 카드를 전개해 시오넬의 감정 에너지 상태를 체크했다.<br>주머니 속에 넣어둔 기계장치를 만지는 손이 분주했다.",
+        "text": "伊林斯翻開Artifact卡片檢查斯奧萊爾的情感能量狀態。<br>忙碌地操作著口袋裡的機械裝置。",
         "sound": "sound\\wishstone_Magic.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2179,7 +2179,7 @@
       },
       "22": {
         "name": "斯奧萊爾",
-        "text": "윽!! 크윽.......",
+        "text": "呃！！顆啊......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_damaged2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2199,11 +2199,11 @@
       },
       "24": {
         "name": "微笑伊林斯",
-        "text": "(....에너지가 엉망진창으로 꼬여 있잖아.<br>인공심장이 네레이드의 파장을 제대로 받아내질 못하고 있어.)"
+        "text": "(...能量完全混亂了。<br>人工心臟根本無法正常承受涅瑞伊得斯的魔力波長。)"
       },
       "25": {
         "name": "微笑伊林斯",
-        "text": "(출력 제한으로 끝날 게 아니다. 임시방편으로라도 에너지 배열을 정리해야 해.)",
+        "text": "(不能只是限制心輸出量。就算是臨時措施，也必須先把能量排列調整好才行。)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2213,10 +2213,10 @@
       },
       "26": {
         "name": "微笑伊林斯",
-        "text": "(...아니, 이거... 내가 바로잡을 순 있는 건가?<br>자칫하면 심장에 바로 영향이 가는데.)"
+        "text": "(...不，這... 現在真的能調整好嗎？<br>一不小心就會影響到心臟。)"
       },
       "27": {
-        "text": "심장 쪽의 에너지 흐름을 짚던 엘림스의 손이 멎었다.",
+        "text": "伊林斯原本探查心臟周圍能量流動的手突然停下來。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2226,7 +2226,7 @@
       },
       "28": {
         "name": "微笑伊林斯",
-        "text": "(................조금이라도 실수하면..... 진짜로...........)",
+        "text": "(...............要是稍微出錯...... 就會............)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2256,7 +2256,7 @@
       },
       "31": {
         "name": "斯奧萊爾",
-        "text": "....엘림스 스마일.",
+        "text": "...微笑．伊林斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2266,7 +2266,7 @@
       },
       "32": {
         "name": "微笑伊林斯",
-        "text": "(제길... 처음부터 출력을 제한시켰어야 하는데....)",
+        "text": "(可惡... 早知道一開始就限制能量輸出了...)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2276,7 +2276,7 @@
       },
       "33": {
         "name": "斯奧萊爾",
-        "text": "엘림스.",
+        "text": "伊林斯。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2287,7 +2287,7 @@
       },
       "34": {
         "name": "微笑伊林斯",
-        "text": "...............하.",
+        "text": "..............哈。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2297,7 +2297,7 @@
       },
       "35": {
         "name": "微笑伊林斯",
-        "text": "왜요. 집중하고 있는 거. 안 보입니까?<br>건드리지 마시죠.",
+        "text": "怎麼了。沒看到我在專心處理嗎？<br>別碰。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_smiling", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2307,7 +2307,7 @@
       },
       "36": {
         "name": "斯奧萊爾",
-        "text": ".............추운 거야, 더운 거야. 하나만 해.",
+        "text": "............冷，還是熱。到底是哪個。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_smiling_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed_2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2317,7 +2317,7 @@
       },
       "37": {
         "name": "微笑伊林斯",
-        "text": "......?",
+        "text": "......？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed_2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2327,7 +2327,7 @@
       },
       "38": {
         "name": "斯奧萊爾",
-        "text": "...너. 땀도 흘리고, 손도 떨고 있잖아.",
+        "text": "...你。滿頭大汗，手卻在發抖。",
         "bgm": "sound\\bgm\\wishstone_HealingLight.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2338,7 +2338,7 @@
       },
       "39": {
         "name": "微笑伊林斯",
-        "text": "................하. 지금... 그걸 말이라고.....",
+        "text": "...............哈。現在... 還有心情說這些話啊......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2348,7 +2348,7 @@
       },
       "40": {
         "name": "微笑伊林斯",
-        "text": "일부러 이러시는 겁니까?<br>지금 상황을 몰라서 그런 말이 나오는 거냐고요.",
+        "text": "是故意說的嗎？<br>還是因為不清楚現在的狀況才會這些話的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2358,7 +2358,7 @@
       },
       "41": {
         "name": "斯奧萊爾",
-        "text": ".......이상하군.<br>난 딱히 무섭지 않은데, 네가 왜 그러는 거지?",
+        "text": "......那就怪了。<br>病人本人不害怕，你為甚麼反而那麼緊張？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2368,11 +2368,11 @@
       },
       "42": {
         "name": "斯奧萊爾",
-        "text": "...무브먼트 때문에 내가 필요해서 그러는 거라면─"
+        "text": "...如果是因為機芯需要我才這樣做的話─"
       },
       "43": {
         "name": "微笑伊林斯",
-        "text": "......하. 또 그 소립니까?",
+        "text": "......哈。又說這句嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2382,7 +2382,7 @@
       },
       "44": {
         "name": "微笑伊林斯",
-        "text": "왕자님. 나는요.",
+        "text": "王子。我啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2392,7 +2392,7 @@
       },
       "45": {
         "name": "微笑伊林斯",
-        "text": "죽는 것도 무섭고, 죽이는 것도 무섭습니다.<br>아시겠어요?",
+        "text": "我怕死，也怕殺人。<br>明白了嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2402,7 +2402,7 @@
       },
       "46": {
         "name": "微笑伊林斯",
-        "text": "그러니 입 다물고, 주치의가 지시하는 대로 따라요.",
+        "text": "所以閉嘴，乖乖照著主治醫生說的去做。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2411,7 +2411,7 @@
         }
       },
       "47": {
-        "text": "엘림스는 짧게 숨을 고른 뒤, 멈췄던 손을 다시 움직였다.",
+        "text": "伊林斯短暫調整呼吸後，再次移動原本停下的手。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2421,7 +2421,7 @@
       },
       "48": {
         "name": "斯奧萊爾",
-        "text": "넌 아직도 내 심장 가지고 마음대로 하려고 드는군.<br>출항 전이랑 한 치도 다를 게 없어.",
+        "text": "還是想用我的心臟隨意亂來。<br>跟出航前相比一點都沒變。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2431,7 +2431,7 @@
       },
       "49": {
         "name": "微笑伊林斯",
-        "text": "전 제가 아직 옳다고 생각하고 있어서.",
+        "text": "因為由始至終我都覺得我是對的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2451,7 +2451,7 @@
       },
       "51": {
         "name": "斯奧萊爾",
-        "text": "......엘림스 스마일.",
+        "text": "......微笑．伊林斯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2461,7 +2461,7 @@
       },
       "52": {
         "name": "微笑伊林斯",
-        "text": "왜요, 또.",
+        "text": "怎麼了，又。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2471,7 +2471,7 @@
       },
       "53": {
         "name": "斯奧萊爾",
-        "text": "출항 전에 했던 말.<br>내게 사과해. 그럼 받아주겠다.",
+        "text": "出航前說過的那些話。<br>跟我道歉。我會接受。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2481,7 +2481,7 @@
       },
       "54": {
         "name": "微笑伊林斯",
-        "text": "싫은데요.<br>사과하면 그때의 제가 틀렸다는 소리잖습니까.",
+        "text": "不要。<br>道歉就等於承認當時的我是錯的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2491,7 +2491,7 @@
       },
       "55": {
         "name": "斯奧萊爾",
-        "text": "...............큭큭.",
+        "text": "...............顆顆。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_provoke2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2501,7 +2501,7 @@
       },
       "56": {
         "name": "微笑伊林斯",
-        "text": "뭐지? 웃음이 나오는 걸 보니 아직 덜 아프신가?",
+        "text": "笑甚麼？看來這樣還不夠痛呢？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_provoke2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2511,7 +2511,7 @@
       },
       "57": {
         "name": "斯奧萊爾",
-        "text": "네놈은 예전부터 한결같군.",
+        "text": "你這傢伙從以前開始一點都沒變。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_provoke", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2521,7 +2521,7 @@
       },
       "58": {
         "name": "斯奧萊爾",
-        "text": "....사과하기 싫으면, 하지 마.",
+        "text": "...不想道歉，那就別了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2540,7 +2540,7 @@
         }
       },
       "60": {
-        "text": "엘림스가 대꾸 없이 카드를 옮겨 대자<br>시오넬의 미간이 좁아졌다.",
+        "text": "伊林斯一言不發地將卡片移到另一邊，<br>斯奧萊爾的眉皺起來了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_closed_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2550,7 +2550,7 @@
       },
       "61": {
         "name": "斯奧萊爾",
-        "text": "................윽..",
+        "text": "...............呃...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_damaged2", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2560,7 +2560,7 @@
       },
       "62": {
         "name": "微笑伊林斯",
-        "text": "...대체 언제부터 이 모양이었습니까?<br>감옥에서부터? 아니면, 마을에 도착했을 때부터?",
+        "text": "...從甚麼時候變成這樣的？<br>從監獄開始？還是，從到村子之後就已經是這樣？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_damaged2_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2580,7 +2580,7 @@
       },
       "64": {
         "name": "微笑伊林斯",
-        "text": "무식하게 참지 말고.<br>아프면 아프다. 못 하겠으면 못 하겠다. 말을 하라고요.",
+        "text": "別傻傻地一味忍耐。<br>痛的話就說痛。做不到的話就說做不到。乖乖說出來不就好了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_crying_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2590,7 +2590,7 @@
       },
       "65": {
         "name": "斯奧萊爾",
-        "text": "...어떻게 그럴 수가 있지?",
+        "text": "...為甚麼會變成這樣？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_angry_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2600,7 +2600,7 @@
       },
       "66": {
         "name": "斯奧萊爾",
-        "text": ".....세라피스를 만나겠다고 이 감옥까지 오자고 한 건 나야.",
+        "text": "......是我說要來監獄見塞拉比斯的。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2610,11 +2610,11 @@
       },
       "67": {
         "name": "斯奧萊爾",
-        "text": "독방이 어딘지 알아낸 건 나르시스고.<br>다들 제자리에서 각자의 몫을 하고 있다."
+        "text": "調查單人牢房位置的是納魯西斯。<br>大家都在盡好自己的職責。"
       },
       "68": {
         "name": "斯奧萊爾",
-        "text": "그런데 내가 어떻게 먼저 못 하겠다는 소리를 하지?",
+        "text": "我怎麼能先開口說自己做不到？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2634,7 +2634,7 @@
       },
       "70": {
         "name": "斯奧萊爾",
-        "text": "......윽...!",
+        "text": "......呃...！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_damaged2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2645,7 +2645,7 @@
       },
       "71": {
         "name": "斯奧萊爾",
-        "text": "....어이. 심장 울리니까 살살 하지.<br>아프니까.",
+        "text": "...喂。心臟都在顫動了。<br>很痛。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2655,7 +2655,7 @@
       },
       "72": {
         "name": "微笑伊林斯",
-        "text": "아프단 말, 잘하시네.",
+        "text": "說痛，倒是很在行呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_laugh_2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_upset_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2665,7 +2665,7 @@
       },
       "73": {
         "name": "斯奧萊爾",
-        "text": "........네놈은 주치의잖아. 유치하게 굴지 마.",
+        "text": ".........你可是我的主治醫生。別發小孩子脾氣。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_laugh_2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"xn_pri_upset", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2675,7 +2675,7 @@
       },
       "74": {
         "name": "微笑伊林斯",
-        "text": "...출력, 강제로 맞춥니다. 응급조치니까 참아요.",
+        "text": "...心輸出量，要強制調整。這是緊急處置，忍耐一下。",
         "bgm": "off",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2686,7 +2686,7 @@
       },
       "75": {
         "name": "斯奧萊爾",
-        "text": "크윽....!! 쿨럭...!!!!",
+        "text": "咳呃...！！咳咳...！！！！",
         "sound": "sound\\wishstone_effect1.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2697,7 +2697,7 @@
       },
       "76": {
         "name": "微笑伊林斯",
-        "text": "(........젠장, 왜 이렇게 안 풀리는 거야...)",
+        "text": "(.........可惡，怎麼事情總是不順利...)",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2707,11 +2707,11 @@
       },
       "77": {
         "name": "微笑伊林斯",
-        "text": "(에너지가 조금만 더 있으면.....)"
+        "text": "(如果有更多能量......)"
       },
       "78": {
         "name": "微笑伊林斯",
-        "text": "..........?",
+        "text": ".........？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2720,7 +2720,7 @@
         }
       },
       "79": {
-        "text": "그때, 불규칙하게 흔들리던 카드의 빛이 고르게 빛나기 시작했다.",
+        "text": "這時，原本閃爍不定的卡片光芒開始變得穩定。",
         "sound": "sound\\wishstone_Magic.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2731,7 +2731,7 @@
       },
       "80": {
         "name": "微笑伊林斯",
-        "text": "(...뭐지? 방금 분명....)",
+        "text": "(...怎麼回事？剛才明明...)",
         "bgm": "sound\\bgm\\wishstone_DwellingPlace.ogg",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2742,7 +2742,7 @@
       },
       "81": {
         "name": "微笑伊林斯",
-        "text": "잠깐, 왕자님? 품에서 빛나는 그거.... 뭡니까?",
+        "text": "等下，王子？口袋中發光的東西... 是甚麼？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_upset_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2752,7 +2752,7 @@
       },
       "82": {
         "name": "斯奧萊爾",
-        "text": ".......? 이건...",
+        "text": "......？這是...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2762,7 +2762,7 @@
       },
       "83": {
         "name": "斯奧萊爾",
-        "text": ".......출항 전, 사브리나가 준 왕가의 목걸이군.<br>이게 왜 빛나는 거지?",
+        "text": "......出航前，莎賓娜給的王室項鍊。<br>這東西怎麼發光了？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"cut_026", "rect":{"x":403, "y":235, "x1":474, "y1":354}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2772,11 +2772,11 @@
       },
       "84": {
         "name": "微笑伊林斯",
-        "text": "(.....왕가의 마력을 품고 있다고 했나...)"
+        "text": "(......好像說過裡面有著王室的魔力...)"
       },
       "85": {
         "name": "微笑伊林斯",
-        "text": "....잠깐. 그 목걸이, 이리 줘 봐요.",
+        "text": "...等下。那條項鍊，讓我看看。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_smiling", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2785,7 +2785,7 @@
         }
       },
       "86": {
-        "text": "엘림스가 목걸이에 카드를 가까이 대자,<br>카드에 비치던 시오넬의 에너지 흐름이 차츰 고르게 가라앉았다.",
+        "text": "伊林斯將卡片靠近項鍊，<br>卡片上斯奧萊爾的能量流動逐漸平穩下來。",
         "sound": "sound\\wishstone_Magic.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_smiling_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2796,7 +2796,7 @@
       },
       "87": {
         "name": "微笑伊林斯",
-        "text": ".......하아. 다행히 응급조치는 할 수 있었군요.",
+        "text": "......哈啊。幸好還能進行緊急處置呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_angry", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2806,7 +2806,7 @@
       },
       "88": {
         "name": "微笑伊林斯",
-        "text": "꼬인 데는 풀었습니다. 그렇다고 심장이 나은 건 아니니....<br>절대 무리해선 안 됩니다. 예?",
+        "text": "能量紊亂的部分已經解開了。但不代表心臟已經恢復正常了...<br>絕對不能逞強。聽到嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_angry2_2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2816,7 +2816,7 @@
       },
       "89": {
         "name": "斯奧萊爾",
-        "text": "....왕가의 마력이 이런 데도 쓰이는 건가....",
+        "text": "...王室的魔力還能用在這種地方啊...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"xn_pri_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2826,7 +2826,7 @@
       },
       "90": {
         "name": "微笑伊林斯",
-        "text": "자, 목걸이는 여기요.<br>잃어버리지 않게 잘 챙겨두시죠.",
+        "text": "來，項鍊還你。<br>好好收著，別弄丟了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"el_pri_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2836,7 +2836,7 @@
       },
       "91": {
         "name": "斯奧萊爾",
-        "text": "........",
+        "text": ".........",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"cut_026", "rect":{"x":403, "y":235, "x1":474, "y1":354}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2846,10 +2846,10 @@
       },
       "92": {
         "name": "斯奧萊爾",
-        "text": "..........사브리나..."
+        "text": ".........莎賓娜..."
       },
       "93": {
-        "text": "───한편.",
+        "text": "───另一邊。",
         "background": "gui3/2026_PreWinter/StoryContents/bg001.png",
         "bgm": "off",
         "ImgList":{
@@ -2861,7 +2861,7 @@
       },
       "94": {
         "name": "LaLa",
-        "text": "아, 물수건... 갈아야겠어요.",
+        "text": "啊，濕毛巾... 要換了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -2871,7 +2871,7 @@
       },
       "95": {
         "name": "LaLa",
-        "text": "...그래도 열은 좀 내린 것 같아서 다행이네요.",
+        "text": "...不過看起來稍微退燒真是太好了。",
         "sound": "sound\\wishstone_coffee.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2882,7 +2882,7 @@
       },
       "96": {
         "name": "亨利3世",
-        "text": "그래. 이게 다 라라, 네가 신경을 많이 써 준 덕분이란다.",
+        "text": "是啊。這都是多虧了LaLa，一直以來那麼細心照顧啊。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_embarrassed_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2892,7 +2892,7 @@
       },
       "97": {
         "name": "LaLa",
-        "text": "아니에요. 전 제가 할 수 있는 일을 했을 뿐인걸요.",
+        "text": "沒那回事。只是做了自己能夠做到的事而已。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_laugh", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"henry_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2902,7 +2902,7 @@
       },
       "98": {
         "name": "LaLa",
-        "text": "....그나저나, 삼촌은 괜찮으실까요....",
+        "text": "...話說回來，舅父沒問題吧...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"henry_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2922,7 +2922,7 @@
       },
       "100": {
         "name": "莎賓娜",
-        "text": ".........으음...",
+        "text": ".........嗯嗯...",
         "bgm": "sound\\bgm\\wishstone_BeyondStars.ogg",
         "sound": "sound\\wishstone_clothes.wav",
         "ImgList":{
@@ -2934,7 +2934,7 @@
       },
       "101": {
         "name": "亨利3世",
-        "text": "!!! 사브리나!!!",
+        "text": "！！！莎賓娜！！！",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_surprised", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -2944,7 +2944,7 @@
       },
       "102": {
         "name": "LaLa",
-        "text": "앗...!! 어마마마!! 정신이 드세요?",
+        "text": "啊...！！母后！！您醒了嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_surprised", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"henry_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2954,7 +2954,7 @@
       },
       "103": {
         "name": "莎賓娜",
-        "text": "....라라... 폐하....",
+        "text": "...LaLa... 陛下...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_surprised_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2964,7 +2964,7 @@
       },
       "104": {
         "name": "LaLa",
-        "text": "어마마마.....",
+        "text": "母后......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"henry_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2974,7 +2974,7 @@
       },
       "105": {
         "name": "莎賓娜",
-        "text": "..후후, 나는 괜찮단다.",
+        "text": "...呵呵，我沒事。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2984,11 +2984,11 @@
       },
       "106": {
         "name": "莎賓娜",
-        "text": "...라라. 삼촌은? 이미 감정의 제도에 도착한 거니?"
+        "text": "...LaLa。你舅父呢？已經順利到情感群島了嗎？"
       },
       "107": {
         "name": "LaLa",
-        "text": "아직 연락이 없어서 잘 모르겠어요....",
+        "text": "現在沒有收到聯絡，所以也不太清楚...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"henry_surprised_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -2998,7 +2998,7 @@
       },
       "108": {
         "name": "亨利3世",
-        "text": "항해가 순조로웠다면 지금쯤 도착했을 것이오.",
+        "text": "如果順利航行的話，現在應該已經到達了。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_talk", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3008,7 +3008,7 @@
       },
       "109": {
         "name": "亨利3世",
-        "text": "사브리나, 너무 걱정 말게나.<br>당신은 조금 더 건강 회복에 집중하는 편이.....",
+        "text": "莎賓娜，不要那麼擔心。<br>還是先專心調養身體，恢復健康比較好.....",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_normal", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
@@ -3018,7 +3018,7 @@
       },
       "110": {
         "name": "莎賓娜",
-        "text": "...............저건 뭔가요?",
+        "text": "...............這是甚麼？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2_dark", "rect":{"x":127, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"henry_normal_dark", "rect":{"x":570, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
@@ -3027,7 +3027,7 @@
         }
       },
       "111": {
-        "text": "사브리나는 병실 한편 책상 위에 놓인 서신 뭉치를 가리켰다.",
+        "text": "莎賓娜指著房間角落的桌上的一疊信件。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3037,7 +3037,7 @@
       },
       "112": {
         "name": "亨利3世",
-        "text": "아, 저건....",
+        "text": "啊，那是...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_surprised", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3047,7 +3047,7 @@
       },
       "113": {
         "name": "亨利3世",
-        "text": "기쁨의 왕국에서 시오넬 왕자에게 보낸 서신이라네.",
+        "text": "是喜悅王國寄給斯奧萊爾王子的信。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3057,7 +3057,7 @@
       },
       "114": {
         "name": "莎賓娜",
-        "text": "....저도 볼 수 있을까요?",
+        "text": "...我也能看嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3067,7 +3067,7 @@
       },
       "115": {
         "name": "亨利3世",
-        "text": "무, 물론이네.<br>번번이 같은 답변뿐이었지만...",
+        "text": "當，當然可以。<br>雖然每次收到的回覆都一模一樣...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_down", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3076,7 +3076,7 @@
         }
       },
       "116": {
-        "text": "[왕자 전하께서 찾으시는 '세라피스 노엘'은 현재 소재를 확인하기 어려운 상태.....]",
+        "text": "[目前還難以確認王子殿下要尋找的「塞拉比斯．諾爾」的下落.....]",
         "sound": "sound\\wishstone_papper.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3086,11 +3086,11 @@
         }
       },
       "117": {
-        "text": "[사사로운 용무로 심려를 더하실 때가 아닙니다. 전하께선 부디 사브리나 왕비님 곁을....]",
+        "text": "[現在並非因為私事而讓您增添煩憂的時候。還請殿下務必陪在莎賓娜王妃身邊...]",
         "sound": "sound\\wishstone_papper.wav"
       },
       "118": {
-        "text": "[아시다시피, 이는 영지의 관할이며 이를 확인하려면 대신들의 승인 절차가.....]",
+        "text": "[如您所知，此事屬於領地的管轄範圍，確認前還必須經過大臣的批准......]",
         "sound": "sound\\wishstone_papper.wav"
       },
       "119": {
@@ -3099,11 +3099,11 @@
       },
       "120": {
         "name": "莎賓娜",
-        "text": "...폐하. 이 서신들이 전부인가요?"
+        "text": "...陛下，這些信是全部的嗎？"
       },
       "121": {
         "name": "亨利3世",
-        "text": "음...? 그렇다네.",
+        "text": "嗯...？是這樣沒錯。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_normal", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3113,7 +3113,7 @@
       },
       "122": {
         "name": "莎賓娜",
-        "text": "오라버니가 그토록 여러 번 도움을 청하셨는데도요...?",
+        "text": "就算是哥哥向他們請求，也只有這些回覆嗎...？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_normal_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3123,7 +3123,7 @@
       },
       "123": {
         "name": "LaLa",
-        "text": "...삼촌께서도 그것 때문에 엄청 답답해하셨어요.",
+        "text": "...舅父也因為這件事覺得很沮喪。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3133,11 +3133,11 @@
       },
       "124": {
         "name": "LaLa",
-        "text": "아무리 기다려도 제대로 된 답변이 오질 않으니...<br>결국 직접 다녀오겠다고 하신 거고요..."
+        "text": "不管等多久都等不到正式的答覆...<br>所以最後才親自走一趟..."
       },
       "125": {
         "name": "莎賓娜",
-        "text": "............그랬니?",
+        "text": "............這樣嗎？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying2_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3147,7 +3147,7 @@
       },
       "126": {
         "name": "LaLa",
-        "text": "...어마마마께선 모르셨나요...?",
+        "text": "...母后您不知道嗎...？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_embarrassed", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3167,11 +3167,11 @@
       },
       "128": {
         "name": "莎賓娜",
-        "text": "....후후, 네 삼촌은 늘 그렇거든.<br>자기는 온갖 걱정을 다 하면서... 우리가 걱정하는 건 그렇게나 싫은가 봐."
+        "text": "...呵呵，你舅父總是這樣呢。<br>明明自己擔心那麼多事情... 卻總是不喜歡別人為他擔心。"
       },
       "129": {
         "name": "LaLa",
-        "text": "후훗, 그러네요.<br>떠날 때도... 제 머리를 쓰다듬으며 걱정하지 말라고 하셨거든요.<br>저와 어마마마를 슬프게 만들 생각은 없으시다면서요.",
+        "text": "呵呵，說得也是呢。<br>出發之前... 還摸著我的頭，讓我不要擔心。<br>還說不想讓我和母后傷心呢。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_laugh", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3181,7 +3181,7 @@
       },
       "130": {
         "name": "莎賓娜",
-        "text": "그렇구나.<br>그렇지만 엄마는...<br>엄마 때문에 네 삼촌이 위험해지지 않았으면 좋겠어.",
+        "text": "這樣啊。<br>但媽媽我...<br>不想你的舅父因為我而陷入危險。",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_laugh_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3191,7 +3191,7 @@
       },
       "131": {
         "name": "LaLa",
-        "text": ".......저도요....",
+        "text": "......我也是...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3201,7 +3201,7 @@
       },
       "132": {
         "name": "莎賓娜",
-        "text": "....폐하.<br>폐하께서는 이상하다고 느끼지 않으셨나요...?",
+        "text": "...陛下。<br>不覺得有點奇怪嗎...？",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying_dark", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-0.9 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3211,15 +3211,15 @@
       },
       "133": {
         "name": "莎賓娜",
-        "text": "제가 아프단 소식을 듣고, 먼 곳에서 매일같이 약재를 보내주셨고...<br>아버지께선 직접 오시겠다고 하셨는데..."
+        "text": "聽說我生病後，就每天從遠方寄來藥材...<br>父王還說要親自來..."
       },
       "134": {
         "name": "莎賓娜",
-        "text": "......정작 오라버니가 저를 위해 부탁하신 일은...<br>어째서 하나도 들어주지 않는 걸까요?"
+        "text": "......但唯獨是哥哥為我而提出的請求...<br>他們怎麼一個都不肯答應呢？"
       },
       "135": {
         "name": "亨利3世",
-        "text": "........그건......",
+        "text": ".........那是......",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_down", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3228,7 +3228,7 @@
         }
       },
       "136": {
-        "text": "사브리나는 손에 쥔 서신을 다시 한번 천천히 읽어 내려갔다.",
+        "text": "莎賓娜再次慢慢地讀起手中握著的信件。",
         "sound": "sound\\wishstone_papper.wav",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3239,15 +3239,15 @@
       },
       "137": {
         "name": "莎賓娜",
-        "text": ".......사사로운 용무..."
+        "text": "......私事..."
       },
       "138": {
         "name": "莎賓娜",
-        "text": "........<br>...이분들은... 정말로 제 쾌유를 바라고 계신 걸까요?"
+        "text": ".........<br>...這些人... 是真心希望我康復的嗎？"
       },
       "139": {
         "name": "LaLa",
-        "text": "어마마마.........",
+        "text": "母后.........",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"la_crying", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3257,7 +3257,7 @@
       },
       "140": {
         "name": "亨利3世",
-        "text": "사, 사브리나... 갑자기 그게 무슨...",
+        "text": "莎，莎賓娜... 怎麼突然說這種話...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"henry_surprised", "rect":{"x":349, "y":213, "x1":583, "y1":651}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3267,7 +3267,7 @@
       },
       "141": {
         "name": "莎賓娜",
-        "text": "...............폐하. 저.... <br>무리한 청이 있습니다만....",
+        "text": "...............陛下。我...<br>有個不情之請...",
         "ImgList":{
           "NPCImg1":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
           "NPCImg2":{ "CustomImage_Name":"", "rect":{"x":0, "y":0, "x1":0, "y1":0}, "alpha":1.0, "z":-1.0 },
@@ -3277,11 +3277,11 @@
       },
       "142": {
         "name": "莎賓娜",
-        "text": "'세라피스 노엘'이라는 분과..."
+        "text": "那位叫「塞拉比斯．諾爾」的人..."
       },
       "143": {
         "name": "莎賓娜",
-        "text": "이 서신을 보내온 이들에 대해, 따로 알아봐 주실 수 있을까요?"
+        "text": "還有寄出這些信件的人，能調查他們是誰嗎？"
       }
     },
     {
